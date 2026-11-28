@@ -96,6 +96,23 @@
       "running_cost": null,
       "queue_time_current": null,
       "experiment_time_current": null
+    },
+    {
+      "key": "eso-4most-paranal",
+      "name": "ESO VISTA / 4MOST",
+      "hardware": "ESO 公告称 VISTA 上的 4MOST 五年光谱巡天已启动。",
+      "interface": "公开运行计划描述观测块排程、光纤分配和数据管理反馈。",
+      "feedback": "运行计划描述根据新光谱的信噪比或红移判断是否补拍。这是流程设计证据，尚无可据此评价 AI 代理闭环表现的运行记录。",
+      "source_urls": [
+        "https://www.eso.org/sci/publications/announcements/sciann17825.html",
+        "https://www.eso.org/sci/observing/PublicSurveys/docs/4MOST/VIS-PLA-4MOST-47110-9220-0002_4_00_4MOST_SMP_Front-endOperations_signed.pdf#page=18",
+        "https://www.eso.org/sci/observing/PublicSurveys/4MOST_Policies.html"
+      ],
+      "verified_at": "2026-11-28",
+      "individual_eligibility": null,
+      "running_cost": null,
+      "queue_time_current": null,
+      "experiment_time_current": null
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

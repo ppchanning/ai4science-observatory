@@ -43,3 +43,9 @@
 ## TART：射电测量与成像接口
 
 [论文](https://arxiv.org/abs/2611.02313)与[项目站](https://tart.elec.ac.nz/)记录浏览器与 REST API 共享后端，以及加纳台站真实历史数据的成像示例。专用算法持续校准，论文未给出由代理依据新测量改变后续观测的实证。公开数据读取与认证配置分别说明；访问资格、排队和费用未知。证据核查日期为 2026-11-20。
+
+## ESO VISTA / 4MOST
+
+ESO 公告确认五年光谱巡天开始。运行计划描述如何根据新光谱的信噪比或红移调整后续曝光。公开资料支持区分实机巡天、设计反馈与已测的自主代理闭环。个人接入资格、费用和当前等待时间未知。
+
+[巡天公告](https://www.eso.org/sci/publications/announcements/sciann17825.html) · [运行计划](https://www.eso.org/sci/observing/PublicSurveys/docs/4MOST/VIS-PLA-4MOST-47110-9220-0002_4_00_4MOST_SMP_Front-endOperations_signed.pdf#page=18) · [访问政策](https://www.eso.org/sci/observing/PublicSurveys/4MOST_Policies.html)

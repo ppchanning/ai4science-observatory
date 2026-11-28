@@ -153,3 +153,7 @@
 - [MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis](https://arxiv.org/abs/2611.31088) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
 - [Inferring Experimental Objectives in Microscopy Experiments from Decision Traces](https://arxiv.org/abs/2611.29814) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
 - [PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation](https://arxiv.org/abs/2611.26350) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
+- [From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope](https://arxiv.org/abs/2611.32963) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [In Situ Training of Optical Neural Networks by Coding Agents](https://arxiv.org/abs/2611.23875) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds](https://arxiv.org/abs/2611.28194) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)

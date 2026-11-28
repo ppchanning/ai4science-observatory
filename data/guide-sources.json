@@ -50,6 +50,30 @@
       "type": "official-platform-documentation",
       "locator": "Taking measurements",
       "checked_at": "2026-10-12"
+    },
+    {
+      "id": "tart-imaging",
+      "title": "TART imaging using archived telescope data",
+      "url": "https://arxiv.org/abs/2611.02313",
+      "type": "preprint",
+      "locator": "Observations and imaging pipeline",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "id": "eso-4most-survey",
+      "title": "4MOST five-year spectroscopic survey",
+      "url": "https://www.eso.org/sci/publications/announcements/sciann17825.html",
+      "type": "official-announcement",
+      "locator": "Survey launch and scope",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "id": "eso-4most-operations",
+      "title": "4MOST front-end operations plan",
+      "url": "https://www.eso.org/sci/observing/PublicSurveys/docs/4MOST/VIS-PLA-4MOST-47110-9220-0002_4_00_4MOST_SMP_Front-endOperations_signed.pdf#page=18",
+      "type": "official-operations-plan",
+      "locator": "Observation blocks and exposure feedback",
+      "checked_at": "2026-11-28"
     }
   ]
 }

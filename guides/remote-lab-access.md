@@ -2,13 +2,13 @@
 
 # How to connect an AI agent to a remote laboratory
 
-**Updated: 2026-10-12 · Type: source-backed practical guide · Examples are not results measured by this collection.**
+**Updated: 2026-11-28 · Type: source-backed practical guide · Examples are not results measured by this collection.**
 
 ## Quick answer
 
 A remote laboratory is useful to an agent when it exposes an authorized action interface and returns identifiable experimental evidence. A browser interface, an API and an autonomous experiment loop are different capabilities. Verify each separately.
 
-The repository's current remote-lab catalog contains **one platform evidence record**, LabsLand Electronics Hive. The two chemistry examples below are research demonstrations, not additional verified public-access facilities. This is a small evidence-based starting point, not an exhaustive laboratory directory.
+The [remote-lab catalog](../data/remote-labs.json) has **3 platform evidence records**, LabsLand Electronics Hive, TART, and ESO VISTA / 4MOST. The Hive record describes browser-initiated circuit measurements. The [TART paper](https://arxiv.org/abs/2611.02313) demonstrates imaging on archived physical telescope data. Individual access to schedule new observations remains unverified. The [4MOST announcement](https://www.eso.org/sci/publications/announcements/sciann17825.html) describes an operational survey. The public operations plan describes measurement feedback, and individual access remains unknown. The two chemistry cases below are research demonstrations.
 
 ## Separate the execution settings
 
@@ -69,4 +69,4 @@ Read the existing [platform evidence notes](../resources/remote-labs.md), [scien
 - `coscientist` — [Autonomous chemical research with large language models](https://www.nature.com/articles/s41586-023-06792-0) · peer-reviewed-paper · Main: six demonstrated tasks; Coscientist system architecture
 - `chemcrow` — [Augmenting large language models with chemistry tools](https://www.nature.com/articles/s42256-024-00832-8) · peer-reviewed-paper · Results and discussion; Code availability
 
-Sources checked on 2026-10-12 for the scoped descriptions above, without independent reproduction. Machine-readable records: [guide-sources.json](../data/guide-sources.json).
+Hive and chemistry sources were checked on 2026-10-12. Astronomy sources were checked on 2026-11-28. No independent reproduction was performed. Machine-readable records: [guide-sources.json](../data/guide-sources.json).

@@ -2,13 +2,13 @@
 
 # 如何让 AI Agent 接入远程实验室
 
-**更新：2026-10-12 · 类型：有来源的实践指南 · 示例不是本资料库的实测结果。**
+**更新：2026-11-28 · 类型：有来源的实践指南 · 示例不是本资料库的实测结果。**
 
 ## 快速回答
 
 远程实验室适合 Agent 的前提是：有获准使用的动作接口，并返回可识别来源的实验结果。浏览器操作、API 接入和自主实验闭环是不同能力，需要分别核查。
 
-目前仓库的远程实验目录只有 **1 条平台证据记录**：LabsLand Electronics Hive。下面的两个化学案例属于研究示范，不是新增的已核实公共接入设施。本指南是小规模的证据入口，不是完整实验室大全。
+仓库的[远程实验目录](../data/remote-labs.json)含 **3 条平台证据记录**：LabsLand Electronics Hive、TART 与 ESO VISTA / 4MOST。Hive 的记录描述浏览器发起的电路测量；[TART 论文](https://arxiv.org/abs/2611.02313)用真实历史射电数据演示成像，未核实个人能否安排新观测。[4MOST 公告](https://www.eso.org/sci/publications/announcements/sciann17825.html)记录的是团队运行的光谱巡天，公开运行计划描述测量反馈，个人接入条件仍未知。下面两个化学案例属于研究示范。
 
 ## 区分执行场景
 
@@ -69,4 +69,4 @@ Hive 平台页和[测量说明](https://labsland.com/pub/docs/experiments/hive/u
 - `coscientist` — [Autonomous chemical research with large language models](https://www.nature.com/articles/s41586-023-06792-0) · peer-reviewed-paper · Main: six demonstrated tasks; Coscientist system architecture
 - `chemcrow` — [Augmenting large language models with chemistry tools](https://www.nature.com/articles/s42256-024-00832-8) · peer-reviewed-paper · Results and discussion; Code availability
 
-核查日期为 2026-10-12。核查支持文中限定范围的描述，不代表独立复现；可机器读取的记录见 [guide-sources.json](../data/guide-sources.json)。
+Hive 和化学案例来源核查于 2026-10-12，天文资料核查于 2026-11-28。核查支持文中限定范围的描述，不代表独立复现；可机器读取的记录见 [guide-sources.json](../data/guide-sources.json)。

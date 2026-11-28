@@ -77,3 +77,6 @@
 - [A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task](https://arxiv.org/abs/2611.11690) — [阅读笔记](../digests/scientific-computer-use/2026/2026-11-21.md)
 - [JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-22.md)
 - [PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation](https://arxiv.org/abs/2611.26350) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
+- [From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope](https://arxiv.org/abs/2611.32963) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [In Situ Training of Optical Neural Networks by Coding Agents](https://arxiv.org/abs/2611.23875) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)

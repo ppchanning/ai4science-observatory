@@ -17,7 +17,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
 | [industry/startups.csv](industry/startups.csv) | 公司主表，47 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，57 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，58 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -102,3 +102,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-11-27 综述资料
 
 补录[短至中期 AI 天气预报综述](https://www.nature.com/articles/s43017-026-00849-0)，核对公开元数据及摘要。该综述发表于 11 月 25 日，讨论同化、后处理、物理参数化及完整模型，并指出极端天气和物理一致性的评估难题。
+
+### 2026-11-28 融资资料
+
+据[华源智因融资公开报道](https://m.bjnews.com.cn/detail/1795658189129289.html)，补录 1 条天使轮融资，并更新 1 条现有公司记录。超亿元为本轮披露量级，实际交割日未知。保留 7 月种子轮；融资数字不用于推断研发效果。

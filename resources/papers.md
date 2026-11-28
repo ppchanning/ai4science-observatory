@@ -223,3 +223,8 @@
 | [MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis](https://arxiv.org/abs/2611.31088) | S. Riggi et al. | 2026-11-23 | preprint |
 | [Inferring Experimental Objectives in Microscopy Experiments from Decision Traces](https://arxiv.org/abs/2611.29814) | Barakati et al. | 2026-11-22 | preprint |
 | [PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation](https://arxiv.org/abs/2611.26350) | Mahika Vats et al. | 2026-11-19 | preprint |
+| [From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope](https://arxiv.org/abs/2611.32963) | Rachel Hur 等，芝加哥大学、Fermilab、SkAI、CTIO/NSF NOIRLab | 2026-11-24 | preprint |
+| [In Situ Training of Optical Neural Networks by Coding Agents](https://arxiv.org/abs/2611.23875) | Ilker Oguz 等，Stanford、EPFL | 2026-11-18 | preprint |
+| [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363) | Xiaoyue Cao 等，郑州大学、北京师范大学、中国科学院国家天文台等 | 2026-11-24 | preprint |
+| [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) | C. Lim 等，高丽大学世宗校区、IBS、KEK | 2026-11-25 | preprint |
+| [HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds](https://arxiv.org/abs/2611.28194) | Andrzej Novák 等，MIT、IAIFI、SLAC、Harvard 等 | 2026-11-20 | preprint |

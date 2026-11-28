@@ -8,7 +8,7 @@
     "en",
     "zh-CN"
   ],
-  "updated_at": "2026-10-12",
+  "updated_at": "2026-11-28",
   "scope": "Public read-only guides and evidence catalogs, not executable tools.",
   "index": {
     "html": "https://ppchanning.github.io/ai4science-observatory/agent-index.html",
@@ -53,12 +53,15 @@
       "markdown": "https://ppchanning.github.io/ai4science-observatory/guides/remote-lab-access.md",
       "chinese_html": "https://ppchanning.github.io/ai4science-observatory/guides/remote-lab-access.zh-CN.html",
       "chinese_markdown": "https://ppchanning.github.io/ai4science-observatory/guides/remote-lab-access.zh-CN.md",
-      "updated_at": "2026-10-12",
+      "updated_at": "2026-11-28",
       "source_ids": [
         "labsland-hive",
         "hive-measurement",
         "coscientist",
-        "chemcrow"
+        "chemcrow",
+        "tart-imaging",
+        "eso-4most-survey",
+        "eso-4most-operations"
       ]
     },
     {
