@@ -4202,5 +4202,90 @@
       "digests/scientific-computer-use/2026/2026-11-28.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.29467",
+    "title": "Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents",
+    "authors": "Ryo Kuroki 等",
+    "url": "https://arxiv.org/abs/2611.29467",
+    "first_published": "2026-11-22",
+    "verified_version": "v1",
+    "type": "preprint",
+    "evidence": "在 200 个模拟反应系统中，让模型从 20 种候选机理出发，五轮内选择起始条件并根据拟合分数更新判断。图 3 中三种模型超过两条对照。",
+    "limitations": "结果依赖给定的候选及拟合反馈。信息增益参考策略有额外的前向模拟能力，且全程使用模拟数据。",
+    "read_first": "图 2、图 3、附录 K",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.29467"
+  },
+  {
+    "id": "arxiv:2611.34790",
+    "title": "A Bayesian Approach to Prioritizing the Follow-Up of Near-Earth Objects",
+    "authors": "Devanshi Singh 等",
+    "url": "https://arxiv.org/abs/2611.34790",
+    "first_published": "2026-11-25",
+    "verified_version": "v1",
+    "type": "preprint",
+    "evidence": "在 499 条经预筛的历史轨迹中，固定找回 300 个近地天体时，贝叶斯排序将额外选中的非近地轨迹从 140 条减至 85 条。论文另报告独立模拟对照。",
+    "limitations": "历史样本已受旧方法预筛。未前瞻性控制望远镜，也未测量实际节省的曝光或排队时间。",
+    "read_first": "§V.2、§VI.1，表 3 和 5",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.34790"
+  },
+  {
+    "id": "arxiv:2410.00101",
+    "title": "Qibocal: an open-source framework for calibration of self-hosted quantum devices",
+    "authors": "Andrea Pasquale 等",
+    "url": "https://arxiv.org/abs/2410.00101",
+    "first_published": "2024-09-30",
+    "verified_version": "v3",
+    "type": "preprint",
+    "evidence": "在自托管量子装置上，专用标定软件把随机门序列的重复实测和拟合反馈给优化器，更新下一轮脉冲设置。另用受控频漂展示重标定。",
+    "limitations": "操作者设定目标和流程。没有跨装置提速对照，论文实机结果来自专用控制流程。",
+    "read_first": "§IV.2–IV.3，图 9 和 10",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2410.00101"
+  },
+  {
+    "id": "arxiv:2611.31315",
+    "title": "Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch",
+    "authors": "Masayuki Nakano",
+    "url": "https://arxiv.org/abs/2611.31315",
+    "first_published": "2026-11-23",
+    "verified_version": "v1",
+    "type": "preprint",
+    "evidence": "在真空四镜腔做实测。2 W 共振时估得二阶模式光功率 1.28%，独立腔扫描估得 1.15%。两种测法的装置状态在高功率下有差别。",
+    "limitations": "这是诊断测量。研究没有把估计结果写回控制器来自动校正失配。",
+    "read_first": "§III.2、§IV.1",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.31315"
+  },
+  {
+    "id": "arxiv:2611.34754",
+    "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
+    "authors": "Zhi Zheng 等",
+    "url": "https://arxiv.org/abs/2611.34754",
+    "first_published": "2026-11-25",
+    "verified_version": "v1",
+    "type": "preprint",
+    "evidence": "以模拟场景评估雷达重建，用真实边缘板测处理耗时，并以 3 个实物做末端扫描验证。模拟重建对照覆盖 67 个物体场景。",
+    "limitations": "实测板卡耗时排除启动、读写和预热。3 个实物的回波未反馈到后续扫描的逐轮决策。",
+    "read_first": "§3.2、§4，图 10",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.34754"
   }
 ]

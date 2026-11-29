@@ -208,3 +208,5 @@
 - [In Situ Training of Optical Neural Networks by Coding Agents](https://arxiv.org/abs/2611.23875) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds](https://arxiv.org/abs/2611.28194) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents](https://arxiv.org/abs/2611.29467) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)

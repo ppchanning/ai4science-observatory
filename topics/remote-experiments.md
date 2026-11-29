@@ -80,3 +80,7 @@
 - [From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope](https://arxiv.org/abs/2611.32963) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [In Situ Training of Optical Neural Networks by Coding Agents](https://arxiv.org/abs/2611.23875) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [A Bayesian Approach to Prioritizing the Follow-Up of Near-Earth Objects](https://arxiv.org/abs/2611.34790) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch](https://arxiv.org/abs/2611.31315) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)

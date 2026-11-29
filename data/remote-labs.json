@@ -113,6 +113,19 @@
       "running_cost": null,
       "queue_time_current": null,
       "experiment_time_current": null
+    },
+    {
+      "key": "qibocal-mcp",
+      "name": "Qibocal MCP",
+      "verified_at": "2026-11-29",
+      "source_urls": [
+        "https://github.com/qiboteam/qibocal-mcp",
+        "https://arxiv.org/abs/2410.00101"
+      ],
+      "hardware": "Qibocal 论文记录专用驱动在量子装置上的实机标定。MCP 公开示例为模拟证据。",
+      "interface": "维护者公开单平台草案。远程运行依赖已有主机或调度节点、设备驱动和操作者配置。",
+      "feedback": "未核到 MCP 代理根据真机测量自主修改下一轮标定的公开结果。",
+      "timing_evidence": "排队、实机采集和回传时间，以及使用资格与费用，均未核实。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

@@ -10921,5 +10921,37 @@
       "digests/ai4science/2026/2026-11-28.md"
     ],
     "provenance": "ai-assisted-news-notes"
+  },
+  {
+    "id": "A4S-20261129-02",
+    "title": "金属有机框架逆向设计采用中间化学描述",
+    "original_title": "Nature Communications: descriptor-mediated diffusion workflow reaches over 94% structure validity designing metal-organic frameworks",
+    "url": "https://www.nature.com/articles/s41467-026-79640-0",
+    "published_at": "2026-11-28",
+    "date_precision": "day",
+    "summary": [
+      "扩散模型从目标性质生成描述符，Transformer 再用描述符生成结构。在储氢数据集上，论文摘要给出的结构有效率超过 94%，目标命中率为 90%。两个指标衡量计算候选的不同属性。",
+      "这些数值来自期刊版本的计算评估。本条未核验实体合成或实测性能。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261129-03",
+    "title": "AI 辅助数学训练中的口头答辩",
+    "original_title": "The oral defense the model cannot take",
+    "url": "https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/",
+    "published_at": "2026-11-28T15:00:00Z",
+    "date_precision": "timed",
+    "summary": [
+      "Gleb Tsipursky 在评论中提出先用模型拓展解题思路，再请学生独立解释关键推导并质疑输出。答辩可以改变一个假设，让学生说明哪一步随之改变。",
+      "这是训练设计建议。文章引用的职场学习研究未直接检验数学答辩效果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-11-29.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

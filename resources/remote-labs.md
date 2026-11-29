@@ -49,3 +49,7 @@
 ESO 公告确认五年光谱巡天开始。运行计划描述如何根据新光谱的信噪比或红移调整后续曝光。公开资料支持区分实机巡天、设计反馈与已测的自主代理闭环。个人接入资格、费用和当前等待时间未知。
 
 [巡天公告](https://www.eso.org/sci/publications/announcements/sciann17825.html) · [运行计划](https://www.eso.org/sci/observing/PublicSurveys/docs/4MOST/VIS-PLA-4MOST-47110-9220-0002_4_00_4MOST_SMP_Front-endOperations_signed.pdf#page=18) · [访问政策](https://www.eso.org/sci/observing/PublicSurveys/4MOST_Policies.html)
+
+## Qibocal MCP
+
+[公开接口草案](https://github.com/qiboteam/qibocal-mcp)依赖已有主机、设备驱动和操作者设置。公开示例支持模拟接口验证。[Qibocal 论文](https://arxiv.org/abs/2410.00101)中的真实装置反馈使用专用流程，未核到 MCP 代理自主标定的真机测量。使用资格、排队时间及费用未知。证据核查日期为 2026-11-29。

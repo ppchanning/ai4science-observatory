@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-11-29** — Added [2 news events](digests/ai4science/2026/2026-11-29.md), [5 papers](digests/scientific-computer-use/2026/2026-11-29.md), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Remote interfaces and evidence from live calibration.
+
 - **2026-11-28** — Added [6 news events](digests/ai4science/2026/2026-11-28.md), [5 papers](digests/scientific-computer-use/2026/2026-11-28.md), [1 funding record](data/industry/funding-events.csv), and [1 platform record](resources/remote-labs.md). Revised [3 older news summaries](data/news.json), [1 company record](data/industry/startups.csv) and the [lab guide](guides/remote-lab-access.md). 0 backfilled issues. On-sky scheduling and archival data analysis.
 
 - **2026-11-27** — Added [7 news events](digests/ai4science/2026/2026-11-27.md), [3 papers](digests/scientific-computer-use/2026/2026-11-27.md), [1 survey record](data/catalogs/surveys.csv), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Astronomy workflows and teleoperation records.

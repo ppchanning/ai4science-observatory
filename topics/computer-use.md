@@ -69,3 +69,4 @@
 - [SciWorkBench: A Benchmark for Real Scientific Workflows](https://arxiv.org/abs/2611.22490) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-23.md)
 - [PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation](https://arxiv.org/abs/2611.26350) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
 - [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
+- [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)

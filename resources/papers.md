@@ -228,3 +228,8 @@
 | [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363) | Xiaoyue Cao 等，郑州大学、北京师范大学、中国科学院国家天文台等 | 2026-11-24 | preprint |
 | [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) | C. Lim 等，高丽大学世宗校区、IBS、KEK | 2026-11-25 | preprint |
 | [HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds](https://arxiv.org/abs/2611.28194) | Andrzej Novák 等，MIT、IAIFI、SLAC、Harvard 等 | 2026-11-20 | preprint |
+| [Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents](https://arxiv.org/abs/2611.29467) | Ryo Kuroki 等 | 2026-11-22 | preprint |
+| [A Bayesian Approach to Prioritizing the Follow-Up of Near-Earth Objects](https://arxiv.org/abs/2611.34790) | Devanshi Singh 等 | 2026-11-25 | preprint |
+| [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) | Andrea Pasquale 等 | 2024-09-30 | preprint |
+| [Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch](https://arxiv.org/abs/2611.31315) | Masayuki Nakano | 2026-11-23 | preprint |
+| [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) | Zhi Zheng 等 | 2026-11-25 | preprint |
