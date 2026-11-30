@@ -126,6 +126,20 @@
       "interface": "维护者公开单平台草案。远程运行依赖已有主机或调度节点、设备驱动和操作者配置。",
       "feedback": "未核到 MCP 代理根据真机测量自主修改下一轮标定的公开结果。",
       "timing_evidence": "排队、实机采集和回传时间，以及使用资格与费用，均未核实。"
+    },
+    {
+      "key": "remoterf",
+      "name": "UCLA RemoteRF",
+      "verified_at": "2026-11-30",
+      "source_urls": [
+        "https://remoterf.net/deployments/ucla/",
+        "https://remoterf.net/docs/server/",
+        "https://arxiv.org/html/2606.22161v2"
+      ],
+      "hardware": "UCLA 实体软件定义无线电台架。",
+      "interface": "预约时段内可通过 Python 操作获授权的设备，部署者可以单独配置设备组访问。",
+      "feedback": "论文展示实体无线电样本用于微调译码器，未报告可复核的逐轮自主仪器决策。",
+      "timing_evidence": "每个预约时段 30 分钟。论文的历史排队观察仅覆盖当时已有预约；当前可预约性、费用和个人资格待核。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

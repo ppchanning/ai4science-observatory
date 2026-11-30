@@ -161,3 +161,7 @@
 - [A Bayesian Approach to Prioritizing the Follow-Up of Near-Earth Objects](https://arxiv.org/abs/2611.34790) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
 - [Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch](https://arxiv.org/abs/2611.31315) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
 - [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [Embedded Arena: Iterative Optimization via Hardware Feedback](https://arxiv.org/abs/2606.16190) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [Low-latency gravitational wave alert infrastructure and new data products for multi-messenger astronomy during LIGO-Virgo-KAGRA's fourth observing run](https://arxiv.org/abs/2611.33434) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)

@@ -8,7 +8,7 @@
 
 远程实验室适合 Agent 的前提是：有获准使用的动作接口，并返回可识别来源的实验结果。浏览器操作、API 接入和自主实验闭环是不同能力，需要分别核查。
 
-仓库的[远程实验目录](../data/remote-labs.json)含 **3 条平台证据记录**：LabsLand Electronics Hive、TART 与 ESO VISTA / 4MOST。Hive 的记录描述浏览器发起的电路测量；[TART 论文](https://arxiv.org/abs/2611.02313)用真实历史射电数据演示成像，未核实个人能否安排新观测。[4MOST 公告](https://www.eso.org/sci/publications/announcements/sciann17825.html)记录的是团队运行的光谱巡天，公开运行计划描述测量反馈，个人接入条件仍未知。下面两个化学案例属于研究示范。
+[远程实验目录](../data/remote-labs.json)中的三个代表案例是LabsLand Electronics Hive、TART 与 ESO VISTA / 4MOST。Hive 的记录描述浏览器发起的电路测量；[TART 论文](https://arxiv.org/abs/2611.02313)用真实历史射电数据演示成像，未核实个人能否安排新观测。[4MOST 公告](https://www.eso.org/sci/publications/announcements/sciann17825.html)记录的是团队运行的光谱巡天，公开运行计划描述测量反馈，个人接入条件仍未知。下面两个化学案例属于研究示范。
 
 ## 区分执行场景
 

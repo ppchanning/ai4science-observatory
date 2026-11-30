@@ -8,7 +8,7 @@
 
 A remote laboratory is useful to an agent when it exposes an authorized action interface and returns identifiable experimental evidence. A browser interface, an API and an autonomous experiment loop are different capabilities. Verify each separately.
 
-The [remote-lab catalog](../data/remote-labs.json) has **3 platform evidence records**, LabsLand Electronics Hive, TART, and ESO VISTA / 4MOST. The Hive record describes browser-initiated circuit measurements. The [TART paper](https://arxiv.org/abs/2611.02313) demonstrates imaging on archived physical telescope data. Individual access to schedule new observations remains unverified. The [4MOST announcement](https://www.eso.org/sci/publications/announcements/sciann17825.html) describes an operational survey. The public operations plan describes measurement feedback, and individual access remains unknown. The two chemistry cases below are research demonstrations.
+Three selected examples in the [remote-lab catalog](../data/remote-labs.json) are LabsLand Electronics Hive, TART, and ESO VISTA / 4MOST. The Hive record describes browser-initiated circuit measurements. The [TART paper](https://arxiv.org/abs/2611.02313) demonstrates imaging on archived physical telescope data. Individual access to schedule new observations remains unverified. The [4MOST announcement](https://www.eso.org/sci/publications/announcements/sciann17825.html) describes an operational survey. The public operations plan describes measurement feedback, and individual access remains unknown. The two chemistry cases below are research demonstrations.
 
 ## Separate the execution settings
 

@@ -233,3 +233,8 @@
 | [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) | Andrea Pasquale 等 | 2024-09-30 | preprint |
 | [Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch](https://arxiv.org/abs/2611.31315) | Masayuki Nakano | 2026-11-23 | preprint |
 | [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) | Zhi Zheng 等 | 2026-11-25 | preprint |
+| [RemoteRF: A Global, Open-Source Sandbox for Wireless Research and Education](https://arxiv.org/abs/2606.22161) | UCLA Wireless Lab / RemoteRF，Ethan Y. Ge、Ian P. Roberts | 2026-06-20 | preprint |
+| [Embedded Arena: Iterative Optimization via Hardware Feedback](https://arxiv.org/abs/2606.16190) | 华盛顿大学、UC San Diego、Northeastern University，Zhihan Zhang、Alexander Le Metzger、Jiuyang Lyu 等 | 2026-06-15 | preprint |
+| [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) | MIT机械工程系，Ghadi Nehme、Dahyun Nam、Akshay Govind Srinivasan、Faez Ahmed | 2026-11-18 | preprint |
+| [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) | Duke University、Tesla STEM High School，Minghui Zhao 等 | 2026-11-16 | preprint |
+| [Low-latency gravitational wave alert infrastructure and new data products for multi-messenger astronomy during LIGO-Virgo-KAGRA's fourth observing run](https://arxiv.org/abs/2611.33434) | Sushant Sharma Chaudhary、Andrew Toivonen、Deep Chatterjee 等，LIGO–Virgo–KAGRA 观测与后随团队 | 2026-11-24 | preprint |

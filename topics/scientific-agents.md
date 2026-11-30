@@ -210,3 +210,7 @@
 - [HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds](https://arxiv.org/abs/2611.28194) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents](https://arxiv.org/abs/2611.29467) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
 - [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [RemoteRF: A Global, Open-Source Sandbox for Wireless Research and Education](https://arxiv.org/abs/2606.22161) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [Embedded Arena: Iterative Optimization via Hardware Feedback](https://arxiv.org/abs/2606.16190) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)

@@ -70,3 +70,5 @@
 - [PUPPET: Physical-Unified Platform for Presence, Embodiment, and Teleoperation](https://arxiv.org/abs/2611.26350) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-27.md)
 - [Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems](https://arxiv.org/abs/2611.33680) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-28.md)
 - [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [RemoteRF: A Global, Open-Source Sandbox for Wireless Research and Education](https://arxiv.org/abs/2606.22161) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)

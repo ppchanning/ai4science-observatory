@@ -4287,5 +4287,90 @@
     ],
     "provenance": "ai-assisted-literature-notes",
     "arxiv": "2611.34754"
+  },
+  {
+    "id": "arxiv:2606.22161",
+    "title": "RemoteRF: A Global, Open-Source Sandbox for Wireless Research and Education",
+    "authors": "UCLA Wireless Lab / RemoteRF，Ethan Y. Ge、Ian P. Roberts",
+    "url": "https://arxiv.org/abs/2606.22161",
+    "type": "preprint",
+    "evidence": "在 UCLA 实体无线电台架上，作者用突发干扰下采集的信号微调译码器，图 6(b) 的误码率曲线优于只用模拟样本训练的对照。v2 增补了 MCP 接口和这项硬件案例。",
+    "limitations": "论文展示了实测样本可用于重新训练，未提供足以复核每轮仪器设置选择的日志。接入新设备所需工时未知。",
+    "read_first": "§II–IV、图 6(b)，与 v1 对照",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-30.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2606.22161",
+    "first_published": "2026-06-20",
+    "verified_version": "v2"
+  },
+  {
+    "id": "arxiv:2606.16190",
+    "title": "Embedded Arena: Iterative Optimization via Hardware Feedback",
+    "authors": "华盛顿大学、UC San Diego、Northeastern University，Zhihan Zhang、Alexander Le Metzger、Jiuyang Lyu 等",
+    "url": "https://arxiv.org/abs/2606.16190",
+    "type": "preprint",
+    "evidence": "作者比较给代理不同粒度的实体硬件反馈，在 48 个模型与任务变体配对中，详细反馈、文档和简化可行性及分数三组的成功率分别为 37.9%、18.5% 和 12.3%。各组使用相同轮数和工具预算。",
+    "limitations": "对照组也可获得简化分数。这项实验衡量反馈粒度的作用，新台架接入成本未量化。",
+    "read_first": "§2.1、§3.1–3.5、附录 F",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-30.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2606.16190",
+    "first_published": "2026-06-15",
+    "verified_version": "v2"
+  },
+  {
+    "id": "arxiv:2611.23855",
+    "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+    "authors": "MIT机械工程系，Ghadi Nehme、Dahyun Nam、Akshay Govind Srinivasan、Faez Ahmed",
+    "url": "https://arxiv.org/abs/2611.23855",
+    "type": "preprint",
+    "evidence": "代理先用模拟筛选设计，再根据真实机器人在赛道上的视频修改方案。通过前两级模拟的设计中，作者报告真机通过率由 73% 升至 93%，表 12 的 18 例初次失败经一轮后剩 5 例。",
+    "limitations": "同赛道修复包含人工组装，未单独估计摩擦修正的贡献，也未检验新赛道迁移。",
+    "read_first": "§3–4、图 7、附录 D、表 12",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-30.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.23855",
+    "first_published": "2026-11-18",
+    "verified_version": "v1"
+  },
+  {
+    "id": "arxiv:2611.21845",
+    "title": "EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware",
+    "authors": "Duke University、Tesla STEM High School，Minghui Zhao 等",
+    "url": "https://arxiv.org/abs/2611.21845",
+    "type": "preprint",
+    "evidence": "固件代理在模拟外设与数字状态上开发和调试。作者比较 8 个模型、598 项任务与 3 种反馈条件，并从 30 题各抽取一个成功及一个失败产物上板验证，成绩 59/60 一致。",
+    "limitations": "上板检查按特定题目和结果分层，结论适用于这批数字状态任务。一般仪器噪声与模型未覆盖的状态仍待检验。",
+    "read_first": "§3–4、§6.1–6.4、表 4",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-30.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.21845",
+    "first_published": "2026-11-16",
+    "verified_version": "v1"
+  },
+  {
+    "id": "arxiv:2611.33434",
+    "title": "Low-latency gravitational wave alert infrastructure and new data products for multi-messenger astronomy during LIGO-Virgo-KAGRA's fourth observing run",
+    "authors": "Sushant Sharma Chaudhary、Andrew Toivonen、Deep Chatterjee 等，LIGO–Virgo–KAGRA 观测与后随团队",
+    "url": "https://arxiv.org/abs/2611.33434",
+    "type": "preprint",
+    "evidence": "引力波观测运行报告说明候选质量字段如何支持跨设施后随。在上线相关字段后，26 个真实候选超过质量门槛，6 个满足全部条件并获 ZTF 实际观测，未发现有说服力的对应体（0/6）。",
+    "limitations": "这是使用既定阈值的观测基础设施案例。告警生成时间与后随等待是两个环节。",
+    "read_first": "§II、§IV.2–IV.3.2、图 6、表 3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-11-30.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2611.33434",
+    "first_published": "2026-11-24",
+    "verified_version": "v1"
   }
 ]

@@ -84,3 +84,7 @@
 - [Qibocal: an open-source framework for calibration of self-hosted quantum devices](https://arxiv.org/abs/2410.00101) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
 - [Longitudinal-dither wavefront sensing: Calibration-free measurement of mode mismatch](https://arxiv.org/abs/2611.31315) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
 - [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-29.md)
+- [RemoteRF: A Global, Open-Source Sandbox for Wireless Research and Education](https://arxiv.org/abs/2606.22161) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [Embedded Arena: Iterative Optimization via Hardware Feedback](https://arxiv.org/abs/2606.16190) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [Low-latency gravitational wave alert infrastructure and new data products for multi-messenger astronomy during LIGO-Virgo-KAGRA's fourth observing run](https://arxiv.org/abs/2611.33434) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)

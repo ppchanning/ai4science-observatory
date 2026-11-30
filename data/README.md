@@ -16,8 +16,8 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
-| [industry/startups.csv](industry/startups.csv) | 公司主表，47 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，58 条 |
+| [industry/startups.csv](industry/startups.csv) | 公司主表，49 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，61 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -106,3 +106,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-11-28 融资资料
 
 据[华源智因融资公开报道](https://m.bjnews.com.cn/detail/1795658189129289.html)，补录 1 条天使轮融资，并更新 1 条现有公司记录。超亿元为本轮披露量级，实际交割日未知。保留 7 月种子轮；融资数字不用于推断研发效果。
+
+### 2026-11-30 融资资料
+
+补录 2 家公司、3 条融资记录，更新无界进化的最新披露，保留 6 月天使轮。[无界进化 Pre-A](https://shangdaovc.m.icoc.me/cn/h-nd-14889.html)为超亿元约数，[素源矩阵天使轮](https://api3.cls.cn/share/article/2547207?app=stib&os=android&sv=241)为数千万元约数。[律动造物披露](https://www.thepaper.cn/newsDetail_forward_34562985)按两轮合并记录，单轮金额未知。披露日期与交割日期分别理解。
