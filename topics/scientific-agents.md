@@ -214,3 +214,7 @@
 - [Embedded Arena: Iterative Optimization via Hardware Feedback](https://arxiv.org/abs/2606.16190) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
 - [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
 - [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
+- [A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems](https://arxiv.org/abs/2603.21496) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)

@@ -180,3 +180,7 @@
 | [Pathos AI · 企业研发公告](https://www.pathos.com/) | 低频企业研发参考 | 英文 | 2026-10-24 |
 
 - [Warp Sciences · 研发与服务原始材料](https://warp.xyz/) · S182 · 公司说明AI与机器人用于先导优化中的类似物合成，实验反馈改进模型，按交付化合物收费；仍处少量设计伙伴阶段。 核查：2026-11-05；频率未知，不作为持续服务保证。
+
+- [Molecule.one · 研发项目原始材料](https://www.molecule.one/) · S183 · 项目报告记录计算路线建议与实验反馈。样本不足以推定更新频率。 [项目资料](https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria)。核查：2026-12-01。
+
+- [中国农业科学院蔬菜花卉研究所 · 科研与种业项目](https://ivf.caas.cn/) · S184 · 机构项目页介绍育种模型；综合新闻栏目同时覆盖其他农业工作。 [项目资料](https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm)。核查：2026-12-01。

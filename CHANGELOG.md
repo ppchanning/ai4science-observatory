@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-01** — Added [6 news items](digests/ai4science/2026/2026-12-01.md), [5 papers](digests/scientific-computer-use/2026/2026-12-01.md), and [2 sources](resources/sources.md). How experimental failures inform the next round.
+
 - **2026-11-30** — Added [4 news items](digests/ai4science/2026/2026-11-30.md), [5 papers](digests/scientific-computer-use/2026/2026-11-30.md), [1 platform record](resources/remote-labs.md), [2 company records](data/industry/startups.csv) and [3 funding records](data/industry/funding-events.csv). Revised [1 company record](data/industry/startups.csv) and the [lab guide](guides/remote-lab-access.md). Physical feedback and firmware simulation.
 
 - **2026-11-29** — Added [2 news events](digests/ai4science/2026/2026-11-29.md), [5 papers](digests/scientific-computer-use/2026/2026-11-29.md), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Remote interfaces and evidence from live calibration.
@@ -14,7 +16,7 @@ Earlier entries follow material dates, backfilled at the repository launch on **
 
 - **2026-11-27** — Added [7 news events](digests/ai4science/2026/2026-11-27.md), [3 papers](digests/scientific-computer-use/2026/2026-11-27.md), [1 survey record](data/catalogs/surveys.csv), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Astronomy workflows and teleoperation records.
 
-- **2026-11-25** — Added [10 news events](digests/ai4science/2026/2026-11-25.md) and [1 paper](digests/scientific-computer-use/2026/2026-11-25.md); 0 revisions or backfilled issues. Added [1 survey catalog record](data/catalogs/surveys.csv). Material extrapolation and formal scientific verification.
+- **2026-11-25** — Added [10 news events](digests/ai4science/2026/2026-11-25.md) and [1 paper](digests/scientific-computer-use/2026/2026-11-25.md); 0 revisions and 0 backfilled issues. Added [1 survey catalog record](data/catalogs/surveys.csv). Material extrapolation and formal scientific verification.
 
 - **2026-11-24** — Added [1 papers](digests/scientific-computer-use/2026/2026-11-24.md) and [8 news events](digests/ai4science/2026/2026-11-24.md); 0 revisions or backfilled issues. Experimental choices, brain science and materials synthesis.
 
@@ -35,7 +37,7 @@ Earlier entries follow material dates, backfilled at the repository launch on **
 
 ## 2026-11-26
 
-- **2026-11-26** — Added [4 research resources](digests/scientific-computer-use/2026/2026-11-26.md) and [7 news events](digests/ai4science/2026/2026-11-26.md); 0 revisions or backfilled issues. Measurement feedback, interfaces and simulation evidence.
+- **2026-11-26** — Added [4 research resources](digests/scientific-computer-use/2026/2026-11-26.md) and [7 news events](digests/ai4science/2026/2026-11-26.md); 0 revisions and 0 backfilled issues. Measurement feedback, interfaces and simulation evidence.
 
 ## 2026-11-21
 

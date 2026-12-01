@@ -4372,5 +4372,102 @@
     "arxiv": "2611.33434",
     "first_published": "2026-11-24",
     "verified_version": "v1"
+  },
+  {
+    "id": "arxiv:2603.21496",
+    "title": "A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems",
+    "url": "https://arxiv.org/abs/2603.21496",
+    "authors": "Seou Choi 等，MIT 电子学研究实验室等",
+    "arxiv": "2603.21496",
+    "first_published": "2026-03-23",
+    "type": "preprint",
+    "verified_version": "v2",
+    "verified_at": "2026-12-01",
+    "evidence": "两组各十次的光学台架测试分别报告移位后重新对准 10/10（平均 2.83 分钟）和旋钮受扰后恢复 9/10（表列平均 3.05 分钟）。机器人程序、电动调节器与相机反馈共同闭合对准回路。",
+    "limitations": "两种扰动使用不同验收标准，未与人工对准或其他控制器比较。远程云接入仍属展望，移植成本未测。",
+    "read_first": "§IV–V、图 5、表 II–III，并与 v1 对照。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "version_date": "2026-11-24"
+  },
+  {
+    "id": "arxiv:2611.36988",
+    "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+    "url": "https://arxiv.org/abs/2611.36988",
+    "authors": "Tao Yu 等，华为 openJiuwen 团队",
+    "arxiv": "2611.36988",
+    "first_published": "2026-11-27",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "openJiuwen 在长程 GUI 操作中保存进度与观察，并检查动作后的实际状态。作者报告完整设置的基准得分为 337.71/361；93 道跨应用题的对照中，完整设置得 83.19，其他两组为 77.08 和 78.08。",
+    "limitations": "主结果来自一次运行。100 步限制只计 GUI 动作，部分消融同时改变进度状态和截图窗口。实验对象为桌面任务。",
+    "read_first": "§4.2–4.4、§5.1–5.3、表 2–3。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "version_date": "2026-11-27"
+  },
+  {
+    "id": "arxiv:2611.35279",
+    "title": "ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets",
+    "url": "https://arxiv.org/abs/2611.35279",
+    "authors": "Paul V. Steimle 等，MPIA、哥廷根大学、ESO 等",
+    "arxiv": "2611.35279",
+    "first_published": "2026-11-25",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "科学团队使用 SPHERE 的后随影像核对 HD 1461 的低显著度点源。初始信噪比为 4.5，文中估计约 3.9σ。2025 年观测未找到对应信号，作者未找到与后随约束相容的稳定轨道。",
+    "limitations": "这是人工组织的实测后随案例。结论依赖观测检测限与轨道约束。4S 方法在该批 SPHERE 数据中未给出显著对比度提升。",
+    "read_first": "§2–4.1.2、图 4 与 §5.3。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "version_date": "2026-11-25"
+  },
+  {
+    "id": "arxiv:2606.09426",
+    "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
+    "url": "https://aclanthology.org/2026.emnlp-main.658/",
+    "authors": "Wanli Li 等，微软亚洲研究院及高校合作者",
+    "arxiv": "2606.09426",
+    "first_published": "2026-06-08",
+    "type": "conference_paper",
+    "verified_version": "v3",
+    "verified_at": "2026-12-01",
+    "evidence": "WeaveBench 在 Linux 虚拟机中让代理操作应用的 GUI 和命令行。114 道题上，同一 Claude Opus 4.7 / OpenClaw 组合的 GUI、CLI 和混合执行成功率为 1.8%、3.5% 和 35.1%。GPT-5.5 同一批轨迹在两种评分证据下为 53.5% 与 33.3%。",
+    "limitations": "任务专门筛选出需要混合界面的流程，界面组的截图负担也不同。实验未直接比较科学服务接口或仪器接入。",
+    "read_first": "§3.3–3.4、§4.3–4.5、图 4 与附录 D.4。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.18653/2026.emnlp-main.658",
+    "version_date": "2026-07-06",
+    "verification": "published proceedings; verified_version refers to the linked arXiv identifier"
+  },
+  {
+    "id": "arxiv:2611.35798",
+    "title": "RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware",
+    "url": "https://arxiv.org/abs/2611.35798",
+    "authors": "Alejandro Lorite-Mora，哥本哈根 IT 大学",
+    "arxiv": "2611.35798",
+    "first_published": "2026-11-26",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "RoboFACTS 用试验声明约束初态、记录字段和有效性检查，并分别在 ROS 2 仿真与实机验证。实机前后记录完整率为 6.3%（174 次）与 86.2%（87 次）；一组 15 条同条件记录中，纳入无效轮次使误差从 71 升至 76 毫米。",
+    "limitations": "场地、前后工作流程和记录契约影响完整率。有效性取决于已实现的检查，未覆盖的故障仍会进入结果。",
+    "read_first": "§3、§4.2–4.5、表 3 与图 2。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "version_date": "2026-11-26"
   }
 ]

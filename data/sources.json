@@ -5935,6 +5935,74 @@
       "evidence_url": "https://warp.xyz/working-with-warp/",
       "evidence_note": "公司说明AI与机器人用于先导优化中的类似物合成，实验反馈改进模型，按交付化合物收费；仍处少量设计伙伴阶段。",
       "checked_at": "2026-11-05"
+    },
+    {
+      "source_id": "S183",
+      "name": "Molecule.one · 研发项目原始材料",
+      "nature": "低频企业研发参考",
+      "region": "波兰",
+      "language": "英文",
+      "priority": "P2",
+      "role": "企业研究报告和公司自述",
+      "discipline_tags": {
+        "生命医药": "未见",
+        "化学": "中",
+        "材料": "未见",
+        "物理": "未见",
+        "地球气候": "未见",
+        "能源": "未见",
+        "数学与科学计算": "未见"
+      },
+      "facet_tags": {
+        "技术": "中",
+        "商业": "中",
+        "金融": "未见",
+        "政策": "未见"
+      },
+      "focus": "药物及合成化学、自动化实验与反应发现",
+      "home_url": "https://www.molecule.one/",
+      "collect_url": "https://www.molecule.one/",
+      "method": "html_agent",
+      "access_status": "历史抽样核验",
+      "observed_frequency": "只核对可见日期样本，频率未推定",
+      "official_frequency": "未声明",
+      "evidence_url": "https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria",
+      "evidence_note": "项目报告记录计算路线建议与实验反馈。样本不足以推定更新频率。",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "S184",
+      "name": "中国农业科学院蔬菜花卉研究所 · 科研与种业项目",
+      "nature": "低频机构项目参考",
+      "region": "中国",
+      "language": "中文",
+      "priority": "P2",
+      "role": "科研机构原始项目公告",
+      "discipline_tags": {
+        "生命医药": "中",
+        "化学": "未见",
+        "材料": "未见",
+        "物理": "未见",
+        "地球气候": "未见",
+        "能源": "未见",
+        "数学与科学计算": "未见"
+      },
+      "facet_tags": {
+        "技术": "中",
+        "商业": "未见",
+        "金融": "未见",
+        "政策": "未见"
+      },
+      "focus": "蔬菜遗传育种、种质资源与AI辅助变量及性状预测",
+      "home_url": "https://ivf.caas.cn/",
+      "collect_url": "https://ivf.caas.cn/xwdt/zhxw/index.htm",
+      "method": "html_agent",
+      "access_status": "历史抽样核验",
+      "observed_frequency": "只核对可见日期样本，频率未推定",
+      "official_frequency": "未声明",
+      "evidence_url": "https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm",
+      "evidence_note": "机构项目页介绍育种模型；综合新闻栏目同时覆盖其他农业工作。",
+      "checked_at": "2026-12-01"
     }
   ],
   "note": "Historical checks; access and frequency may change."
