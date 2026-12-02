@@ -74,3 +74,4 @@
 - [EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware](https://arxiv.org/abs/2611.21845) · [阅读笔记](../digests/scientific-computer-use/2026/2026-11-30.md)
 - [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)

@@ -17,7 +17,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
 | [industry/startups.csv](industry/startups.csv) | 公司主表，49 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，61 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，62 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -110,3 +110,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-11-30 融资资料
 
 补录 2 家公司、3 条融资记录，更新无界进化的最新披露，保留 6 月天使轮。[无界进化 Pre-A](https://shangdaovc.m.icoc.me/cn/h-nd-14889.html)为超亿元约数，[素源矩阵天使轮](https://api3.cls.cn/share/article/2547207?app=stib&os=android&sv=241)为数千万元约数。[律动造物披露](https://www.thepaper.cn/newsDetail_forward_34562985)按两轮合并记录，单轮金额未知。披露日期与交割日期分别理解。
+
+### 2026-12-02 融资资料
+
+补录天序智能 4 月 3 日披露的 [Pre-A 轮](https://www.thecapital.com.cn/news/detail/121914)，与 10 月披露的 Pre-A+ 轮分别记录。数千万元人民币是披露约数，交割日期未知。[投中网](https://www.chinaventure.com.cn/news/113-20261127-394223.html)另报律动造物种子轮，现有两轮合并披露的金额保留，单轮与合并口径之间的对应关系待核。共新增 1 条融资事件、修订 1 条融资事件及 2 条公司记录。

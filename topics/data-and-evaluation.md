@@ -170,3 +170,7 @@
 - [ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets](https://arxiv.org/abs/2611.35279) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys](https://academic.oup.com/mnras/article/552/3/stag1848/8836714) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [Closed-loop weld lobe development in resistance spot welding using large language models](https://arxiv.org/abs/2611.40230) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)

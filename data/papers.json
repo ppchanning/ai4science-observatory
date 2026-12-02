@@ -4469,5 +4469,95 @@
     ],
     "provenance": "ai-assisted-literature-notes",
     "version_date": "2026-11-26"
+  },
+  {
+    "id": "arxiv:2611.36672",
+    "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+    "url": "https://arxiv.org/abs/2611.36672",
+    "authors": "Changyu Yao、Yizhou Wang 等，圣路易斯华盛顿大学",
+    "arxiv": "2611.36672",
+    "first_published": "2026-11-30",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "量子显微镜在同一样品上改变偏置场并重新采集磁图，再将磁图与电子显微图对齐。作者在 70 个可分辨颗粒中看到近十倍的面积归一剩余磁矩差异。",
+    "limitations": "现场测量由实机完成，研究人员选定目标、准备样品并审核计划。磁图与电子显微图的对应仍有矿物归属歧义。",
+    "read_first": "先看偏置场对照与颗粒磁矩拟合，再区分现场采集和历史数据模型测试。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.36787",
+    "title": "Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor",
+    "url": "https://arxiv.org/abs/2611.36787",
+    "authors": "Yichao Guo、Cheng Ye 等，北京量子信息科学研究院、清华大学、中科院理论物理所等",
+    "arxiv": "2611.36787",
+    "first_published": "2026-11-30",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "代理读取中性原子处理器的实测数据，按实验验收条件调整光束，再运行一轮复核。作者在 90 天内记录了 877 项代理参与活动。",
+    "limitations": "877 项包括维护、部分校准和单独核验，不能用作通过次数。未提供同条件人工吞吐量对照。",
+    "read_first": "对照图 3 的活动分类和图 4 的实机校准结果。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "doi:10.1093/mnras/stag1848",
+    "title": "The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys",
+    "url": "https://academic.oup.com/mnras/article/552/3/stag1848/8836714",
+    "authors": "B. Godson、J. Lyman、M. Pursiainen 等，华威大学与 GOTO 合作组",
+    "doi": "10.1093/mnras/stag1848",
+    "first_published": "2026-09-26",
+    "type": "journal_article",
+    "verified_version": "version of record",
+    "verified_at": "2026-12-02",
+    "evidence": "GOTO 自动处理巡天图像后，由观测员选择目标并安排实际光谱跟进。51 个获分类的瞬变中，19 个由 GOTO 自行发现，这组从发现到开始光谱曝光的中位时间为 1.92 天。",
+    "limitations": "目标亮度、望远镜时段和人工取舍都会影响时延。另 32 个目标来自其他巡天，两组选择条件不同。",
+    "read_first": "先看图 2 的 SN 2024cld 时间线与两期目标分组。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.39728",
+    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+    "url": "https://arxiv.org/abs/2611.39728",
+    "authors": "Richard Abrich，OpenAdapt.AI",
+    "arxiv": "2611.39728",
+    "first_published": "2026-12-01",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "作者在会改变持久状态的 GUI 操作前后核对对象与结果。在真实 RDP 连接的两个应用里，105 次预设操作没有写错对象，同时出现 40 次误停。",
+    "limitations": "这组实验全程未调用模型，由数据库提供独立校验。结果涉及预设软件操作，覆盖范围未延伸到仪器或科学结果。",
+    "read_first": "先看 RDP 实验、数据库对照和误停来源。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.40230",
+    "title": "Closed-loop weld lobe development in resistance spot welding using large language models",
+    "url": "https://arxiv.org/abs/2611.40230",
+    "authors": "Zhaochen Yang 等，密歇根大学与通用汽车",
+    "arxiv": "2611.40230",
+    "first_published": "2026-12-01",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "语言模型在由历史测量插值构建的虚拟工作台上选择点焊试验。11 个参考窗口各给 30 次虚拟试验时，Claude 的平均交并比为 0.902，贝叶斯选点及估计基线为 0.871。",
+    "limitations": "虚拟试验没有产生新焊件。模型与基线获得的反馈信息不同，历史照片分类是单独的评估。",
+    "read_first": "先看图 3 的窗口指标和用同一试验记录交叉评估的设计。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

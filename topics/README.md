@@ -2,7 +2,7 @@
 
 主题可重叠，按标题和公开证据建立导航，不宣称分类完备。
 
-- [Scientific agents](scientific-agents.md) — 189 条相关资料
-- [Scientific computer use](computer-use.md) — 56 条相关资料
-- [Remote experiments](remote-experiments.md) — 75 条相关资料
-- [Data & evaluation](data-and-evaluation.md) — 143 条相关资料
+- [Scientific agents](scientific-agents.md) — 192 条相关资料
+- [Scientific computer use](computer-use.md) — 57 条相关资料
+- [Remote experiments](remote-experiments.md) — 78 条相关资料
+- [Data & evaluation](data-and-evaluation.md) — 147 条相关资料

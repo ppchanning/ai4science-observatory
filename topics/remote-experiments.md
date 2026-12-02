@@ -91,3 +91,6 @@
 - [A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems](https://arxiv.org/abs/2603.21496) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets](https://arxiv.org/abs/2611.35279) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [An AI scientist for autonomous quantum microscopy of magnetic minerals](https://arxiv.org/abs/2611.36672) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys](https://academic.oup.com/mnras/article/552/3/stag1848/8836714) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)

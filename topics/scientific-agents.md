@@ -218,3 +218,6 @@
 - [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
+- [An AI scientist for autonomous quantum microscopy of magnetic minerals](https://arxiv.org/abs/2611.36672) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [Closed-loop weld lobe development in resistance spot welding using large language models](https://arxiv.org/abs/2611.40230) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)

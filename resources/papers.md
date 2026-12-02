@@ -243,3 +243,8 @@
 | [ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets](https://arxiv.org/abs/2611.35279) | Paul V. Steimle 等，MPIA、哥廷根大学、ESO 等 | 2026-11-25 | preprint |
 | [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) | Wanli Li 等，微软亚洲研究院及高校合作者 | 2026-06-08 | conference_paper |
 | [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) | Alejandro Lorite-Mora，哥本哈根 IT 大学 | 2026-11-26 | preprint |
+| [An AI scientist for autonomous quantum microscopy of magnetic minerals](https://arxiv.org/abs/2611.36672) | Changyu Yao、Yizhou Wang 等，圣路易斯华盛顿大学 | 2026-11-30 | preprint |
+| [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) | Yichao Guo、Cheng Ye 等，北京量子信息科学研究院、清华大学、中科院理论物理所等 | 2026-11-30 | preprint |
+| [The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys](https://academic.oup.com/mnras/article/552/3/stag1848/8836714) | B. Godson、J. Lyman、M. Pursiainen 等，华威大学与 GOTO 合作组 | 2026-09-26 | journal_article |
+| [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) | Richard Abrich，OpenAdapt.AI | 2026-12-01 | preprint |
+| [Closed-loop weld lobe development in resistance spot welding using large language models](https://arxiv.org/abs/2611.40230) | Zhaochen Yang 等，密歇根大学与通用汽车 | 2026-12-01 | preprint |

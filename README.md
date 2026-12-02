@@ -24,13 +24,13 @@ The collection brings together science news digests, paper reading notes, topica
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-02** — Added [8 news items](digests/ai4science/2026/2026-12-02.md), [5 papers](digests/scientific-computer-use/2026/2026-12-02.md) and [1 historical funding event](data/README.md#2026-12-02-融资资料). Revised 3 industry records. How lab measurements guide the next action.
 - **2026-12-01** — Added [6 news items](digests/ai4science/2026/2026-12-01.md), [5 papers](digests/scientific-computer-use/2026/2026-12-01.md), and [2 sources](resources/sources.md). How experimental failures inform the next round.
 - **2026-11-30** — Added [4 news items](digests/ai4science/2026/2026-11-30.md), [5 papers](digests/scientific-computer-use/2026/2026-11-30.md), [1 platform record](resources/remote-labs.md), [2 company records](data/industry/startups.csv) and [3 funding records](data/industry/funding-events.csv). Revised [1 company record](data/industry/startups.csv) and the [lab guide](guides/remote-lab-access.md). Physical feedback and firmware simulation.
 - **2026-11-29** — Added [2 news events](digests/ai4science/2026/2026-11-29.md), [5 papers](digests/scientific-computer-use/2026/2026-11-29.md), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Remote interfaces and evidence from live calibration.
 - **2026-11-28** — Added [6 news events](digests/ai4science/2026/2026-11-28.md), [5 papers](digests/scientific-computer-use/2026/2026-11-28.md), [1 funding record](data/industry/funding-events.csv), and [1 platform record](resources/remote-labs.md). Revised [3 older news summaries](data/news.json), [1 company record](data/industry/startups.csv) and the [lab guide](guides/remote-lab-access.md). 0 backfilled issues. On-sky scheduling and archival data analysis.
 - **2026-11-27** — Added [7 news events](digests/ai4science/2026/2026-11-27.md), [3 papers](digests/scientific-computer-use/2026/2026-11-27.md), [1 survey record](data/catalogs/surveys.csv), and [1 platform record](resources/remote-labs.md). 0 revisions and 0 backfilled issues. Astronomy workflows and teleoperation records.
 - **2026-11-26** — Added [4 research resources](digests/scientific-computer-use/2026/2026-11-26.md) and [7 news events](digests/ai4science/2026/2026-11-26.md); 0 revisions and 0 backfilled issues. Measurement feedback, interfaces and simulation evidence.
-- **2026-11-25** — Added [10 news events](digests/ai4science/2026/2026-11-25.md) and [1 paper](digests/scientific-computer-use/2026/2026-11-25.md); 0 revisions and 0 backfilled issues. Added [1 survey catalog record](data/catalogs/surveys.csv). Material extrapolation and formal scientific verification.
 <!-- updates-daily:end -->
 
 Last 7 days here; [full update history](CHANGELOG.md). Earlier entries follow material dates, backfilled on **2026-10-10**, when this repository launched.
@@ -69,8 +69,8 @@ Find this skill on [Agent Skill Hub](https://agentskillhub.dev/u/ppchanning/sk/a
 
 | What you want to do | Where to start | What you get |
 | --- | --- | --- |
-| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2026/2026-12-01.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
-| Understand how agents participate in scientific work | [Latest scientific-agent reading notes](digests/scientific-computer-use/2026/2026-12-01.md) | Reading entry points for scientific software, computational workflows, instrument operation, and remote experiments |
+| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2026/2026-12-02.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
+| Understand how agents participate in scientific work | [Latest scientific-agent reading notes](digests/scientific-computer-use/2026/2026-12-02.md) | Reading entry points for scientific software, computational workflows, instrument operation, and remote experiments |
 | Build a reading path around a question | [Topic map](topics/README.md) · [Paper catalog](resources/papers.md) | Papers connected by methods and settings, with original sources for checking claims |
 | Build your own information feed | [Source directory](resources/sources.md) | Institutions, journals, projects, and specialist media, with collection methods and historical verification information |
 | Compare research areas, projects, or industry developments | [Data guide](data/README.md) | Downloadable catalogs of papers, surveys, companies, funding events, jobs, and institutional programs |
@@ -137,9 +137,9 @@ Paper tables may overlap; their row counts cannot be added to obtain a unique pa
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-As of **2026-12-01**: **65 science digests · 578 deduplicated news events · 59 scientific-agent reading issues · 235 bibliography entries · 177 sources · 11 CSV datasets**.
+As of **2026-12-02**: **66 science digests · 586 deduplicated news events · 60 scientific-agent reading issues · 240 bibliography entries · 177 sources · 11 CSV datasets**.
 
-News archives cover 2026-09-22 through 2026-12-01; reading issues cover 2026-09-28 through 2026-12-01. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
+News archives cover 2026-09-22 through 2026-12-02; reading issues cover 2026-09-28 through 2026-12-02. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
 <!-- collection-stats:end -->
 
 ## How to use this repository
