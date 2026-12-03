@@ -248,3 +248,8 @@
 | [The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys](https://academic.oup.com/mnras/article/552/3/stag1848/8836714) | B. Godson、J. Lyman、M. Pursiainen 等，华威大学与 GOTO 合作组 | 2026-09-26 | journal_article |
 | [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) | Richard Abrich，OpenAdapt.AI | 2026-12-01 | preprint |
 | [Closed-loop weld lobe development in resistance spot welding using large language models](https://arxiv.org/abs/2611.40230) | Zhaochen Yang 等，密歇根大学与通用汽车 | 2026-12-01 | preprint |
+| [qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits](https://arxiv.org/abs/2612.01515) | Lorenzo Ballerio 等，TII 量子研究中心、米兰大学、INFN | 2026-12-02 | preprint |
+| [The gravitational-wave optical transient observer (GOTO) data pipeline and workflow for transient discovery](https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag042/8707248) | J. D. Lyman 等，华威大学牵头的 GOTO 合作组 | 2026-06-12 | journal_article |
+| [PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control](https://doi.org/10.1039/d6dd00609d) | Anton V. Ievlev 等，橡树岭国家实验室、密歇根大学、田纳西大学诺克斯维尔分校 | 2026-08-12 | journal_article |
+| [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) | Le Zhou 等，上海交通大学、中国科学技术大学、MemTensor | 2026-12-02 | preprint |
+| [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | Leon Oks、Kelvin Li 等，Cal Poly San Luis Obispo、UC Berkeley、Xero | 2026-12-02 | preprint |

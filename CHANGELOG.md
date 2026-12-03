@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-03** — Added [10 news items](digests/ai4science/2026/2026-12-03.md), [5 papers](digests/scientific-computer-use/2026/2026-12-03.md), and [1 source](resources/sources.md). Measuring coastal pollution and calibrating quantum hardware.
+
 - **2026-12-02** — Added [8 news items](digests/ai4science/2026/2026-12-02.md), [5 papers](digests/scientific-computer-use/2026/2026-12-02.md) and [1 historical funding event](data/README.md#2026-12-02-融资资料). Revised 3 industry records. How lab measurements guide the next action.
 
 - **2026-12-01** — Added [6 news items](digests/ai4science/2026/2026-12-01.md), [5 papers](digests/scientific-computer-use/2026/2026-12-01.md), and [2 sources](resources/sources.md). How experimental failures inform the next round.

@@ -11241,5 +11241,165 @@
       "digests/ai4science/2026/2026-12-02.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-01",
+    "title": "机器学习估算施莱水域底泥微塑料",
+    "original_title": "How much plastic is in the mud? New AI method reveals the Schlei’s microplastic legacy",
+    "url": "https://idw-online.de/en/news881948",
+    "published_at": "2026-12-02T13:51:00+01:00",
+    "date_precision": "分钟；德文首发，英文 14:09 CET",
+    "summary": [
+      "研究团队用 26 个底泥采样点和已有沉积物属性，扩展到约 51 平方公里的 213 个位置。",
+      "研究所转述的约 14.3 吨是模型对研究时点表层底泥（15 厘米）的估算，无法单独归因于 2018 年泄漏。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-02",
+    "title": "远洋渔业无人艇尝试用声呐识别鱼群",
+    "original_title": "我国首艘极地远洋AI探鱼无人艇研制成功",
+    "url": "https://www.stdaily.com/web/gdxw/2026-12/02/content_623187.html",
+    "published_at": "2026-12-02T15:55:37+08:00",
+    "date_precision": "秒",
+    "summary": [
+      "上海海洋大学与中水渔业发布无人艇，研发方介绍模型从声呐回波中识别鱼群分布和深度，再估算资源规模。",
+      "报道给出艇的续航等规格；未量化实海条件下的生物量误差。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-03",
+    "title": "用图算法和神经网络识别质谱中的含钯离子",
+    "original_title": "AI tool spots palladium in chemical mixtures faster, paving the way for more efficient drug and agrochemical synthesis",
+    "url": "https://skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis",
+    "published_at": "2026-12-02",
+    "date_precision": "俄方日期；同机构分发北京时间 12 月 3 日 02:00",
+    "summary": [
+      "Skoltech 报告，算法先把总谱拆成候选峰簇，再用神经网络分类。最佳真实谱测试的 ROC AUC 为 0.99。",
+      "约八倍的处理速度来自模拟数据中对峰拆分的比较，和真实谱分类的评估不同。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-04",
+    "title": "LUNA 用表达数据推断细胞空间布局",
+    "original_title": "Can AI unlock the secrets of how cells organize themselves?",
+    "url": "https://actu.epfl.ch/news/can-ai-unlock-the-secrets-of-how-cells-organize-th/",
+    "published_at": "2026-12-02",
+    "date_precision": "校方日期；外部分发记录为北京时间 12 月 2 日 14:03",
+    "summary": [
+      "EPFL 报道，LUNA 用已有空间表达数据训练，并在有参照的小鼠脑切片上推断细胞分布，案例涉及 11 个解剖区域。",
+      "已报告结果针对二维切片，模型给出位置估计；其中疾病示范的蛋白沉积另经实验检查。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-05",
+    "title": "Genesis Molecular AI 与吉利德扩大计算药物发现合作",
+    "original_title": "Genesis Molecular AI Expands Strategic Collaboration with Gilead Sciences to Advance AI-Driven Drug Discovery",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+    "published_at": "2026-12-02T13:00:00+00:00",
+    "date_precision": "秒",
+    "summary": [
+      "公司公告将合作从三个靶点扩至五个，首付款为 2500 万美元。",
+      "最高 13 亿美元为五个靶点的附条件里程碑上限；公告未披露可比较的实验性能。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-06",
+    "title": "Talus Bio 披露融资和蛋白结合候选筛查",
+    "original_title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
+    "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
+    "published_at": "2026-12-02T13:00:00+00:00",
+    "date_precision": "秒",
+    "summary": [
+      "GeekWire 报道 1400 万美元融资，并转述 10 种蛋白的筛查比较。公司方法为 8 种蛋白找到结合候选，对照方法为 4 种。",
+      "这是小样本结合实验；细胞效应和治疗作用仍是独立的验证问题。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-07",
+    "title": "SmartGait 拟用手机视频研究跌倒风险",
+    "original_title": "$1.2M NIH grant supports new project to predict falls in older adults using smartphones",
+    "url": "https://www.news-medical.net/news/20261202/2412M-NIH-grant-supports-new-project-to-predict-falls-in-older-adults-using-smartphones.aspx",
+    "published_at": "2026-12-02T12:48:00-05:00",
+    "date_precision": "秒",
+    "summary": [
+      "研究团队获 120 万美元资助，计划从手机视频提取步态特征，并跟踪后续跌倒、急诊和受伤。",
+      "公开资料介绍验证设计。计划另用 150 名急诊患者评估准确性及可用性，目前没有报告性能。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-08",
+    "title": "数学研究者讨论 AI 证明的审查与使用",
+    "original_title": "当数学猜想接连被 AI 攻克，研究者该做什么？",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575703.shtm",
+    "published_at": "2026-12-02T15:29:54+08:00",
+    "date_precision": "秒",
+    "summary": [
+      "中国科学报通过访谈介绍长证明核验与关键引理的提炼，以 Komlós 猜想相关的差异理论为背景。",
+      "来源为访谈。文中不同的证明宣称各有核验状态。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-09",
+    "title": "石溪大学介绍用现场数据更新加速器数字孪生的研究计划",
+    "original_title": "One Year into Genesis Mission, Stony Brook Expands Its Role in AI-Powered Scientific Discovery",
+    "url": "https://news.stonybrook.edu/?p=267993",
+    "published_at": "2026-12-02",
+    "date_precision": "美国纽约当地日期；抓取前已上线",
+    "summary": [
+      "周年报道介绍由石溪大学与国家实验室等联合开发的数字孪生，拟结合仿真与加速器传感器观测。",
+      "这是项目方向，现场运行稳定性仍待公开测试。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261203-10",
+    "title": "华盛顿州立大学预告耦合物理与计算病理会议研究",
+    "original_title": "WSU researchers to present five papers at international AI conference",
+    "url": "https://news.wsu.edu/news/2026/12/02/wsu-researchers-to-present-five-papers-at-international-ai-conference/",
+    "published_at": "2026-12-02",
+    "date_precision": "美国华盛顿州当地日期；抓取前已上线",
+    "summary": [
+      "校方介绍学习方法同时预测相互作用的物理场，也介绍旨在保留下游信号的病理切片压缩研究。",
+      "会议预告未报告性能，分别看耦合一致性测试和压缩后任务评估。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

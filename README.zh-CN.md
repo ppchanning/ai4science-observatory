@@ -24,13 +24,13 @@ AI 正在进入科学研究的多个环节：分析数据、构建模型、提�
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-03** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-03.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-03.md)和 [1 个信源](resources/sources.md)。从沿岸污染测量读到量子硬件校准。
 - **2026-12-02** — 新增 [8 条新闻](digests/ai4science/2026/2026-12-02.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-02.md)，补录 [1 条历史融资](data/README.md#2026-12-02-融资资料)，修订 3 条产业记录。看实测结果如何决定下一步操作。
 - **2026-12-01** — 新增 [6 条新闻](digests/ai4science/2026/2026-12-01.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-01.md)和 [2 个信源](resources/sources.md)。看点是实验失败如何反馈到下一轮。
 - **2026-11-30** — 新增 [4 条新闻](digests/ai4science/2026/2026-11-30.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-11-30.md)、[1 条平台证据](resources/remote-labs.md)、[2 条公司记录](data/industry/startups.csv)及 [3 条融资记录](data/industry/funding-events.csv)。修订 [1 条公司记录](data/industry/startups.csv)和[实验室指南](guides/remote-lab-access.zh-CN.md)。看点是实机反馈与固件仿真。
 - **2026-11-29** — 新增 [2 条新闻](digests/ai4science/2026/2026-11-29.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-11-29.md)及 [1 条平台证据](resources/remote-labs.md)，0 条修订，0 期补录。看点是远程接口与实机标定的证据范围。
 - **2026-11-28** — 新增 [6 条新闻](digests/ai4science/2026/2026-11-28.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-11-28.md)和 [1 条融资](data/industry/funding-events.csv)、[1 条平台证据](resources/remote-labs.md)，修订 [3 条旧新闻摘要](data/news.json)、[1 条公司记录](data/industry/startups.csv)与[实验室指南](guides/remote-lab-access.zh-CN.md)，0 期补录。看点是实地望远镜排程与历史数据分析。
 - **2026-11-27** — 新增 [7 条新闻](digests/ai4science/2026/2026-11-27.md)、[3 篇论文](digests/scientific-computer-use/2026/2026-11-27.md)、[1 条综述记录](data/catalogs/surveys.csv)及 [1 条平台证据](resources/remote-labs.md)。0 条资料修订，0 期补录。看点是天文数据分析与远程操作记录。
-- **2026-11-26** — 新增[ 4 项研究资料](digests/scientific-computer-use/2026/2026-11-26.md)及[7 条新闻](digests/ai4science/2026/2026-11-26.md)；修订0，补录0。测量反馈、接口与仿真验收。
 <!-- updates-daily:end -->
 
 首页保留最近 7 天；[查看完整记录](CHANGELOG.zh-CN.md)。 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入，非历史发布记录。
@@ -69,8 +69,8 @@ npx skills add ppchanning/ai4science-observatory --skill ai4science-research
 
 | 你想做什么 | 从哪里开始 | 可以获得什么 |
 | --- | --- | --- |
-| 快速了解最近发生了什么 | [最新 AI4Science 日报](digests/ai4science/2026/2026-12-02.md) | 事件背景、AI 与科学问题的关系、原始来源及证据限制 |
-| 了解 Agent 如何真正参与科研 | [最新科学智能体晨读](digests/scientific-computer-use/2026/2026-12-02.md) | 科学软件、计算流程、仪器操作与远程实验论文的阅读切入点 |
+| 快速了解最近发生了什么 | [最新 AI4Science 日报](digests/ai4science/2026/2026-12-03.md) | 事件背景、AI 与科学问题的关系、原始来源及证据限制 |
+| 了解 Agent 如何真正参与科研 | [最新科学智能体晨读](digests/scientific-computer-use/2026/2026-12-03.md) | 科学软件、计算流程、仪器操作与远程实验论文的阅读切入点 |
 | 围绕问题建立文献路径 | [主题导航](topics/README.md) · [论文目录](resources/papers.md) | 按方法与场景连接论文，回到原文核查结论 |
 | 建立自己的信息跟踪渠道 | [信源目录](resources/sources.md) | 机构、期刊、项目与专业媒体的入口、采集方式及历史核验信息 |
 | 比较领域、项目或产业动向 | [数据指南](data/README.md) | 可下载的论文、综述、公司、融资、岗位与机构项目目录 |
@@ -137,9 +137,9 @@ npx skills add ppchanning/ai4science-observatory --skill ai4science-research
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-截至 **2026-12-02**：**66 期科学日报 · 586 个去重新闻事件 · 60 期科学智能体晨读 · 240 项晨读书目 · 177 个信源 · 11 份 CSV 数据集**。
+截至 **2026-12-03**：**67 期科学日报 · 596 个去重新闻事件 · 61 期科学智能体晨读 · 245 项晨读书目 · 178 个信源 · 11 份 CSV 数据集**。
 
-新闻归档覆盖 2026-09-22 至 2026-12-02；晨读覆盖 2026-09-28 至 2026-12-02。日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引与结构化数据一起维护。
+新闻归档覆盖 2026-09-22 至 2026-12-03；晨读覆盖 2026-09-28 至 2026-12-03。日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引与结构化数据一起维护。
 <!-- collection-stats:end -->
 
 ## How to use this repository

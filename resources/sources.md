@@ -184,3 +184,5 @@
 - [Molecule.one · 研发项目原始材料](https://www.molecule.one/) · S183 · 项目报告记录计算路线建议与实验反馈。样本不足以推定更新频率。 [项目资料](https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria)。核查：2026-12-01。
 
 - [中国农业科学院蔬菜花卉研究所 · 科研与种业项目](https://ivf.caas.cn/) · S184 · 机构项目页介绍育种模型；综合新闻栏目同时覆盖其他农业工作。 [项目资料](https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm)。核查：2026-12-01。
+
+- [Skoltech · 科研项目原始新闻](https://www.skoltech.ru/en) · S185 · 官方综合新闻按主题筛选。已核三篇公开样本；更新频率未知。[样本](https://www.skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis)。核查：2026-12-03。

@@ -94,3 +94,6 @@
 - [An AI scientist for autonomous quantum microscopy of magnetic minerals](https://arxiv.org/abs/2611.36672) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
 - [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
 - [The Gravitational-wave Optical Transient Observer (GOTO) Fast Analysis and Spectroscopy of Transients (FAST) Surveys](https://academic.oup.com/mnras/article/552/3/stag1848/8836714) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits](https://arxiv.org/abs/2612.01515) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [The gravitational-wave optical transient observer (GOTO) data pipeline and workflow for transient discovery](https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag042/8707248) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control](https://doi.org/10.1039/d6dd00609d) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)

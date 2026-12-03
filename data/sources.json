@@ -6003,6 +6003,40 @@
       "evidence_url": "https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm",
       "evidence_note": "机构项目页介绍育种模型；综合新闻栏目同时覆盖其他农业工作。",
       "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "S185",
+      "name": "Skoltech · 科研项目原始新闻",
+      "nature": "低频机构项目参考",
+      "region": "俄罗斯",
+      "language": "英文",
+      "priority": "P2",
+      "role": "科研机构原始项目公告",
+      "discipline_tags": {
+        "生命医药": "中",
+        "化学": "中",
+        "材料": "未见",
+        "物理": "未见",
+        "地球气候": "未见",
+        "能源": "未见",
+        "数学与科学计算": "未见"
+      },
+      "facet_tags": {
+        "技术": "中",
+        "商业": "未见",
+        "金融": "未见",
+        "政策": "未见"
+      },
+      "focus": "AI 辅助化学测量、化学研究流程、计算病理与科学实验验证",
+      "home_url": "https://www.skoltech.ru/en",
+      "collect_url": "https://www.skoltech.ru/en/news",
+      "method": "html_agent",
+      "access_status": "入口、正文样本 GET 200",
+      "observed_frequency": "只核对可见日期样本，频率未推定",
+      "official_frequency": "未声明",
+      "evidence_url": "https://www.skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis",
+      "evidence_note": "官方英文新闻是综合栏目。核验钯质谱、化学研究综述、病理图像方法三篇原文及可见日期；本轮为样本基线，完整窗口覆盖待验证。",
+      "checked_at": "2026-12-03"
     }
   ],
   "note": "Historical checks; access and frequency may change."

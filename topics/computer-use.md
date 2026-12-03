@@ -75,3 +75,7 @@
 - [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces](https://aclanthology.org/2026.emnlp-main.658/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-01.md)
 - [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-02.md)
+- [qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits](https://arxiv.org/abs/2612.01515) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [The gravitational-wave optical transient observer (GOTO) data pipeline and workflow for transient discovery](https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag042/8707248) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control](https://doi.org/10.1039/d6dd00609d) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)

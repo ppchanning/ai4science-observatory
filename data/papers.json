@@ -4559,5 +4559,98 @@
       "digests/scientific-computer-use/2026/2026-12-02.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.01515",
+    "title": "qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits",
+    "url": "https://arxiv.org/abs/2612.01515",
+    "authors": "Lorenzo Ballerio 等，TII 量子研究中心、米兰大学、INFN",
+    "arxiv": "2612.01515",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "作者报告超导芯片排障共执行 54 次协议并采集硬件数据 2 小时。移动本振并重新调校后，相邻两比特门误差由 12.7% 降至 3.6%。",
+    "limitations": "单芯片实验缺少同起点的人工对照；此前用于解释现象的 T1 低谷未复测。",
+    "read_first": "§II–III 和表 2–5。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "doi:10.1093/rasti/rzag042",
+    "title": "The gravitational-wave optical transient observer (GOTO) data pipeline and workflow for transient discovery",
+    "url": "https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag042/8707248",
+    "authors": "J. D. Lyman 等，华威大学牵头的 GOTO 合作组",
+    "arxiv": "2603.02330",
+    "first_published": "2026-06-12",
+    "type": "journal_article",
+    "verified_version": "journal",
+    "verified_at": "2026-12-03",
+    "evidence": "GOTO 将光学巡天候选送入筛选与后随流程。图 18 中，从巡天快门关闭到发送后随 API 请求通常约 11 分钟。",
+    "limitations": "该时长止于发出请求，尚有排队、曝光和分析阶段。",
+    "read_first": "期刊 §4.8、§5.3–5.6 及图 17–18。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.1093/rasti/rzag042"
+  },
+  {
+    "id": "doi:10.1039/d6dd00609d",
+    "title": "PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control",
+    "url": "https://doi.org/10.1039/d6dd00609d",
+    "authors": "Anton V. Ievlev 等，橡树岭国家实验室、密歇根大学、田纳西大学诺克斯维尔分校",
+    "arxiv": "2608.12277",
+    "first_published": "2026-08-12",
+    "type": "journal_article",
+    "verified_version": "v2",
+    "verified_at": "2026-12-03",
+    "evidence": "PACE-SIMS 将质量检查嵌入真实二次离子质谱流程。一次 8.1 小时盲测包含 35 次测量，末段 6.7 小时的 28 次测量无现场干预。",
+    "limitations": "是一次真实盲测，缺少同条件人工对照；离子源异常仍触发升级。",
+    "read_first": "作者 v2 §3–5 的检查点和异常案例。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.1039/d6dd00609d",
+    "fulltext_url": "https://arxiv.org/abs/2608.12277v2"
+  },
+  {
+    "id": "arxiv:2612.00870",
+    "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+    "url": "https://arxiv.org/abs/2612.00870",
+    "authors": "Le Zhou 等，上海交通大学、中国科学技术大学、MemTensor",
+    "arxiv": "2612.00870",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "HybridSpec-CUA 在可回退的操作中试用轻量模型。OSWorld 2.0 的作者对照由 51.92 分、64.9 分钟变为 49.68 分、51.0 分钟。",
+    "limitations": "计时跨批次，强模型 token 变化不能直接换算为全部调用成本。",
+    "read_first": "§3.1–3.4 和 §4 表 1–2。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.01503",
+    "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+    "url": "https://arxiv.org/abs/2612.01503",
+    "authors": "Leon Oks、Kelvin Li 等，Cal Poly San Luis Obispo、UC Berkeley、Xero",
+    "arxiv": "2612.01503",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "DC-Bench 从固定轨迹抽出后续决策依赖的动作对。作者报告十二种先前方法最高动作对准确率为 27.9%，DC-Ledger 为 37.5%，完整历史参考为 41.7%。",
+    "limitations": "动作对来自局部轨迹快照；结果不能直接外推到实时科学仪器操作。",
+    "read_first": "§3 表 1 和 §5 表 2。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]
