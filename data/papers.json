@@ -4652,5 +4652,94 @@
       "digests/scientific-computer-use/2026/2026-12-03.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.03137",
+    "title": "Bayesian Optimal Experimental Design for Time-zero determination",
+    "url": "https://arxiv.org/abs/2612.03137",
+    "authors": "Samuel Klein 等",
+    "arxiv": "2612.03137",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "贝叶斯实验设计以实时衍射测量更新泵浦与探针的零时刻估计，并选择下一延时。SLAC 实测的图 5 中，第三次预训练策略约 45 次测量达到约 0.4 ps 的 95% 后验区间宽度，专家扫描约需 250 次。",
+    "limitations": "实测仅含一次专家扫描、三次预训练策略和一次在线策略。每次测量的采集次数可不同，测量数不能换算成全程用时。",
+    "read_first": "图 5 及实测对照。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "doi:10.1093/rasti/rzag072",
+    "title": "ExoClock Unlocked: a project to increase public participation in exoplanet research",
+    "url": "https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag072/8842643",
+    "authors": "Anastasia Kokori 等",
+    "doi": "10.1093/rasti/rzag072",
+    "first_published": "2026-09-28",
+    "type": "journal_article",
+    "verified_version": "2026-10-16 排版校订",
+    "verified_at": "2026-12-04",
+    "evidence": "ExoClock 让参与者选择目标和观测窗口，由远程望远镜执行，再处理光变曲线并提交审核。四年内审核通过的 30 条曲线覆盖 25 颗行星和 7 台望远镜。",
+    "limitations": "论文未给全部观测请求数，无法计算成功率。K2-289b 两次观测相对星历的偏差也不足以确定成因。",
+    "read_first": "表 1、图 5 与从观测请求到审核的流程。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.04217",
+    "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+    "url": "https://arxiv.org/abs/2612.04217",
+    "authors": "Kangjia Zhao 等",
+    "arxiv": "2612.04217",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "基准设置了 207 个虚拟桌面任务。作者对 7 个模型在相同的 61 道任务上比较提示：平均成功率在无提示时为 37.5%，提供场景事实后为 67.9%，再提供用户意图后为 82.2%。",
+    "limitations": "提供事实后的提升无法衡量模型自主识别场景的能力。该对照也没有隔离界面类型。",
+    "read_first": "基准任务的脚本判分与 61 题提示对照。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "url:https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "title": "Accurate Scientific Dataset Curation with Gemini",
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "authors": "Lindsay Willmore 等",
+    "first_published": "2026-12-01",
+    "type": "technical_report",
+    "verified_version": "原始 PDF",
+    "verified_at": "2026-12-04",
+    "evidence": "报告描述了可溯源的批量论文数据整理：先定义字段与提取规则，再合并提取结果，保留每项数据的原文定位。作者使用 12 套专家基准作为参考，报告多论文批处理的平均 F1 为 0.63。",
+    "limitations": "部分未使用技能的对照少一套基准。字段提取和来源定位的核验结果不代表仪器测量得到验证。",
+    "read_first": "先看基准和计分定义，再对照来源定位示例。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "doi:10.21105/joss.09416",
+    "title": "MADSci: A modular Python-based framework to enable autonomous science",
+    "url": "https://joss.theoj.org/papers/10.21105/joss.09416",
+    "authors": "Ryan D. Lewis 等",
+    "doi": "10.21105/joss.09416",
+    "first_published": "2026-03-06",
+    "type": "journal_article",
+    "verified_version": "期刊正式版",
+    "verified_at": "2026-12-04",
+    "evidence": "MADSci 将仪器动作和状态封装为网络节点，并把位置管理、工作流的数据传递和实验记录串接起来。",
+    "limitations": "软件论文给出接口与流程，未量化接入不同仪器的工程量，也没有与图形界面操作作匹配对照。",
+    "read_first": "期刊论文中的软件架构和工作流说明。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

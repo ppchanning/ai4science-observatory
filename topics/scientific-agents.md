@@ -225,3 +225,7 @@
 - [PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control](https://doi.org/10.1039/d6dd00609d) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
 - [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
 - [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-03.md)
+- [Bayesian Optimal Experimental Design for Time-zero determination](https://arxiv.org/abs/2612.03137) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
+- [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
+- [Accurate Scientific Dataset Curation with Gemini](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
+- [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)

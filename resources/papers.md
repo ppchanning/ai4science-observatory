@@ -253,3 +253,8 @@
 | [PACE-SIMS: Checkpoint-Gated Autonomous SIMS Characterization with AI-Agent Quality Control](https://doi.org/10.1039/d6dd00609d) | Anton V. Ievlev 等，橡树岭国家实验室、密歇根大学、田纳西大学诺克斯维尔分校 | 2026-08-12 | journal_article |
 | [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) | Le Zhou 等，上海交通大学、中国科学技术大学、MemTensor | 2026-12-02 | preprint |
 | [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | Leon Oks、Kelvin Li 等，Cal Poly San Luis Obispo、UC Berkeley、Xero | 2026-12-02 | preprint |
+| [Bayesian Optimal Experimental Design for Time-zero determination](https://arxiv.org/abs/2612.03137) | Samuel Klein 等 | 2026-12-02 | preprint |
+| [ExoClock Unlocked: a project to increase public participation in exoplanet research](https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag072/8842643) | Anastasia Kokori 等 | 2026-09-28 | journal_article |
+| [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) | Kangjia Zhao 等 | 2026-12-02 | preprint |
+| [Accurate Scientific Dataset Curation with Gemini](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf) | Lindsay Willmore 等 | 2026-12-01 | technical_report |
+| [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) | Ryan D. Lewis 等 | 2026-03-06 | journal_article |
