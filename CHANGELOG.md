@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-05** — Added [13 news items](digests/ai4science/2026/2026-12-05.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-05.md), and revised [1 company record](data/README.md#2026-12-05-研发合作). Six-week weather outlooks and evidence in scientific workflows.
+
 - **2026-12-04** — Added [1 news item](digests/ai4science/2026/2026-12-04.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-04.md). Crash simulation, Bayesian calibration, and volunteer telescope observations.
 
 - **2026-12-03** — Added [10 news items](digests/ai4science/2026/2026-12-03.md), [5 papers](digests/scientific-computer-use/2026/2026-12-03.md), and [1 source](resources/sources.md). Measuring coastal pollution and calibrating quantum hardware.

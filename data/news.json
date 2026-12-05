@@ -11417,5 +11417,213 @@
       "digests/ai4science/2026/2026-12-04.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-01",
+    "title": "ECMWF 试运行最长六周的机器学习集合预报",
+    "original_title": "AIFS-SUBS: ECMWF’s first machine-learning model for sub-seasonal forecasts",
+    "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+    "published_at": "2026-12-04T09:00:00Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "AIFS-SUBS 面向提前两到六周的天气趋势。ECMWF 已发布试验预报图与模型权重，原文讨论海洋与陆面的缓慢变化为何对这一时段重要。",
+      "四周以后的图例用于表达相对气候基线的可能性变化；单张图不能确定具体地点和日期的天气。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-02",
+    "title": "东北大学介绍面向稀有同位素实验的科研助手 CLARA",
+    "original_title": "This AI assistant team could speed up medicine, energy and security research",
+    "url": "https://news.northeastern.edu/2026/12/04/ai-research-assistant-rare-isotopes/",
+    "published_at": "2026-12-04T19:39:19Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "校方介绍了用多个助手支持束流实验计划、模拟和测量反馈的项目，研究问题包括如何让规划结果接入实际实验管理。",
+      "报道所述 500 小时属于估算，未给出已节省机时的对照结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-03",
+    "title": "台州报道化学实验线中的 AI 数据反馈",
+    "original_title": "AI当起“研究员” 浙江台州医药产业踏上“智造”突围路",
+    "url": "https://www.chinanews.com/cj/2026/12-04/10742734.shtml",
+    "published_at": "2026-12-04T15:25:55+08:00",
+    "date_precision": "来源时间",
+    "summary": [
+      "中新社现场报道介绍了把化学反应数据反馈给模型、用于下一轮条件选择的实验流程。",
+      "现场案例提供流程线索，尚无统一的跨实验对照来评估提高幅度。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-04",
+    "title": "阿里巴巴开放百慕大科研模型服务",
+    "original_title": "阿里巴巴向全球科学家开放科研大模型服务",
+    "url": "https://www.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html",
+    "published_at": "2026-12-04T13:05:26+08:00",
+    "date_precision": "来源时间",
+    "summary": [
+      "新华社以 MIPLIB 优化问题为例报道服务开放，读者可沿报道区分科学问题求解与一般问答。",
+      "服务开放和单个示例不足以说明跨学科性能，具体表现需看对应任务及比较条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-05",
+    "title": "研究人员用语言模型模拟洪灾风险下的家庭决策",
+    "original_title": "Researchers use AI to simulate household decisions about flood risk",
+    "url": "https://phys.org/news/2026-12-ai-simulate-household-decisions.html",
+    "published_at": "2026-12-04",
+    "date_precision": "来源当地日期",
+    "summary": [
+      "报道介绍新泽西流域案例，在模拟中给家庭设置决策条件，并讨论居民调查可作为现实参照。",
+      "模拟回答反映模型在设定条件下的行为，无法代替观察到的家庭长期选择。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-06",
+    "title": "数学研究者讨论 AI 与数学文献的整理",
+    "original_title": "What AI can do for math: a deep clean-up and a big cultural change",
+    "url": "https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/",
+    "published_at": "2026-12-04T12:00:00Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "作者讨论证明搜索、形式化和引文核查如何影响既有数学结果的复用。",
+      "文章是研究者观点，适合了解文献和证明工作流，其中没有统一的工具性能评估。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-07",
+    "title": "Mark Braverman 讨论 AI 辅助证明后的问题选择",
+    "original_title": "Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
+    "url": "https://scottaaronson.blog/?p=10448",
+    "published_at": "2026-12-04T17:57:46Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "作者用重复博弈中的研究经历说明，检索、验算和起草证明加速后，提出值得验证的数学猜想仍需要判断。",
+      "这是署名评论，例子不提供 AI 独立解题能力的统计估计。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-08",
+    "title": "OpenMath 发起人解释为何公开未完成的数学研究",
+    "original_title": "Why I Started OpenMath: Making Unfinished Mathematics Public",
+    "url": "https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/",
+    "published_at": "2026-12-04T15:00:00Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "作者介绍将半成品、研究笔记和讨论作为公开协作入口，背景包括模型加速部分核验和写作。",
+      "公开研究过程的提议可以用于比较协作方式；笔记中的结论仍需按原有证明标准审查。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-09",
+    "title": "伏羲·星辰在轨天气预报项目发布采访回访",
+    "original_title": "Can a weather forecast be made in space? Chinese researchers have launched an AI model to find out.",
+    "url": "https://aiforkind.org/stories/fuxi-orbit-onboard-weather-forecast/",
+    "published_at": "2026-12-04T10:02:00Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "AI for Good 回访 7 月发射的项目，介绍研究团队在卫星端直接处理观测输入以减少下传等待的思路。",
+      "这是既有发射后的专题，报道的小范围测试不能说明全球预报性能。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-10",
+    "title": "MIT 介绍机器学习预测孕期并发症的研究",
+    "original_title": "Could AI be used to predict pregnancy complications?",
+    "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "published_at": "2026-12-03T22:00:00Z",
+    "date_precision": "来源时间",
+    "summary": [
+      "MIT 介绍了利用研究数据探索孕期风险预测的机器学习工作。",
+      "该报道是研究入口，实际临床应用需要单独验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-11",
+    "title": "钱德拉团队用机器学习辅助描述 X 射线天文图像",
+    "original_title": "Chandra Press Room :: Chandra Team Uses Machine Learning to Describe Cosmic Images Faster :: 03 December 2026",
+    "url": "https://chandra.harvard.edu/press/26_releases/press_120326.html",
+    "published_at": "2026-12-03T15:25:00-05:00",
+    "date_precision": "来源时间",
+    "summary": [
+      "团队尝试用模型生成观测图像的描述，再由工作人员审阅，目标是让档案更便于检索和再利用。",
+      "生成描述的效率属于档案工作流证据，不等于新天体发现或测量精度的提高。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-12",
+    "title": "梅奥报告胆管癌分子分型的机器学习概念验证",
+    "original_title": "New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible",
+    "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
+    "published_at": "2026-12-04",
+    "date_precision": "来源当地日期",
+    "summary": [
+      "机构报道介绍了美中两地共 249 例研究数据，并讨论用较小的 20 项 RNA 特征集合重现分型。",
+      "这项概念验证涉及分型研究，需要进一步验证临床决策用途。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261205-13",
+    "title": "研究团队用物理约束加快声场预测",
+    "original_title": "Researchers develop physics-informed AI for faster acoustic simulations",
+    "url": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html",
+    "published_at": "2026-12-04",
+    "date_precision": "来源当地日期",
+    "summary": [
+      "全北大学供稿介绍用数值模拟样本训练模型并结合波动方程校正，应用于不同频率及空间条件下的声传播。",
+      "本次是对 9 月论文的解读。数值场景的加速不能直接外推到未验证的实际空间。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-05.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

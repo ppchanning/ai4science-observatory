@@ -100,3 +100,5 @@
 - [Bayesian Optimal Experimental Design for Time-zero determination](https://arxiv.org/abs/2612.03137) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
 - [ExoClock Unlocked: a project to increase public participation in exoplanet research](https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag072/8842643) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
 - [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
+- [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [A True Arbitrary Waveform Programmable Pulsed NMR and NQR Setup for Undergraduate Instruction](https://arxiv.org/html/2612.02897v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)

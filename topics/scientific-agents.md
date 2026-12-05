@@ -229,3 +229,7 @@
 - [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
 - [Accurate Scientific Dataset Curation with Gemini](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
 - [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
+- [Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/html/2612.04936v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens](https://arxiv.org/html/2612.05904v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers](https://arxiv.org/html/2612.04426v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)

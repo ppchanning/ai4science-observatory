@@ -258,3 +258,8 @@
 | [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) | Kangjia Zhao 等 | 2026-12-02 | preprint |
 | [Accurate Scientific Dataset Curation with Gemini](https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf) | Lindsay Willmore 等 | 2026-12-01 | technical_report |
 | [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) | Ryan D. Lewis 等 | 2026-03-06 | journal_article |
+| [Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/html/2612.04936v1) | 中国人民大学、深圳大学、微软亚洲研究院 | — | preprint |
+| [Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens](https://arxiv.org/html/2612.05904v1) | ETH Zurich、marimo/CoreWeave、Carnegie Mellon University | — | preprint |
+| [LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers](https://arxiv.org/html/2612.04426v1) | Guancheng Chen、Yeyu Wang（论文署名独立研究者） | — | preprint |
+| [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) | RobotEra RUA Team | — | preprint |
+| [A True Arbitrary Waveform Programmable Pulsed NMR and NQR Setup for Undergraduate Instruction](https://arxiv.org/html/2612.02897v1) | University of Illinois Urbana-Champaign 物理系 | — | preprint |

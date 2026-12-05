@@ -114,3 +114,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-02 融资资料
 
 补录天序智能 4 月 3 日披露的 [Pre-A 轮](https://www.thecapital.com.cn/news/detail/121914)，与 10 月披露的 Pre-A+ 轮分别记录。数千万元人民币是披露约数，交割日期未知。[投中网](https://www.chinaventure.com.cn/news/113-20261127-394223.html)另报律动造物种子轮，现有两轮合并披露的金额保留，单轮与合并口径之间的对应关系待核。共新增 1 条融资事件、修订 1 条融资事件及 2 条公司记录。
+
+### 2026-12-05 研发合作
+
+更新英矽智能 1 条公司记录，收录与 Hansa Biopharma 的研发合作公告。交易金额、进度和验证结果未披露。[合作方公告](https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-and-insilico-medicine-to-create-novel-ai-designed-enzymes/)
