@@ -11625,5 +11625,94 @@
       "digests/ai4science/2026/2026-12-05.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261206-01",
+    "title": "用模拟液滴训练图像表面张力测量",
+    "original_title": "UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster",
+    "url": "https://www.hawaii.edu/news/2026/12/04/ai-measure-surface-tension-droplets/",
+    "published_at": "2026-12-04T16:09:34-10:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "AiDSA 用已知物理参数生成液滴轮廓，训练模型从照片估算表面张力。校方在所述 GPU 批处理中报告单图分析耗时 0.24 毫秒，比对照拟合快逾百倍。",
+      "该数字衡量批量图像分析。实际逐滴反馈还要计入成像、传输和校准。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      "https://doi.org/10.1016/j.jcis.2026.142085"
+    ]
+  },
+  {
+    "id": "A4S-20261206-02",
+    "title": "四维光滑庞加莱猜想出现待复核的反例主张",
+    "original_title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "published_at": "2026-12-05",
+    "date_precision": "day",
+    "summary": [
+      "OpenAI 公开了有关异型四维球面的手稿和 Lean 材料，提出区分拓扑等价空间光滑结构的论证。",
+      "报道时独立审阅仍在进行。可检查已公开材料与形式验证实际覆盖的识别条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      "https://github.com/openai/math/pull/7"
+    ]
+  },
+  {
+    "id": "A4S-20261206-03",
+    "title": "科研评论讨论模型搜索与研究者验证的分工",
+    "original_title": "AI科研成果井喷，人类科学家何为",
+    "url": "https://www.news.cn/politics/20261205/dfdcc6e154ea41b3b4b5691c9dfee77b/c.html",
+    "published_at": "2026-12-05T08:32:02+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "新华网转载的《半月谈》评论以离散几何、流体方程和实验数据为例，讨论模型怎样扩展候选解与假设的搜索。",
+      "这是署名机构评论。各案例的学术状态应分别查证，实验数据还要核对测量误差和样本条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261206-04",
+    "title": "广州医学 AI 大会披露跨机构数据建设计划",
+    "original_title": "2026大湾区（官洲）医学人工智能大会在广州举行",
+    "url": "https://gd.people.com.cn/n2/2026/1205/c123932-41770902.html",
+    "published_at": "2026-12-05T18:03+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "会上披露未来三年建设 100 个数据集的目标。大会报道用已有病理图像模型与独立检测配对的案例说明样本溯源为何重要。",
+      "100 个为规划数量，后续应查证实际数据集、医院划分和外部验证证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      "https://www.kingmed.com.cn/web/news_x/p_6407.html"
+    ]
+  },
+  {
+    "id": "A4S-20261206-05",
+    "title": "维拉尼讨论数学训练与开放验证工具",
+    "original_title": "Cédric Villani, Fields Medal laureate: In the face of AI, 'we must restore the great mathematical edifice'",
+    "url": "https://www.lemonde.fr/en/opinion/article/2026/12/05/cedric-villani-fields-medal-laureate-in-the-face-of-ai-we-must-restore-the-great-mathematical-edifice_6795835_23.html",
+    "published_at": "2026-12-05T04:40:01+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "维拉尼在《世界报》的署名观点讨论数学工具怎样影响学生训练和论文审查，并主张研究者能访问和检验工具产生的论证。",
+      "本文为观点。阅读时可分别检查原始论证、独立复核与工具开放程度。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

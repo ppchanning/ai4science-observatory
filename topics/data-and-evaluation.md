@@ -187,3 +187,6 @@
 - [Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens](https://arxiv.org/html/2612.05904v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
 - [LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers](https://arxiv.org/html/2612.04426v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
 - [A True Arbitrary Waveform Programmable Pulsed NMR and NQR Setup for Undergraduate Instruction](https://arxiv.org/html/2612.02897v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [AT 2016blu: Accretion-powered Outbursts in a Luminous Blue Variable and Compact Object Binary](https://arxiv.org/html/2608.20469v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [Development of a Novel High Angular Resolution Tracking System at the CERN SPS North Area Test Beam](https://arxiv.org/html/2611.35286v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)

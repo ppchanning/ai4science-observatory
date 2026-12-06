@@ -263,3 +263,8 @@
 | [LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers](https://arxiv.org/html/2612.04426v1) | Guancheng Chen、Yeyu Wang（论文署名独立研究者） | — | preprint |
 | [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) | RobotEra RUA Team | — | preprint |
 | [A True Arbitrary Waveform Programmable Pulsed NMR and NQR Setup for Undergraduate Instruction](https://arxiv.org/html/2612.02897v1) | University of Illinois Urbana-Champaign 物理系 | — | preprint |
+| [AT 2016blu: Accretion-powered Outbursts in a Luminous Blue Variable and Compact Object Binary](https://arxiv.org/html/2608.20469v1) | Mojgan Aghakhanloo、Nathan Smith 等；弗吉尼亚大学、亚利桑那大学等，利用 Chandra | 2026-11-09 | journal_article |
+| [Development of a Novel High Angular Resolution Tracking System at the CERN SPS North Area Test Beam](https://arxiv.org/html/2611.35286v1) | CERN Beam Instrumentation Group 等 | 2026-11-25 | preprint |
+| [Constellation: The Autonomous Control and Data Acquisition System for Dynamic Experimental Setups](https://arxiv.org/html/2601.06494v1) | Simon Spannagel 等；DESY、CERN、Fermilab 等 | 2026-05 | journal_article |
+| [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) | Penn State、清华大学、Oregon State University、AG2.ai 等 | 2026-12-03 | preprint |
+| [Visplot: A visibility plot and observation scheduling tool for astronomical observatories](https://arxiv.org/html/2604.14151v2) | Nordic Optical Telescope、Isaac Newton Group 等 | 2026-10-20 | journal_article |

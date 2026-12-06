@@ -233,3 +233,4 @@
 - [Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens](https://arxiv.org/html/2612.05904v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
 - [LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers](https://arxiv.org/html/2612.04426v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
 - [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)

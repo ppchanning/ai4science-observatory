@@ -83,3 +83,6 @@
 - [MADSci: A modular Python-based framework to enable autonomous science](https://joss.theoj.org/papers/10.21105/joss.09416) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-04.md)
 - [Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens](https://arxiv.org/html/2612.05904v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
 - [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/html/2612.06021v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-05.md)
+- [Constellation: The Autonomous Control and Data Acquisition System for Dynamic Experimental Setups](https://arxiv.org/html/2601.06494v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [Visplot: A visibility plot and observation scheduling tool for astronomical observatories](https://arxiv.org/html/2604.14151v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
