@@ -86,3 +86,6 @@
 - [Constellation: The Autonomous Control and Data Acquisition System for Dynamic Experimental Setups](https://arxiv.org/html/2601.06494v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [Visplot: A visibility plot and observation scheduling tool for astronomical observatories](https://arxiv.org/html/2604.14151v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)

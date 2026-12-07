@@ -106,3 +106,6 @@
 - [Development of a Novel High Angular Resolution Tracking System at the CERN SPS North Area Test Beam](https://arxiv.org/html/2611.35286v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [Constellation: The Autonomous Control and Data Acquisition System for Dynamic Experimental Setups](https://arxiv.org/html/2601.06494v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [Visplot: A visibility plot and observation scheduling tool for astronomical observatories](https://arxiv.org/html/2604.14151v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [Real-time active learning for optimised spectroscopic follow-up: Enhancing early SN Ia classification with the Fink broker](https://doi.org/10.1017/pasa.2025.20) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)

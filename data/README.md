@@ -16,8 +16,8 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
-| [industry/startups.csv](industry/startups.csv) | 公司主表，49 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，62 条 |
+| [industry/startups.csv](industry/startups.csv) | 公司主表，50 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，63 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -118,3 +118,9 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-05 研发合作
 
 更新英矽智能 1 条公司记录，收录与 Hansa Biopharma 的研发合作公告。交易金额、进度和验证结果未披露。[合作方公告](https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-and-insilico-medicine-to-create-novel-ai-designed-enzymes/)
+
+### 2026-12-07 目录更新
+
+补录 1 家公司和 1 条融资事件。英集动力融资由[云岫资本供稿](https://www.36kr.com/p/4092065712667272)称为 C 轮，[投资界](https://vc.pedaily.cn/invest/466610.html)条目标题和字段称 C+ 轮。保留轮次差异，人民币亿元级为披露量级，交割日未知。
+
+修订被引文献库 1 条既有记录 CP00627。[OpenReview 会议记录](https://openreview.net/forum?id=c8P9NQVtmnO)支持该论文发表于 ICLR 2021，[arXiv 预印本](https://arxiv.org/abs/2010.08895)首发于 2020 年。被引数保持原快照口径。

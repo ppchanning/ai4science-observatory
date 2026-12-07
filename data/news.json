@@ -11714,5 +11714,280 @@
       "digests/ai4science/2026/2026-12-06.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261207-01",
+    "title": "机器学习将莫桑比克卫星蒸散发估算细化至 20 米",
+    "original_title": "Machine learning downscales satellite evapotranspiration to 20 meters in Mozambique",
+    "url": "https://scienmag.com/machine-learning-downscales-satellite-evapotranspiration-to-20-meters-in-mozambique/",
+    "published_at": "2026-12-06T10:12:05+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "在两处灌区，研究用 CatBoost 将约 300 米的 WaPOR 估算细化到 20 米。时间留出测试剔除极弱信号时段后，对 WaPOR 20 米产品的平均决定系数约为 0.62，两地相对均方根误差约 24%。",
+      "参考值也是卫星估算。需要地面观测才能判断田块尺度细节是否可靠。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s43832-026-00470-8"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-02",
+    "title": "青年研究者谈 AI 构思和实地验证",
+    "original_title": "一群不到40岁的科学家，给2030年出了道题",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575928.shtm",
+    "published_at": "2026-12-06T20:30:50+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "腾冲青年科学家论坛采访记录了两种用法：在力学中扩展理论和实验候选，在地球科学中分析观测数据并追踪现场证据。",
+      "报道给出的是研究者的经验，未测量共同的效果指标。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261207-03",
+    "title": "数学评论区分证明发现、理解和教学",
+    "original_title": "Discovering, knowing, inhabiting: the Realm of Mathematics after the Riemann Hypothesis",
+    "url": "https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/",
+    "published_at": "2026-12-06T15:00:00+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "Artur César Fassoni 讨论形式化检查与同行阅读所承担的任务，包括命题对应、关键构造和教学传播。",
+      "黎曼猜想是文中讨论情境。文章代表作者观点，文中提到的数学主张须独立核实。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261207-04",
+    "title": "船载培养中的浮游植物衰减曲线",
+    "original_title": "Machine Learning Shows Marine Phytoplankton Decline Trajectories Are Predictable Across Diverse Oceanic Regimes",
+    "url": "https://scienmag.com/machine-learning-shows-marine-phytoplankton-decline-trajectories-are-predictable-across-diverse-oceanic-regimes/",
+    "published_at": "2026-12-06T01:26:00+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "95 组船载培养中，90 组先达峰值再下降。报道介绍，仅以峰值和距峰值时间拟合衰减，在独立验证中决定系数达 0.78。",
+      "该结果以已观测峰值为起点。预测峰值何时出现及检验开放海域表现需要另外的证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1186/s13717-026-00758-6"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-05",
+    "title": "住院可穿戴记录中的生命体征变化点",
+    "original_title": "Unsupervised algorithm detects vital-sign shifts in 52-patient wearable feasibility study",
+    "url": "https://scienmag.com/unsupervised-algorithm-detects-vital-sign-shifts-in-52-patient-wearable-feasibility-study/",
+    "published_at": "2026-12-06T02:07:20+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "回顾性可行性研究使用 52 名患者的记录。在允许约 25 分钟偏差的对照中，变化点检测召回约 70%、精确率约 44%。",
+      "质量筛选和标注一致性影响解释。平均每天每人算法标记 6.1 个变化点，专家标记约 2.7 个，实际监测效用需前瞻性研究。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1186/s44247-026-00324-2"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-06",
+    "title": "电池离线电量估计并列报告误差和耗时",
+    "original_title": "Physics-Informed Model Reduces Offline Battery Charge Errors Across Drive Cycles",
+    "url": "https://scienmag.com/physics-informed-model-reduces-offline-battery-charge-errors-across-drive-cycles/",
+    "published_at": "2026-12-06T07:18:57+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "研究按完整驾驶循环留出测试。报告单电芯最大均方根误差为 0.78 个百分点，公开数据集为 1.02 个百分点。",
+      "完整估算流程比所比较的两种卡尔曼滤波方法慢约 53–73 倍。温度与老化条件的迁移仍待核查。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s11581-026-07667-w"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-07",
+    "title": "代理模型加速一批 180 纳米电路模拟指标的预测",
+    "original_title": "Explainable Surrogate Model Predicts Simulated 180-nm CMOS Circuit Metrics 426 Times Faster",
+    "url": "https://scienmag.com/explainable-surrogate-model-predicts-simulated-180-nm-cmos-circuit-metrics-426-times-faster/",
+    "published_at": "2026-12-06T04:20:31+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "研究覆盖 10 类电路的 21,000 条仿真记录。同批比较中，详细仿真约 48.3 分钟，训练后的批量推理约 6.8 秒，训练另需约 82 秒。",
+      "报道的约 426 倍限于批量推理对照。面积标签主要随电路类别固定，新布局或工艺的表现未知。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s10791-026-10824-4"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-08",
+    "title": "神经网络拟合 11 种条件下的纳米流体剖面",
+    "original_title": "Deep learning surrogate approximates Eyring-Powell nanofluid flow solutions across eleven cases",
+    "url": "https://scienmag.com/deep-learning-surrogate-approximates-eyring-powell-nanofluid-flow-solutions-across-eleven-cases/",
+    "published_at": "2026-12-06T12:37:33+00:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "模型拟合经典求解器产生的速度、温度和浓度剖面。11 种参数情形内的留出点，无量纲均方根误差约 0.000093 至 0.00341。",
+      "随机留出的是既有参数情形内的坐标。未测试新参数组合或真实设备。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1186/s11671-026-05211-3"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261207-09",
+    "title": "雪后城市声音的声学解读",
+    "original_title": "听雪：北京雪落无声背后的声学物理AI问题",
+    "url": "https://blog.sciencenet.cn/blog-1375795-1564053.html",
+    "published_at": "2026-12-06T16:34:00+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "科学网署名博客以新雪孔隙和近地温度梯度说明声音吸收与传播可能怎样变化，并讨论这些因素对声学 AI 的约束。",
+      "这是解释性博客。真实声场还受声源、交通和天气影响，手机自动增益也会改变录音的声级可比性。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261207-10",
+    "title": "线上生物医学 AI 研讨会公布议程",
+    "original_title": "Cell Press × 邵逸夫医院｜聚焦人工智能与生物医学前沿",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/575905.shtm",
+    "published_at": "2026-12-06T11:49:25+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "会议预告列出智能病理、癌症机制建模及细胞状态研究等主题，可作为了解所用数据与科学问题的入口。",
+      "来源为会务预告，所列内容是拟报告议题。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261204-02",
+    "title": "机器人与主动学习联动测量合金活性",
+    "original_title": "Roboter-Messsystem beschleunigt die Suche nach neuen Katalysatoren",
+    "url": "https://news.rub.de/presseinformationen/wissenschaft/2026-12-03-materialforschung-roboter-messsystem-beschleunigt-die-suche-nach-neuen-katalysatoren",
+    "published_at": "2026-12-03T09:44:00+01:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "鲁尔大学波鸿的实验平台让机械臂更换样品，由主动学习选择下一处电化学测量位置。",
+      "该报道描述一个合金体系上的概念验证。测量的节省能否迁移到其他材料和反应，仍需实验。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1002/anie.6024376"
+      }
+    ]
+  },
+  {
+    "id": "A4S-20261204-03",
+    "title": "育种团队介绍知识模型的使用场景",
+    "original_title": "让AI“拜师学艺”：一位青年科学家的育种大模型攻关记",
+    "url": "https://finance.eastmoney.com/a/202612033946700060.html",
+    "published_at": "2026-12-03T19:54:00+08:00",
+    "date_precision": "timestamp",
+    "summary": [
+      "周慧报道了崖州湾实验室团队如何把育种文献与专家经验用于农业模型，并在种业机构试用。",
+      "会上举出的效率案例针对知识整理。选种决策与田间表现需要各自的评估。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261204-04",
+    "title": "管理学研究者讨论怎样组织 AI 分析",
+    "original_title": "Stop chatting, start directing: Business researchers share the key to smarter AI insights",
+    "url": "https://phys.org/news/2026-12-chatting-business-key-smarter-ai.html",
+    "published_at": "2026-12-03",
+    "date_precision": "publisher_day",
+    "summary": [
+      "阿尔伯塔大学研究者在采访中建议先界定问题、明确约束，再迭代比较模型提出的解释和建议。",
+      "这是采访与方法建议。报道没有给出统一任务和可复算的效果对照。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261204-05",
+    "title": "3billion 预告罕见病文献辅助研究",
+    "original_title": "3billion to Present MODIFINDER,an AI Agent for Drug Target Discovery, at NeurIPS 2026",
+    "url": "https://cms.3billion.io/3billion-neurips-2026-modifinder-ai-drug-discovery-2/",
+    "published_at": "2026-12-03",
+    "date_precision": "publisher_day",
+    "summary": [
+      "公司预告将在 NeurIPS 介绍用于整理罕见病研究证据和形成假设的工具。",
+      "来源是发布方预告。文献层面的结果仍需要独立分析与实验确认。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261204-06",
+    "title": "数学评论回顾基础危机与研究规范",
+    "original_title": "The Second Crisis of Mathematics",
+    "url": "https://proofsandprompts.com/2026/12/03/the-second-crisis-of-mathematics/",
+    "published_at": "2026-12-03T12:00:00Z",
+    "date_precision": "timestamp",
+    "summary": [
+      "Anton Steinfadt 以约 1900 年的数学基础论争为参照，讨论 AI 对数学实践、理解和同行规范提出的问题。",
+      "这是数学哲学评论。开场所述数学主张需要由相应原始研究单独核实。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

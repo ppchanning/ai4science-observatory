@@ -268,3 +268,8 @@
 | [Constellation: The Autonomous Control and Data Acquisition System for Dynamic Experimental Setups](https://arxiv.org/html/2601.06494v1) | Simon Spannagel 等；DESY、CERN、Fermilab 等 | 2026-05 | journal_article |
 | [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) | Penn State、清华大学、Oregon State University、AG2.ai 等 | 2026-12-03 | preprint |
 | [Visplot: A visibility plot and observation scheduling tool for astronomical observatories](https://arxiv.org/html/2604.14151v2) | Nordic Optical Telescope、Isaac Newton Group 等 | 2026-10-20 | journal_article |
+| [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645) | Monika Soraisam 等；Gemini、NSF NOIRLab、Rubin、LCO 等 | 2026-06-26 | preprint |
+| [Real-time active learning for optimised spectroscopic follow-up: Enhancing early SN Ia classification with the Fink broker](https://doi.org/10.1017/pasa.2025.20) | Anais Möller 等；Swinburne/OzGrav、CNRS、澳大利亚国立大学 | 2025-03-20 | journal_article |
+| [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735) | Riccardo D’Ercole 等；ESA Φ-lab、North Carolina State University | 2026-12-02 | preprint |
+| [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) | Jesse Oinonen；University of Oulu | 2026-11-16 | masters_thesis |
+| [In a New Light: Recursive Goal Branching for Scientific Discovery](https://arxiv.org/html/2612.05089) | Zijie Xing 等；大连理工大学、A*STAR | 2026-12-03 | preprint |

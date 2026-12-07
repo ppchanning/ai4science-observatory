@@ -4919,5 +4919,97 @@
       "digests/scientific-computer-use/2026/2026-12-06.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2606.28645",
+    "title": "GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time",
+    "url": "https://arxiv.org/html/2606.28645",
+    "first_published": "2026-06-26",
+    "type": "preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "GOATS 将 Rubin 告警、目标筛选、后随观测请求与光谱归约串接。AT 2026hnt 的请求在告警后 34 分钟内提交，光谱从触发请求到可获取约 1–2 小时。",
+    "limitations": "来自两晚实台案例。低信噪比 LCO 光谱未采用，Gemini 光谱分离后与 Ic 型匹配。案例缺少工作量对照，当前接入资格和排期未知。",
+    "read_first": "第 II–III 节、图 17–18 和表 1。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2606.28645",
+    "fulltext_url": "https://arxiv.org/html/2606.28645v1",
+    "verified_version": "v1",
+    "team": "Monika Soraisam 等；Gemini、NSF NOIRLab、Rubin、LCO 等"
+  },
+  {
+    "id": "arxiv:2502.19555",
+    "title": "Real-time active learning for optimised spectroscopic follow-up: Enhancing early SN Ia classification with the Fink broker",
+    "url": "https://doi.org/10.1017/pasa.2025.20",
+    "first_published": "2025-03-20",
+    "type": "journal_article",
+    "verified_at": "2026-12-07",
+    "evidence": "Fink 以主动学习帮助挑选需要光谱标签的候选源。第 5.2 节比较 92 个 Fink 标签与至少 127 个 TNS 标签，使用相同初始模型和独立测试集。",
+    "limitations": "进入最终闭环的另一个统计口径为 90 个标签，其中部分来自既有光谱。曲线将标签可用时间统一设为请求次日，不能据此估计实台等待。",
+    "read_first": "第 4.2–4.5 和 5.1–5.3 节，图 2–3。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2502.19555",
+    "doi": "10.1017/pasa.2025.20",
+    "verified_version": "期刊版；预印本 v2",
+    "team": "Anais Möller 等；Swinburne/OzGrav、CNRS、澳大利亚国立大学"
+  },
+  {
+    "id": "arxiv:2612.03735",
+    "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+    "url": "https://arxiv.org/html/2612.03735",
+    "first_published": "2026-12-02",
+    "type": "preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "在 261 道地球观测题和 12 种配置上，将工具轨迹及最终答案合并评测，最高得分 0.856/2。EVE 的多代理对照优于单代理，对 Mistral-Small-3.2 的同类对照方向相反。",
+    "limitations": "不可核查的证据与缺答按规则归零。论文缺少同口径 GUI 对照和跨会话验证。",
+    "read_first": "第 3–4 节、表 1–3 和附录 A。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.03735",
+    "fulltext_url": "https://arxiv.org/html/2612.03735v1",
+    "verified_version": "v1",
+    "team": "Riccardo D’Ercole 等；ESA Φ-lab、North Carolina State University"
+  },
+  {
+    "id": "url:https://oulurepo.oulu.fi/handle/11111/60220",
+    "title": "On-chip closed-loop calibration for RF front-end production test time reduction",
+    "url": "https://oulurepo.oulu.fi/handle/11111/60220",
+    "first_published": "2026-11-16",
+    "type": "masters_thesis",
+    "verified_at": "2026-12-07",
+    "evidence": "台架测试把射频芯片校准部分移至片上闭环。单次与八次平均的设定分别有 88.9% 和 96.7% 落在对应的最常见设定上，八次平均含设置与加载约 400 ms。",
+    "limitations": "约 20 秒参照来自前代芯片的外置测试估算，缺少同芯片对照。台架样本不足以估计生产线上效果。",
+    "read_first": "第 4.1.3–4.2 节、表 6–9。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "team": "Jesse Oinonen；University of Oulu"
+  },
+  {
+    "id": "arxiv:2612.05089",
+    "title": "In a New Light: Recursive Goal Branching for Scientific Discovery",
+    "url": "https://arxiv.org/html/2612.05089",
+    "first_published": "2026-12-03",
+    "type": "preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "代理在探索途中根据现有证据把主目标展开为附加研究目标。相同底模和近似输出 token 预算下，60 题各运行三次，作者科学评分为 48.01，两个对照为 45.84 和 44.94。",
+    "limitations": "推理预算接近只约束计算侧。任务均值不足以判断各研究方向的效果，作者实验也未衡量真实仪器成本。",
+    "read_first": "第 3–4 节、表 1 与附录 C 表 A3。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.05089",
+    "fulltext_url": "https://arxiv.org/html/2612.05089v1",
+    "verified_version": "v1",
+    "team": "Zijie Xing 等；大连理工大学、A*STAR"
   }
 ]

@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-07** — Added [10 news items](digests/ai4science/2026/2026-12-07.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-07.md). Satellite estimates and telescope follow-up. The catalogs also gained [1 company and 1 funding entry](data/README.md#2026-12-07-目录更新) and corrected [1 existing citation record](data/README.md#2026-12-07-目录更新). Backfilled [5 additional items in the December 4 issue](digests/ai4science/2026/2026-12-04.md).
+
 - **2026-12-06** — Added [5 news items](digests/ai4science/2026/2026-12-06.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-06.md). Droplet imaging, proof review, and instrument control.
 
 - **2026-12-05** — Added [13 news items](digests/ai4science/2026/2026-12-05.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-05.md), and revised [1 company record](data/README.md#2026-12-05-研发合作). Six-week weather outlooks and evidence in scientific workflows.

@@ -190,3 +190,8 @@
 - [AT 2016blu: Accretion-powered Outbursts in a Luminous Blue Variable and Compact Object Binary](https://arxiv.org/html/2608.20469v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [Development of a Novel High Angular Resolution Tracking System at the CERN SPS North Area Test Beam](https://arxiv.org/html/2611.35286v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
 - [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/html/2612.06015v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-06.md)
+- [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [Real-time active learning for optimised spectroscopic follow-up: Enhancing early SN Ia classification with the Fink broker](https://doi.org/10.1017/pasa.2025.20) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [In a New Light: Recursive Goal Branching for Scientific Discovery](https://arxiv.org/html/2612.05089v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
