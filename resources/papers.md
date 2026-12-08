@@ -273,3 +273,8 @@
 | [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735) | Riccardo D’Ercole 等；ESA Φ-lab、North Carolina State University | 2026-12-02 | preprint |
 | [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) | Jesse Oinonen；University of Oulu | 2026-11-16 | masters_thesis |
 | [In a New Light: Recursive Goal Branching for Scientific Discovery](https://arxiv.org/html/2612.05089) | Zijie Xing 等；大连理工大学、A*STAR | 2026-12-03 | preprint |
+| [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) | Rohith Nama 等，Amazon | 2026-12-04 | arXiv 预印本 |
+| [Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM–Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9](https://arxiv.org/abs/2612.07189) | Shun Inoue 等，NASA Goddard 与多任务仪器团队 | 2026-12-04 | arXiv 预印本 |
+| [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) | Junyi Zhang 等，UC Berkeley、Carnegie Mellon、Magenta Labs | 2026-12-04 | arXiv 预印本 |
+| [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180) | Yu Yan 等，中山大学、上海理工大学、江南大学 | 2026-12-04 | arXiv 预印本 |
+| [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) | Jianpeng Chen 等，香港中文大学（深圳） | 2026-12-04 | arXiv 预印本 |

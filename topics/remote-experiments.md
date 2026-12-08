@@ -109,3 +109,5 @@
 - [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [Real-time active learning for optimised spectroscopic follow-up: Enhancing early SN Ia classification with the Fink broker](https://doi.org/10.1017/pasa.2025.20) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM–Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9](https://arxiv.org/abs/2612.07189) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)

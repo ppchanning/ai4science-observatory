@@ -195,3 +195,7 @@
 - [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [In a New Light: Recursive Goal Branching for Scientific Discovery](https://arxiv.org/html/2612.05089v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM–Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9](https://arxiv.org/abs/2612.07189) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)

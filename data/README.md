@@ -17,7 +17,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
 | [industry/startups.csv](industry/startups.csv) | 公司主表，50 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，63 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，64 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -124,3 +124,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 补录 1 家公司和 1 条融资事件。英集动力融资由[云岫资本供稿](https://www.36kr.com/p/4092065712667272)称为 C 轮，[投资界](https://vc.pedaily.cn/invest/466610.html)条目标题和字段称 C+ 轮。保留轮次差异，人民币亿元级为披露量级，交割日未知。
 
 修订被引文献库 1 条既有记录 CP00627。[OpenReview 会议记录](https://openreview.net/forum?id=c8P9NQVtmnO)支持该论文发表于 ICLR 2021，[arXiv 预印本](https://arxiv.org/abs/2010.08895)首发于 2020 年。被引数保持原快照口径。
+
+### 2026-12-08 融资资料
+
+按[中国证券报披露](https://finance.eastmoney.com/a/202612073949227088.html)与[第一财经报道](https://www.yicai.com/brief/103470652.html)，补录开物纪 1 条 Pre-A 轮融资记录，更新其既有公司记录并保留 3 月天使+轮。近 1 亿美元为本轮披露的约数，交割日未知。公司披露的资金用途涉及研发装备及材料产业化，研究与工艺效果仍待验证。

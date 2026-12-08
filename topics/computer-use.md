@@ -89,3 +89,6 @@
 - [GOATS: The next generation software infrastructure for time-domain astronomy at Gemini/NOIRLab. Application to alerts from Vera C. Rubin Observatory's Legacy Survey of Space and Time](https://arxiv.org/html/2606.28645v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](https://arxiv.org/html/2612.03735v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)

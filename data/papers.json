@@ -5011,5 +5011,110 @@
     "fulltext_url": "https://arxiv.org/html/2612.05089v1",
     "verified_version": "v1",
     "team": "Zijie Xing 等；大连理工大学、A*STAR"
+  },
+  {
+    "id": "arxiv:2612.06911",
+    "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+    "authors": "Rohith Nama 等，Amazon",
+    "arxiv": "2612.06911",
+    "url": "https://arxiv.org/abs/2612.06911",
+    "fulltext_url": "https://arxiv.org/html/2612.06911v1",
+    "first_published": "2026-12-04",
+    "verified_version": "v1",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "将短暂工具空值和持续空值分开注入评测，观察执行框架如何通过重试或备用路径改变最终分数。主测覆盖 1,938 个任务；短暂空值的三模型复查中，恢复提示挽回了 57–70% 的失分。",
+    "limitations": "部分题面线索直接提示答案；永久故障时放弃操作在实际工作中有代价。理想备用源也无法代表每个设施都具备的服务。",
+    "read_first": "§2.3、§3、§4.3–4.5、图4",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.07189",
+    "title": "Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM–Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9",
+    "authors": "Shun Inoue 等，NASA Goddard 与多任务仪器团队",
+    "arxiv": "2612.07189",
+    "url": "https://arxiv.org/abs/2612.07189",
+    "fulltext_url": "https://arxiv.org/html/2612.07189v1",
+    "first_published": "2026-12-04",
+    "verified_version": "v1",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "联合拟合 PKS 2155-304 与 G21.5-0.9 的观测，比较 XRISM 与其他 X 射线观测站的有效面积。作者报告 Xtend 和 Resolve 在约定中高能段的差异分别在 4% 和 7% 内，低于 2.3 keV 则达到 13% 和 18%。",
+    "limitations": "这是两个特定天体及闸阀关闭配置下的交叉标定。应用结论时需要保留波段、背景与设备配置。",
+    "read_first": "§2–5、表14–15",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.07934",
+    "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+    "authors": "Junyi Zhang 等，UC Berkeley、Carnegie Mellon、Magenta Labs",
+    "arxiv": "2612.07934",
+    "url": "https://arxiv.org/abs/2612.07934",
+    "fulltext_url": "https://arxiv.org/html/2612.07934v1",
+    "first_published": "2026-12-04",
+    "verified_version": "v1",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "把机器人调用扩展到编写并迭代机器人程序，比较模拟器里的调试反馈和硬件执行的抓取结果。作者报告抓取表现随迭代改善，其中 100% 对应可读取 Astra 模拟器内部状态的设定。",
+    "limitations": "真机结果应单独读。研究未量化接入新设施的工程量，也未给出跨设施复用或人类干预成本的稳定估计。",
+    "read_first": "§3–5、图3、图6–7",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.07180",
+    "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
+    "authors": "Yu Yan 等，中山大学、上海理工大学、江南大学",
+    "arxiv": "2612.07180",
+    "url": "https://arxiv.org/abs/2612.07180",
+    "fulltext_url": "https://arxiv.org/html/2612.07180v1",
+    "first_published": "2026-12-04",
+    "verified_version": "v1",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "用地球观测约束和离线评估器测试多卫星排程程序。基准包含 6 个规模、每个规模 5 个实例；在 60 秒限制下，作者报告 DS+DSH 的归一化奖励在各规模居首或并列居首。",
+    "limitations": "线下奖励受实例和约束设定影响；本地开发测试与最终运行预算应分开理解。论文未验证真实卫星调度与在线科学反馈。",
+    "read_first": "§5–6，表3–5",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.07285",
+    "title": "Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE",
+    "authors": "Jianpeng Chen 等，香港中文大学（深圳）",
+    "arxiv": "2612.07285",
+    "url": "https://arxiv.org/abs/2612.07285",
+    "fulltext_url": "https://arxiv.org/html/2612.07285v1",
+    "first_published": "2026-12-04",
+    "verified_version": "v1",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "用语言模型参与变分量子算法中算符的选择，并比较达到相同梯度门槛的评估成本。作者的六氢链例子中，等价能量评估数由 37,249 降至 9,904，能量误差分别为 1.554 和 1.518 mHa。",
+    "limitations": "每种条件仅报告一条轨迹；重复采样、真实量子硬件周转及语言模型成本未计入。",
+    "read_first": "§3.2–3.3、§4.1、图2",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]
