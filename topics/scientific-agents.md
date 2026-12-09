@@ -241,3 +241,7 @@
 - [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
 - [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
 - [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](https://arxiv.org/abs/2612.09490) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild](https://arxiv.org/abs/2612.10165) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](https://arxiv.org/abs/2612.10544) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)

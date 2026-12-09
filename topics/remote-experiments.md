@@ -111,3 +111,5 @@
 - [On-chip closed-loop calibration for RF front-end production test time reduction](https://oulurepo.oulu.fi/handle/11111/60220) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-07.md)
 - [Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM–Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9](https://arxiv.org/abs/2612.07189) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
 - [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
+- [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](https://arxiv.org/abs/2612.09490) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Automation of the “Astro-M” complex telescopes](https://arxiv.org/abs/2612.08299) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)

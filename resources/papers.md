@@ -278,3 +278,8 @@
 | [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) | Junyi Zhang 等，UC Berkeley、Carnegie Mellon、Magenta Labs | 2026-12-04 | arXiv 预印本 |
 | [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180) | Yu Yan 等，中山大学、上海理工大学、江南大学 | 2026-12-04 | arXiv 预印本 |
 | [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) | Jianpeng Chen 等，香港中文大学（深圳） | 2026-12-04 | arXiv 预印本 |
+| [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](https://arxiv.org/abs/2612.09490) | Gan Zhang 等，GreenDynamics、UNSW、UC Berkeley、EPFL、Argonne 等 | 2026-12-06 | arXiv 预印本 |
+| [Automation of the “Astro-M” complex telescopes](https://arxiv.org/abs/2612.08299) | E. V. Emelianov、T. A. Fatkhullin，SAO RAS | 2026-12-04 | arXiv 预印本 |
+| [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) | Jinmyeong An、Solee Im、Seonjeong Hwang，Samsung Electronics、KT 与独立研究者 | 2026-12-07 | arXiv 预印本 |
+| [Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild](https://arxiv.org/abs/2612.10165) | Shigang Ou 等，中科院物理所、深势科技、AI for Science Institute、北航等 | 2026-12-07 | arXiv 预印本 |
+| [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](https://arxiv.org/abs/2612.10544) | Tousif Islam、Digvijay Wadekar，得州大学奥斯汀分校 | 2026-12-02 | arXiv 预印本 |

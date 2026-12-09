@@ -12193,5 +12193,175 @@
       "digests/ai4science/2026/2026-12-08.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-01",
+    "title": "多模型估算北极积雪深度，降低海冰厚度的平均偏差",
+    "original_title": "Multi-model Arctic snow depth estimates reduce mean sea ice thickness bias",
+    "url": "https://tc.copernicus.org/articles/20/7341/2026/",
+    "published_at": "2026-12-08T13:22:00Z",
+    "date_precision": "second",
+    "discipline": "地球与环境",
+    "summary": [
+      "用四类模型把卫星观测转为 2012–2021 年泛北极雪深估计。在其他假设固定的海冰厚度敏感性试算中，替换雪深输入使平均偏差由约 36 厘米降至 4–7 厘米。",
+      "与实地浮标在 25 公里网格比较时相关较弱，平均偏差的改善不能外推到每个局地测点。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-02",
+    "title": "GSK与牛津大学成立大型战略联盟，加快医学研究与创新",
+    "original_title": "GSK and Oxford create major strategic alliance to accelerate medical research and innovation",
+    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "date_precision": "second",
+    "discipline": "生命科学",
+    "summary": [
+      "双方公告将生物统计、医学 AI 和临床研究纳入同一联盟，涵盖超过 100 名研究人员，累计投入超过 1 亿英镑。",
+      "首批给药属于独立实验医学项目的进度。投入与项目进展由合作方披露，疗效仍待研究。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-03",
+    "title": "礼来参投的Epana携1.18亿美元亮相，希望改进传统自身免疫病治疗",
+    "original_title": "Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments",
+    "url": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
+    "published_at": "2026-12-08T11:00:00+00:00",
+    "date_precision": "second",
+    "discipline": "产业与融资",
+    "summary": [
+      "行业报道披露 Epana 携 1.18 亿美元资金亮相，将用模型整理患者免疫测量资料，形成可检验的细胞状态假设。",
+      "报道未披露临床前项目或具体适应症。融资金额描述研发资源，机制与治疗效果需另外验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-04",
+    "title": "工程团队开发AI工具，为未来癌症疗法设计偶联药物",
+    "original_title": "Penn Engineers Develop New AI Tool to Design Conjugate Drugs for Future Cancer Therapies",
+    "url": "https://www.engineering.upenn.edu/stories/penn-engineers-develop-new-ai-tool-to-design-conjugate-drugs",
+    "published_at": "2026-12-08",
+    "date_precision": "day",
+    "discipline": "药物研发",
+    "summary": [
+      "宾大团队在校方报道中介绍偶联分子候选的计算筛选，比较两类研发任务中联合考虑部件与分别挑选部件的差异。",
+      "候选通过计算筛选仍需合成与实验验证。校方列举的已上市药物属于独立案例。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-05",
+    "title": "针对年轻人的科研焦虑，高校专家表示：AI浪潮下应锚定真正有价值的研究",
+    "original_title": "针对年轻人的科研焦虑，高校专家表示：AI浪潮下应锚定真正有价值的研究",
+    "url": "https://www.stdaily.com/web/2026-12/08/content_626007.html",
+    "published_at": "2026-12-08T07:47:40+08:00",
+    "date_precision": "second",
+    "discipline": "科研工作流",
+    "summary": [
+      "科技日报报道 12 月 6 日圆桌对话。与会者从样本、机制与验证出发，讨论研究者如何审查模型提出的候选解释。",
+      "这是论坛观点报道，提供科研训练讨论素材，无对照数据可估计工具效果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-06",
+    "title": "野外光谱可以估算森林土壤颗粒有机碳，矿物结合有机碳仍较难估算",
+    "original_title": "Field Spectroscopy Predicts Forest Soil Particulate Carbon, While Mineral-Associated Estimates Lag",
+    "url": "https://scienmag.com/field-spectroscopy-predicts-forest-soil-particulate-carbon-while-mineral-associated-estimates-lag/",
+    "published_at": "2026-12-08T13:28:10Z",
+    "date_precision": "second",
+    "discipline": "地球与环境",
+    "summary": [
+      "长白山七处林地的 624 份样品用于比较实验室与现场光谱。现场重新校准后，颗粒有机碳和矿物结合有机碳的内部测试最高 R² 为 0.90 和 0.71，独立年份为 0.62 和 0.46。",
+      "水分、土层和矿物散射影响复用。独立年份结果更接近读者面对的新采样条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-07",
+    "title": "塞内加尔土壤水分预测中，简单模型匹配或超过深度混合模型",
+    "original_title": "Simpler Models Match or Outperform Deep Hybrid in Senegal Soil Moisture Forecasts",
+    "url": "https://scienmag.com/simpler-models-match-or-outperform-deep-hybrid-in-senegal-soil-moisture-forecasts/",
+    "published_at": "2026-12-08T19:47:29Z",
+    "date_precision": "second",
+    "discipline": "农业",
+    "summary": [
+      "用塞内加尔四块相邻农地约 31 天旱季观测，按时间先后测试短期湿度预测。四个传感器上简单梯度提升与深度混合模型的平均绝对误差约 0.41 和 0.57 个百分点。",
+      "只有单地点旱季数据，浇水启动时误差更集中，跨季节和跨站点能力待测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-08",
+    "title": "AI模型在中国西秦岭造山带圈定找金靶区",
+    "original_title": "AI Model Flags Gold Targets in China’s West Qinling Orogen",
+    "url": "https://scienmag.com/ai-model-flags-gold-targets-in-chinas-west-qinling-orogen/",
+    "published_at": "2026-12-08T19:49:40Z",
+    "date_precision": "second",
+    "discipline": "地球与环境",
+    "summary": [
+      "西秦岭研究以空间分块验证并对照地质构造。某阈值下高分区约占研究区 11%，覆盖约 89% 的已知矿点和矿化钻孔。",
+      "高分是野外调查优先级。已知点覆盖和初查线索不足以估计资源量。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-09",
+    "title": "中心复合设计与机器学习预测形状记忆合金驱动器性能",
+    "original_title": "CCD optimization and machine learning predict SMA actuator performance",
+    "url": "https://scienmag.com/ccd-optimization-and-machine-learning-predict-sma-actuator-performance/",
+    "published_at": "2026-12-08T21:14:58+00:00",
+    "date_precision": "second",
+    "discipline": "材料工程",
+    "summary": [
+      "用 13 组形状记忆合金实体实验设计配合合成样本训练回归器。研究以拉力和迟滞共同评价，在独立确认点上梯度提升对两个响应的平均相对误差约 12.4%。",
+      "独立确认仅 1 个点，靠近参数空间边缘。仅预测迟滞时，受测支持向量回归误差更低。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261209-10",
+    "title": "机器学习在实验室太阳能热水器试验中跟踪热水产量",
+    "original_title": "Machine Learning Tracks Hot Water Output in Lab Solar Heater Test",
+    "url": "https://bioengineer.org/machine-learning-tracks-hot-water-output-in-lab-solar-heater-test/",
+    "published_at": "2026-12-08T19:28:19Z",
+    "date_precision": "second",
+    "discipline": "能源工程",
+    "summary": [
+      "从小型太阳能热水装置受控记录中估计出水温度和累计水量。共 372 条样本，约四分之一留出，随机森林的两项 RMSE 约为 0.58°C 和 0.19 升。",
+      "留出样本来自同一套恒定光照和角度的自然循环记录。室外天气与用水负荷变化尚需复查。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]
