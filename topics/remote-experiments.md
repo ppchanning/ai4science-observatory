@@ -113,3 +113,5 @@
 - [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
 - [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](https://arxiv.org/abs/2612.09490) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
 - [Automation of the “Astro-M” complex telescopes](https://arxiv.org/abs/2612.08299) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Automating Imaging Sensor Characterization with Bayesian Optimization](https://doi.org/10.1088/1748-0221/21/10/p10012) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)

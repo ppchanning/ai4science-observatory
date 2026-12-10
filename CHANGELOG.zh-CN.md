@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-10** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-10.md)与 [5 篇论文](digests/scientific-computer-use/2026/2026-12-10.md)。从聚变光谱回读到压痕仪自主测量。另收录 [1 家公司及 1 条融资记录](data/README.md#2026-12-10-融资资料)和 [4 项平台证据](resources/remote-labs.md#goats--gemini-program-platform--aeon)。
+
 - **2026-12-09** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-09.md)与 [5 篇论文](digests/scientific-computer-use/2026/2026-12-09.md)。从跨年份校准读到闭环实验验收。
 
 - **2026-12-08** — 新增 [12 条新闻](digests/ai4science/2026/2026-12-08.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-08.md)及 [1 条融资记录](data/README.md#2026-12-08-融资资料)，更新开物纪既有公司记录。从材料筛选读到仪器交叉标定与科学软件核验。

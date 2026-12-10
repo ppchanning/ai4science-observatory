@@ -203,3 +203,8 @@
 - [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
 - [Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild](https://arxiv.org/abs/2612.10165) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
 - [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](https://arxiv.org/abs/2612.10544) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Automating Imaging Sensor Characterization with Bayesian Optimization](https://doi.org/10.1088/1748-0221/21/10/p10012) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data](https://arxiv.org/abs/2612.13605v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)

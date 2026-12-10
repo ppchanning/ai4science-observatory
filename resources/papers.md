@@ -283,3 +283,8 @@
 | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) | Jinmyeong An、Solee Im、Seonjeong Hwang，Samsung Electronics、KT 与独立研究者 | 2026-12-07 | arXiv 预印本 |
 | [Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild](https://arxiv.org/abs/2612.10165) | Shigang Ou 等，中科院物理所、深势科技、AI for Science Institute、北航等 | 2026-12-07 | arXiv 预印本 |
 | [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](https://arxiv.org/abs/2612.10544) | Tousif Islam、Digvijay Wadekar，得州大学奥斯汀分校 | 2026-12-02 | arXiv 预印本 |
+| [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) | 田纳西大学诺克斯维尔分校与 Sandia 国家实验室 | 2026-11-22 | arXiv 预印本 |
+| [Automating Imaging Sensor Characterization with Bayesian Optimization](https://doi.org/10.1088/1748-0221/21/10/p10012) | Fermilab、芝加哥大学等 | 2025-09-25 | 期刊论文 |
+| [Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data](https://arxiv.org/abs/2612.13605v1) | NASA Goddard、Clarity Orbital、ADNET | 2026-12-08 | arXiv 预印本 |
+| [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) | Kejing Xia 等 | 2026-12-07 | arXiv 预印本 |
+| [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230v1) | 华侨大学、上海交通大学及合作机构 | 2026-12-08 | arXiv 预印本 |

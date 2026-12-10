@@ -140,6 +140,58 @@
       "interface": "预约时段内可通过 Python 操作获授权的设备，部署者可以单独配置设备组访问。",
       "feedback": "论文展示实体无线电样本用于微调译码器，未报告可复核的逐轮自主仪器决策。",
       "timing_evidence": "每个预约时段 30 分钟。论文的历史排队观察仅覆盖当时已有预约；当前可预约性、费用和个人资格待核。"
+    },
+    {
+      "key": "goats-gemini-gpp",
+      "name": "GOATS × Gemini Program Platform / AEON",
+      "verified_at": "2026-12-07",
+      "source_urls": [
+        "https://goats.readthedocs.io/en/26.10.0/trigger_gemini.html",
+        "https://goats.readthedocs.io/en/26.10.0/appendices/trigger_aeon.html",
+        "https://arxiv.org/html/2606.28645"
+      ],
+      "hardware": "Gemini、LCO 与 SOAR 望远镜。",
+      "interface": "文档说明获批计划可读取 Gemini 的预定义观测。GOATS 经 TOM Toolkit 支持提交 LCO 与 SOAR 观测。该版本的 Gemini 直接和自动触发仍依赖 GPP 支持。",
+      "feedback": "观测状态与文件可返回，研究者可交互分析。作者示例未核验代理自主调整后续曝光。",
+      "timing_evidence": "论文触发至文件可取包含多个环节，不能拆成当前排队、曝光或分析时间。"
+    },
+    {
+      "key": "aps-cnm-synaps-i-26id",
+      "name": "Argonne APS/CNM 26-ID SYNAPS-I",
+      "verified_at": "2026-12-08",
+      "source_urls": [
+        "https://www.anl.gov/article/a-new-kind-of-microscope-agentic-ai-turns-simple-language-into-selfguided-experimentation",
+        "https://www.alcf.anl.gov/news/argonne-puts-genesis-mission-work-its-first-year"
+      ],
+      "hardware": "26-ID 硬 X 射线纳米探针。",
+      "interface": "Argonne 报道自然语言前端通过设施专用集成调度显微测量。",
+      "feedback": "人员装样并划定目标，现场图像经重建分割后决定下一扫描区域，较高风险步骤需人工批准。",
+      "timing_evidence": "机构描述重建达秒级。分项延迟、接入资格及排队未知。"
+    },
+    {
+      "key": "sao-ras-astro-m",
+      "name": "SAO RAS Astro-M",
+      "verified_at": "2026-12-09",
+      "source_urls": [
+        "https://arxiv.org/html/2612.08299v1",
+        "https://arxiv.org/html/2612.08312v1"
+      ],
+      "hardware": "由两台 10Micron 与三台 Astrosib 组成的五镜阵列。",
+      "interface": "作者报告两台 10Micron 已例行运行。三台 Astrosib 仍需组网与调试，统一调度尚待实现。",
+      "feedback": "焦点由新取星像估计，天气可中止观测。夜间运行由人员启动。",
+      "timing_evidence": "两至三小时是报告所述的重对焦间隔。单次操作时间和公众接入条件未知。"
+    },
+    {
+      "key": "kla-imicro-tango-local-network",
+      "name": "KLA iMicro / Tango Controls",
+      "verified_at": "2026-12-10",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.11787v1"
+      ],
+      "hardware": "商用 KLA iMicro 实体纳米压痕仪。",
+      "interface": "独立工作站经实验室局域网连接仪器工作站，后者执行原厂软件操作并导出结果。",
+      "feedback": "论文报告远端薄膜测试的 10 组共 40 个压痕均取得有效导出值。主实验另有初始人工批准和按实测结果选点。",
+      "timing_evidence": "论文所述主实验前八轮各 19.8–22.7 分钟为决策到登记的综合时间。远端测试的独立时延、公开接入与费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

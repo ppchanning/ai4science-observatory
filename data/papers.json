@@ -5221,5 +5221,111 @@
       "digests/scientific-computer-use/2026/2026-12-09.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.11787",
+    "title": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+    "authors": "田纳西大学诺克斯维尔分校与 Sandia 国家实验室",
+    "arxiv": "2612.11787",
+    "url": "https://arxiv.org/abs/2612.11787v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.11787v1",
+    "first_published": "2026-11-22",
+    "verified_version": "v1",
+    "version_date": "2026-11-22",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-10",
+    "evidence": "代理通过受限命令层操作商业纳米压痕仪。主实验有 36 个压痕，其中 32 个在自主授权下执行。第六轮 1/4 个有效，第七轮转向未测区域后 4/4 个有效。",
+    "limitations": "作者报告来自该设备和实验设置。论文未量化迁移接入工时，也无匹配的 API 或人工选点对照。",
+    "read_first": "§§2.1、3.1–3.4、图 5、表 2、补充材料",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2509.21661",
+    "title": "Automating Imaging Sensor Characterization with Bayesian Optimization",
+    "authors": "Fermilab、芝加哥大学等",
+    "arxiv": "2509.21661",
+    "doi": "10.1088/1748-0221/21/10/p10012",
+    "url": "https://doi.org/10.1088/1748-0221/21/10/p10012",
+    "fulltext_url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/10/P10012/pdf#page=2",
+    "first_published": "2025-09-25",
+    "verified_version": "JINST v.o.r.",
+    "version_date": "2026-10-07",
+    "type": "期刊论文",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-10",
+    "evidence": "在成像传感器实测中，贝叶斯优化根据测量反馈选下一组参数。Device 1 的第一次运行有 500 次评估，含 150 次随机和 350 次优化，图 6 用 100 次滑动窗口统计可用比例。",
+    "limitations": "不足 10 小时和传统一周是描述性参照。适用范围依赖已定义的优化目标与专用设备集成。",
+    "read_first": "§§3–5、图 6",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.13605",
+    "title": "Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data",
+    "authors": "NASA Goddard、Clarity Orbital、ADNET",
+    "arxiv": "2612.13605",
+    "url": "https://arxiv.org/abs/2612.13605v1",
+    "fulltext_url": "https://arxiv.org/html/2612.13605v1",
+    "first_published": "2026-12-08",
+    "verified_version": "v1",
+    "version_date": "2026-12-08",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-10",
+    "evidence": "用预制 HiPS 图块在云端浏览六滤镜、487 GB 的天文影像。在 433 Mbit/s、80 ms 与同云区部署条件下，作者记录打开耗时 10–16 秒，示例会话传输 135–198 MB。",
+    "limitations": "计时受图块预制、缓存和网络影响，尚缺同条件查看器对照。",
+    "read_first": "§§III.1、V、VII–VIII、X",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.12163",
+    "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+    "authors": "Kejing Xia 等",
+    "arxiv": "2612.12163",
+    "url": "https://arxiv.org/abs/2612.12163v1",
+    "fulltext_url": "https://arxiv.org/html/2612.12163v1",
+    "first_published": "2026-12-07",
+    "verified_version": "v1",
+    "version_date": "2026-12-07",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-10",
+    "evidence": "作者以 361 个桌面任务各运行三次，检验代理何时需要重新观察。所报告严格成功率由 48.20% 升至 55.03%，平均调用从 24.01 降至 16.49。匹配比较中单独替换奖励时，55.12% 变为 55.03%。",
+    "limitations": "测试限于计算机操作。调用数无法估计实体仪器测量的延迟。",
+    "read_first": "§§4–6、表 1 和 3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.13230",
+    "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+    "authors": "华侨大学、上海交通大学及合作机构",
+    "arxiv": "2612.13230",
+    "url": "https://arxiv.org/abs/2612.13230v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.13230v1",
+    "first_published": "2026-12-08",
+    "verified_version": "v1",
+    "version_date": "2026-12-08",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-10",
+    "evidence": "用证据状态追踪工业齿轮故障诊断的证据和判断更新。作者评估四配置各五条记录，共 20 条轨迹。S18 只有两种配置将太阳轮故障列首，部分证据变更未传递到后续判断。",
+    "limitations": "每配置每案例只有一次运行，初始化和任务措辞有差别。结果适合分析证据传递的失效方式。",
+    "read_first": "§§2、3.1、4.1–4.2、图 17–18、表 5",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

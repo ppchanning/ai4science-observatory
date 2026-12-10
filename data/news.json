@@ -12363,5 +12363,175 @@
       "digests/ai4science/2026/2026-12-09.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-01",
+    "title": "DIII-D 聚变实验的氘光谱分析",
+    "original_title": "Unlocking a decade of data from fusion energy experiments with machine learning",
+    "url": "https://www.pppl.gov/news/2026/unlocking-decade-data-fusion-energy-experiments-machine-learning",
+    "published_at": "2026-12-09",
+    "date_precision": "day",
+    "discipline": "物理",
+    "summary": [
+      "PPPL 报道，模型从 DIII-D 的氘谱估计边缘粒子的温度和流动，把特定谱的分析从数小时缩到数秒。可复用的档案涵盖十二年以上、超过 750 次实验。",
+      "计时针对既有谱的处理。档案开放了比较不同边缘状态的机会，科研结论还取决于实验条件和测量验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-02",
+    "title": "用预测碎片谱给未知分子候选排序",
+    "original_title": "A better way to identify unknown molecules",
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+    "published_at": "2026-12-09T10:00:00Z",
+    "date_precision": "second",
+    "discipline": "化学",
+    "summary": [
+      "ICEBERG 2.0 预测候选结构的碎片谱，再与实测串联质谱匹配。MIT 报道的最佳基准条件下，正确结构进入前十名的比例为 92%。",
+      "候选排序受采集条件和候选库约束。鉴定仍需用标准品或其他证据确认。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-03",
+    "title": "用拉曼光谱给双层石墨烯扭角分档",
+    "original_title": "Generative AI Decodes Structural Fingerprints in Quantum Materials",
+    "url": "https://www.tohoku.ac.jp/en/press/generative_ai_decodes_structural_fingerprints_in_quantum_materials.html",
+    "published_at": "2026-12-09",
+    "date_precision": "day",
+    "discipline": "材料",
+    "summary": [
+      "团队以 209 条实测谱和 4,000 条生成谱训练分类器，区分单层和三档双层扭角。报道的十折验证准确率为 99.8%，指定合成噪声下为 99.6%。",
+      "评估针对粗分档和指定扰动。更细的角度区分或换仪器后的表现仍待验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-04",
+    "title": "用神经算子从含噪量子读数识别周期",
+    "original_title": "AI method helps recover hidden information from quantum computations",
+    "url": "https://api.via.tt.se/pressmeddelande/4682328/ai-method-helps-recover-hidden-information-from-quantum-computations?lang=en&publisherId=3236652",
+    "published_at": "2026-12-09T12:45:19+01:00",
+    "date_precision": "second",
+    "discipline": "物理",
+    "summary": [
+      "傅里叶神经算子处理寻阶输出。对整数 1351 的模拟试验中，正确比例从 19% 升至 34%。五台 IBM 设备的 101 组配置中，正确组数从 35 升至 53。",
+      "两组统计分别来自模拟样例和实机配置。结果针对测量后处理，推广至其他量子任务需要额外证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-05",
+    "title": "《2026研究前沿》归纳 123 个研究议题",
+    "original_title": "中国科学院报告研判123个科学研究前沿",
+    "url": "https://www.news.cn/politics/20261209/81492dd2b1084560b2032d2dbf723a70/c.html",
+    "published_at": "2026-12-09T21:13:33+08:00",
+    "date_precision": "second",
+    "discipline": "科研方法",
+    "summary": [
+      "报告依据文献活动等证据，列出 11 个方向的 110 个热点及 13 个新兴前沿。联合发布方以天气、作物基因组预测和蛋白质语言模型说明 AI 的不同用途。",
+      "共被引等指标描述研究议题的形成。具体方法的科学表现需查各项原始研究。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-06",
+    "title": "追踪污水厂中 177 种药物及相关化合物",
+    "original_title": "From measurements to machine learning: mapping the fate of 177 pharmaceuticals in wastewater treatment plants",
+    "url": "https://www.brightsurf.com/news/LN2403Y1/from-measurements-to-machine-learning-mapping-the-fate-of-177-pharmaceuticals-in-wastewater-treatment-plants.html",
+    "published_at": "2026-12-09",
+    "date_precision": "day",
+    "discipline": "地球与气候",
+    "summary": [
+      "研究覆盖四个城市的 179 份水样和 68 份污泥。二级处理环节的药物质量去除比例为 60.0%–93.5%，最终出水仍有约 7.8%–14.1%。",
+      "用分子描述量预测去除时，纳入污泥后的决定系数为 0.81，外部 27 种药物上为 0.66。工况和介质差异仍需单独核验。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-07",
+    "title": "用非接触呼吸信号研究用药组的睡眠差异",
+    "original_title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+    "published_at": "2026-12-09T16:25:00Z",
+    "date_precision": "second",
+    "discipline": "生命医药",
+    "summary": [
+      "团队以配对呼吸和脑电训练模型。来源称数据含 20,552 人、62,606 夜，药物使用组与对照组的两两区分率为 84%，外部数据为 87%。",
+      "结果按研究数据的组别排序计算，受用药记录、个体差异和测量条件约束。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-08",
+    "title": "航展报道高光谱影像的分析流程",
+    "original_title": "高光谱数据从获取向智能分析和场景应用延伸",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576116.shtm",
+    "published_at": "2026-12-09T22:49:52+08:00",
+    "date_precision": "second",
+    "discipline": "地球与气候",
+    "summary": [
+      "报道以西光光谱地球平台为例，介绍把多波段影像和地理信息用于水体、农业和矿物等专题。报道列出西光贰号01星的 10 米空间和 7 纳米光谱分辨率。",
+      "参数描述传感器的观测能力。场景识别效果需要分任务公开样本和实地核验。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-09",
+    "title": "行业演讲讨论科学模拟和学习计算的分工",
+    "original_title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "published_at": "2026-12-09T18:24:25+08:00",
+    "date_precision": "second",
+    "discipline": "科研方法",
+    "summary": [
+      "报道以气象工作流说明怎样先做物理模拟，再组织数据用于学习和推理。演讲同时讨论精度、带宽和调度。",
+      "来源是行业演讲及记者整理。实际时间与成本收益仍需用可比任务测量。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261210-10",
+    "title": "回顾性研究用病理切片细分乳腺癌风险",
+    "original_title": "An AI Model May Improve Treatment Selection for Intermediate-risk, HR-positive, HER2-negative Breast Cancer",
+    "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/an-ai-model-may-improve-treatment-selection-for-intermediate-risk-hr-positive-her2-negative-breast-cancer/",
+    "published_at": "2026-12-09",
+    "date_precision": "day",
+    "discipline": "生命医药",
+    "summary": [
+      "AACR 会讯称，模型以 21 个队列近 13,000 人的数据训练，并在 TAILORx 的 6,735 人记录上回顾性检验。4,515 名中间风险患者中识别出 478 名特定高风险患者。",
+      "该历史亚组治疗结局比对的风险比为 0.53，95% 置信区间 0.31–0.91。前瞻性决策和患者获益尚未证实。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-10.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

@@ -94,3 +94,6 @@
 - [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-08.md)
 - [Automation of the “Astro-M” complex telescopes](https://arxiv.org/abs/2612.08299) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
 - [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
+- [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data](https://arxiv.org/abs/2612.13605v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)

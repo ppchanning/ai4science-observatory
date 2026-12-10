@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-10** — Added [10 news items](digests/ai4science/2026/2026-12-10.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-10.md). Reading fusion spectra and operating a nanoindenter. Also added [1 company and 1 funding record](data/README.md#2026-12-10-融资资料) and [4 platform evidence entries](resources/remote-labs.md#goats--gemini-program-platform--aeon).
+
 - **2026-12-09** — Added [10 news items](digests/ai4science/2026/2026-12-09.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-09.md). Cross-year calibration and closed-loop experimental checks.
 
 - **2026-12-08** — Added [12 news items](digests/ai4science/2026/2026-12-08.md), [5 papers](digests/scientific-computer-use/2026/2026-12-08.md), and [1 funding record](data/README.md#2026-12-08-融资资料). Updated the existing Kairos Materials entry. Materials screening, instrument calibration, and scientific software evidence.
