@@ -208,3 +208,8 @@
 - [Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data](https://arxiv.org/abs/2612.13605v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents](https://arxiv.org/abs/2612.14957v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values](https://arxiv.org/abs/2612.14449v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)

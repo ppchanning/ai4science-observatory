@@ -5327,5 +5327,106 @@
       "digests/scientific-computer-use/2026/2026-12-10.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.12438",
+    "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
+    "authors": "LBNL、SLAC 与 Jefferson Lab",
+    "arxiv": "2612.12438",
+    "url": "https://arxiv.org/abs/2612.12438v1",
+    "fulltext_url": "https://arxiv.org/html/2612.12438v1",
+    "first_published": "2026-12-08",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-11",
+    "evidence": "论文介绍 Osprey 在 LCLS、FACET-II 和 ALS 三处加速器的实机演示。FACET-II 的 5 次完整启动横跨三种束团电荷，每次 16–24 分钟。LCLS 表 1 记录一次输出从 0.192 增到 0.741 mJ。",
+    "limitations": "两种电荷缺常规基线，人工用时为经验值。三个设施共用部分控制基础设施，接入所需人时和对外使用条件未知。",
+    "read_first": "§II、§III、图 10、表 1、附录 A",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.14957",
+    "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+    "authors": "Bahria University",
+    "arxiv": "2612.14957",
+    "url": "https://arxiv.org/abs/2612.14957v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.14957v1",
+    "first_published": "2026-12-09",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-11",
+    "evidence": "论文用相对人工用时比较电脑操作代理。47 道软件任务中，Claude 完成 38 道，Qwen 完成 12 道。在任务等权设置下，Qwen 的最大早期优势为 10.6 个百分点。",
+    "limitations": "阈值是在既有轨迹上事后计算的，无实机仪器。人类参照区间没有覆盖更换任务或重复运行模型产生的波动。",
+    "read_first": "§§4–6、表 1、图 2",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.14449",
+    "title": "Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values",
+    "authors": "华威大学、赫尔辛基大学",
+    "arxiv": "2612.14449",
+    "url": "https://arxiv.org/abs/2612.14449v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.14449v1",
+    "first_published": "2026-12-09",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-11",
+    "evidence": "作者用 e 值监测顺序贝叶斯实验中数据机制的变化。第 50 次观测的模拟例中，两个稳定设置均为 0/500 次告警，变化下的正确与错设模型分别为 407/500 和 318/500。",
+    "limitations": "实验使用有限设计空间和已知采样策略，证据来自模拟。将其应用于真实仪器之前还需验证稳定性假设。",
+    "read_first": "§§4–6、图 1、附录 E",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.14701",
+    "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+    "authors": "中科院计算机网络信息中心",
+    "arxiv": "2612.14701",
+    "url": "https://arxiv.org/abs/2612.14701v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.14701v1",
+    "first_published": "2026-11",
+    "verified_version": "v1",
+    "type": "观点论文英文作者版",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-11",
+    "evidence": "文章提出 PACT 数据规范和 SciDSK，说明如何向代理提供可发现的数据、操作约束和使用上下文。图 1 给出使用示意。",
+    "limitations": "这是英文作者版的观点文章，中文在线首发日尚未核实，未提供实测或成本比较。",
+    "read_first": "§2、图 1",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.3724/j.issn.1000-3045.20260718001"
+  },
+  {
+    "id": "arxiv:2612.13894",
+    "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+    "authors": "波士顿大学",
+    "arxiv": "2612.13894",
+    "url": "https://arxiv.org/abs/2612.13894v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.13894v1",
+    "first_published": "2026-12-08",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-11",
+    "evidence": "git-signoff 把人工审阅记录关联到科研代码变更。两个使用案例分别说明签核前的采样纠正，以及通过访谈发现的静默降级。",
+    "limitations": "案例缺少常规审阅对照。签核记录说明谁检查了什么，科研结论仍须独立核查。",
+    "read_first": "§§2–3、5–6",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

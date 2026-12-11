@@ -6,13 +6,15 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-11** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-11.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-11.md)和 [1 项平台证据](resources/remote-labs.md#osprey--lcls-facet-ii-and-als)。从天气预报读到加速器实机调参。
+
 - **2026-12-10** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-10.md)与 [5 篇论文](digests/scientific-computer-use/2026/2026-12-10.md)。从聚变光谱回读到压痕仪自主测量。另收录 [1 家公司及 1 条融资记录](data/README.md#2026-12-10-融资资料)和 [4 项平台证据](resources/remote-labs.md#goats--gemini-program-platform--aeon)。
 
 - **2026-12-09** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-09.md)与 [5 篇论文](digests/scientific-computer-use/2026/2026-12-09.md)。从跨年份校准读到闭环实验验收。
 
 - **2026-12-08** — 新增 [12 条新闻](digests/ai4science/2026/2026-12-08.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-08.md)及 [1 条融资记录](data/README.md#2026-12-08-融资资料)，更新开物纪既有公司记录。从材料筛选读到仪器交叉标定与科学软件核验。
 
-- **2026-12-07** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-07.md)和 [5 篇论文](digests/scientific-computer-use/2026/2026-12-07.md)。从卫星估算读到望远镜后随观测。另补录 [1 家公司和 1 条融资记录](data/README.md#2026-12-07-目录更新)，修订 [1 条既有被引书目](data/README.md#2026-12-07-目录更新)。另补入 [12 月 4 日日报的 5 条新闻](digests/ai4science/2026/2026-12-04.md)。
+- **2026-12-07** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-07.md)和 [5 篇论文](digests/scientific-computer-use/2026/2026-12-07.md)。从卫星估算读到望远镜后随观测。另补录 [1 家公司和 1 条融资记录](data/README.md#2026-12-07-目录更新)，修订 [1 条既有被引书目](data/README.md#2026-12-07-目录更新)。另在 12 月 4 日日报补入 [5 条新闻](digests/ai4science/2026/2026-12-04.md)。
 
 - **2026-12-06** — 新增 [5 条新闻](digests/ai4science/2026/2026-12-06.md)和 [5 篇论文](digests/scientific-computer-use/2026/2026-12-06.md)。从液滴成像和证明审查读到仪器控制。
 

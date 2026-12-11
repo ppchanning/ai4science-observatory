@@ -248,3 +248,6 @@
 - [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)

@@ -12533,5 +12533,175 @@
       "digests/ai4science/2026/2026-12-10.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-01",
+    "title": "亚太环保试点用遥感和声音持续监测栖息地",
+    "original_title": "These organizations are applying AI to climate and nature solutions",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+    "published_at": "2026-12-10T02:00:00Z",
+    "date_precision": "second",
+    "discipline": "生态与地球观测",
+    "summary": [
+      "Google 披露 16 个团队的 12 周试点。TelePIX 在五处试点用遥感表征监测红树林岸线，公司称岸线识别准确率逾 90%。800 Trust 在新西兰部署了 50 台声音监测设备。",
+      "两类数字分别描述试点识别率与部署规模。季节变化、漏报和跨地点表现仍需持续监测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-02",
+    "title": "STORM 联合估计天气初始状态和预报",
+    "original_title": "ORNL’s Frontier Supercharges Weather Forecasts for Science",
+    "url": "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
+    "published_at": "2026-12-10T12:33:54-05:00",
+    "date_precision": "second",
+    "discipline": "地球与气候",
+    "summary": [
+      "橡树岭计算设施介绍了 STORM 如何从不完整观测推断多种可能的天气状态，再用时空模型预测其变化。作者比较了飓风和历史天气再分析任务。",
+      "机构报告称在所用对照中通常达到或超过基准。当前的证据来自天气任务，聚变应用仍在探索。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-03",
+    "title": "加州大气河侦察将新观测与集合预报结合",
+    "original_title": "UC San Diego Expands Efforts to Improve Atmospheric River Forecasting Amidst Record-Breaking El Niño",
+    "url": "https://today.ucsd.edu/story/uc-san-diego-expands-efforts-to-improve-atmospheric-river-forecasting-amidst-record-breaking-el-nino",
+    "published_at": "2026-12-10",
+    "date_precision": "day",
+    "discipline": "地球与气候",
+    "summary": [
+      "Scripps 与 NOAA 扩大太平洋观测，计划至少 50 次飞行、约 1,500 枚下投探空仪和 120 个新增漂流浮标。机器学习集合预报将用于描绘极端降雨的可能范围。",
+      "投入规模是本季计划。既往探空数据曾改善预报，新系统表现仍需本季数据验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-04",
+    "title": "语言模型建议多孔材料的候选结晶条件",
+    "original_title": "世界人工智能大会丨诺贝尔化学奖得主：AI创造出前所未有成果",
+    "url": "https://global.hk01.com/即時國際/60420332/世界人工智能大会丨诺贝尔化学奖得主-ai创造出前所未有成果",
+    "published_at": "2026-12-10T06:00:25Z",
+    "date_precision": "second",
+    "discipline": "材料与化学、科研仪器与自动化实验",
+    "summary": [
+      "Omar Yaghi 在香港会议表示，模型提出的 96 组条件中约两成超出团队原清单。团队执行实验并据测量调整，据其披露，两周后样品结晶度约为以往最佳的三倍。",
+      "数字来自演讲报道。尚无报道所述逐轮实验记录可核对。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-05",
+    "title": "材料研究活动讨论模型规模与自动化实验",
+    "original_title": "Creating a home for AI and materials science",
+    "url": "https://www.lila.ai/news/creating-a-home-for-ai-and-materials-science",
+    "published_at": "2026-12-10",
+    "date_precision": "day",
+    "discipline": "材料与化学、科研仪器与自动化实验",
+    "summary": [
+      "Lila Sciences 的采访介绍 NeurIPS AI for Materials 活动的两条议程，一条讨论计算规模与材料推理，另一条讨论合成、表征与反馈如何在实际实验中衔接。",
+      "来源是活动前的访谈，能说明研究议题与分工。现场结果及性能对照尚未披露。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-06",
+    "title": "AlphaFold Kinome 给可能的激酶与位点关系排序",
+    "original_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "published_at": "2026-12-10T14:00:00Z",
+    "date_precision": "second",
+    "discipline": "生命科学",
+    "summary": [
+      "DeepMind 与合作者发布面向磷酸化研究的预测资源。机构报告在有实验对照的人类位点上，已知激酶通常进前 12 名，短肽筛查对照通常进前 33 名。",
+      "数据库的预测可供进一步核查，团队仅对部分预测进行细胞实验。排名与具体生物机制的验证属于不同证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-07",
+    "title": "Latent Labs 公布平台并披露与 AbbVie 的研发合作",
+    "original_title": "Latent‑X3",
+    "url": "https://www.latentlabs.com/latent-x3/",
+    "published_at": "2026-12-10T12:00:07Z",
+    "date_precision": "second",
+    "discipline": "生命医药",
+    "summary": [
+      "Latent Labs 发布 Latent-X3，媒体报道 AbbVie 将使用现有平台并参与定制研发。公开评估属于厂商选定的测试。",
+      "合作金额和首批产品进展未披露。公开材料未提供临床结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-08",
+    "title": "灵北与 Converge Bio 宣布抗体研发合作",
+    "original_title": "Converge Bio and Lundbeck Partner to Accelerate Antibody Discovery with AI",
+    "url": "https://www.prnewswire.com/news-releases/converge-bio-and-lundbeck-partner-to-accelerate-antibody-discovery-with-ai-302962999.html",
+    "published_at": "2026-12-10T03:00:00-05:00",
+    "date_precision": "second",
+    "discipline": "生物医药",
+    "summary": [
+      "双方公告称合作聚焦若干研发项目的先导优化。公告披露合作阶段与分工。",
+      "尚无灵北项目的量化结果，条款金额和具体研究目标未披露。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-09",
+    "title": "贫困转移支付的成本取决于估算误差",
+    "original_title": "Want to Give This Holiday Season? Here’s How to Make the Biggest Impact",
+    "url": "https://today.ucsd.edu/story/want-to-give-this-holiday-season-heres-how-to-make-the-biggest-impact",
+    "published_at": "2026-12-10",
+    "date_precision": "day",
+    "discipline": "定量社会科学",
+    "summary": [
+      "加州大学圣迭戈分校访谈介绍一项覆盖 34 个国家的研究。研究者用调查预测与不确定性估计转移支付规模，并外推至约全球 GDP 的 0.3%。",
+      "外推值依赖调查与目标定义。实际成本和成效还取决于识别对象、支付及执行条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261211-10",
+    "title": "报道记录 Anthropic 试点实验室的人工验证环节",
+    "original_title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+    "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+    "published_at": "2026-12-10T12:38:02Z",
+    "date_precision": "second",
+    "discipline": "生命科学、科研仪器与自动化实验",
+    "summary": [
+      "TIME 访问 Anthropic 的试点湿实验室，记录研究者如何用 Claude 整理假设和生成待验证线索，再由人员选择和实施实验。",
+      "报道提供现场观察与团队陈述，未公布对照试验或验证吞吐量。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-11.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

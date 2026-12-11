@@ -288,3 +288,8 @@
 | [Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data](https://arxiv.org/abs/2612.13605v1) | NASA Goddard、Clarity Orbital、ADNET | 2026-12-08 | arXiv 预印本 |
 | [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) | Kejing Xia 等 | 2026-12-07 | arXiv 预印本 |
 | [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230v1) | 华侨大学、上海交通大学及合作机构 | 2026-12-08 | arXiv 预印本 |
+| [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) | LBNL、SLAC 与 Jefferson Lab | 2026-12-08 | arXiv 预印本 |
+| [Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents](https://arxiv.org/abs/2612.14957v1) | Bahria University | 2026-12-09 | arXiv 预印本 |
+| [Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values](https://arxiv.org/abs/2612.14449v1) | 华威大学、赫尔辛基大学 | 2026-12-09 | arXiv 预印本 |
+| [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) | 中科院计算机网络信息中心 | 2026-11 | 观点论文英文作者版 |
+| [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) | 波士顿大学 | 2026-12-08 | arXiv 预印本 |

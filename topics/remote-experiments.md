@@ -115,3 +115,5 @@
 - [Automation of the “Astro-M” complex telescopes](https://arxiv.org/abs/2612.08299) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-09.md)
 - [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [Automating Imaging Sensor Characterization with Bayesian Optimization](https://doi.org/10.1088/1748-0221/21/10/p10012) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
+- [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values](https://arxiv.org/abs/2612.14449v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)

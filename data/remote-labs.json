@@ -192,6 +192,18 @@
       "interface": "独立工作站经实验室局域网连接仪器工作站，后者执行原厂软件操作并导出结果。",
       "feedback": "论文报告远端薄膜测试的 10 组共 40 个压痕均取得有效导出值。主实验另有初始人工批准和按实测结果选点。",
       "timing_evidence": "论文所述主实验前八轮各 19.8–22.7 分钟为决策到登记的综合时间。远端测试的独立时延、公开接入与费用未知。"
+    },
+    {
+      "key": "osprey-lcls-facet-als",
+      "name": "Osprey / LCLS, FACET-II and ALS",
+      "verified_at": "2026-12-11",
+      "source_urls": [
+        "https://arxiv.org/html/2612.12438v1"
+      ],
+      "hardware": "LCLS、FACET-II 和 ALS 实体加速器。",
+      "interface": "作者使用共享的 EPICS 与 Xopt，分别结合 Badger、定制 Python 和 APEX。",
+      "feedback": "现场测量用于判断重试、推进或调参。人员批准并可回退。",
+      "timing_evidence": "FACET-II 五次完整启动各 16–24 分钟。设施排队、分项分析时间、公开接入和费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."
