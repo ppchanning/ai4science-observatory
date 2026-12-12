@@ -213,3 +213,8 @@
 - [Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values](https://arxiv.org/abs/2612.14449v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?](https://arxiv.org/abs/2612.16274v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions](https://arxiv.org/abs/2612.15947v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [The Bi-O edge wavefront sensor: laboratory validation](https://arxiv.org/abs/2612.16677v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)

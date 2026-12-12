@@ -99,3 +99,5 @@
 - [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-10.md)
 - [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents](https://arxiv.org/abs/2612.14957v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)

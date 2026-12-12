@@ -11,7 +11,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [remote-labs.json](remote-labs.json) | 平台证据及未知条件 |
 | [catalogs/cited-papers.csv](catalogs/cited-papers.csv) | 被引文献库，1290 条 |
 | [catalogs/core-papers.csv](catalogs/core-papers.csv) | 全部核心论文，282 条 |
-| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，22 条 |
+| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，23 条 |
 | [catalogs/published-papers.csv](catalogs/published-papers.csv) | 严格纳入，1243 条 |
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
@@ -132,3 +132,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-10 融资资料
 
 新增愚公生物公司记录及 2026-12-09 披露的 A+ 轮。数千万元人民币是报道量级，交割日未知。国金鼎兴领投，毅达资本参投，长海资本担任财务顾问。 [动脉网](https://www.vbdata.cn/1519108587) · [投中网](https://www.chinaventure.com.cn/news/111-20261209-394399.html)
+
+### 2026-12-12 多组学方法资料
+
+新增 [多组学机器学习方法观点文](https://doi.org/10.1038/s42003-026-11413-3)。文中讨论数据整合、对照与外部验证。它与同日新闻解读指向同一来源。

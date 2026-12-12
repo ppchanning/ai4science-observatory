@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-12** — Added [5 news items](digests/ai4science/2026/2026-12-12.md), [5 papers](digests/scientific-computer-use/2026/2026-12-12.md), [1 platform evidence entry](resources/remote-labs.md#ncu-tom-and-the-lulin-one-meter-telescope) and [1 source](resources/sources.md). The method catalog also lists [1 perspective covered in the digest](data/README.md#2026-12-12-多组学方法资料). From solar radiation estimates to telescope follow-up.
+
 - **2026-12-11** — Added [10 news items](digests/ai4science/2026/2026-12-11.md), [5 papers](digests/scientific-computer-use/2026/2026-12-11.md), and [1 platform evidence entry](resources/remote-labs.md#osprey--lcls-facet-ii-and-als). From weather forecasting to live accelerator tuning.
 
 - **2026-12-10** — Added [10 news items](digests/ai4science/2026/2026-12-10.md) and [5 papers](digests/scientific-computer-use/2026/2026-12-10.md). Reading fusion spectra and operating a nanoindenter. Also added [1 company and 1 funding record](data/README.md#2026-12-10-融资资料) and [4 platform evidence entries](resources/remote-labs.md#goats--gemini-program-platform--aeon).

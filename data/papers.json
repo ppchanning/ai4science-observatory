@@ -5428,5 +5428,105 @@
       "digests/scientific-computer-use/2026/2026-12-11.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.15769",
+    "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+    "authors": "Shray Mathur; Esther H. R. Tsai; Kevin G. Yager",
+    "arxiv": "2612.15769",
+    "url": "https://arxiv.org/abs/2612.15769v1",
+    "fulltext_url": "https://arxiv.org/html/2612.15769v1",
+    "first_published": "2026-12-09",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-12",
+    "evidence": "作者把四套科研多智能体系统中的领域能力独立封装为工具或技能，让通用编码代理负责调用。在束线案例中，比较的是指令生成。薄膜案例的三种构建方式都达到单个模拟点的形貌判据。",
+    "limitations": "束线迁移没有新真机测量。薄膜的单点形貌一致仍允许温控与模拟设置不同，个案耗时也随资料与人工监督改变。",
+    "read_first": "§2.1.4、§2.2、附录 D",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.16433",
+    "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+    "authors": "Jiaxuan Luo; Xiangxi Shi; Yingxin Jia; Wenqi Zheng; Yuanyuan Tan; Fiona Gu",
+    "arxiv": "2612.16433",
+    "url": "https://arxiv.org/abs/2612.16433v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.16433v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-12",
+    "evidence": "作者审计 14 个基准共 5,152 道题，排查能否重开源屏、用文字提示或邻近界面作答。在新构造的 Android 模拟任务中，离开源屏后才揭示选择题，按第一次动作计分。",
+    "limitations": "三种 8B–9B 开放模型在实时中等难度视觉题上的汇总得分为全截图 50%、全 OCR 17%、任务未知时的图像描述 40%。能重查图像或调取原始数值的工作流需要另设对照。",
+    "read_first": "§§3–5、表 1–3、图 5",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.16274",
+    "title": "Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?",
+    "authors": "Amar Aryan",
+    "arxiv": "2612.16274",
+    "url": "https://arxiv.org/abs/2612.16274v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.16274v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "会议文集录用稿（作者预印本）",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-12",
+    "evidence": "鹿林团队接收 Einstein Probe 告警并自动转发 Slack，当班人员用真实望远镜跟进，校准和比较影像后审核通报。任务首年鹿林跟进 42 例并辨认出 12 个光学对应体，5 个由鹿林率先发现。",
+    "limitations": "跟进时机、样本与观测深度均影响检出。个别事件的实测时间适用于该次观测，研究未验证由光学结果自动改变排程。",
+    "read_first": "图 1、§§2–4",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.15947",
+    "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
+    "authors": "Asif Mohammed Saad",
+    "arxiv": "2612.15947",
+    "url": "https://arxiv.org/abs/2612.15947v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.15947v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-12",
+    "evidence": "作者用相同已编译电路配对比较校准驱动模拟与两台 IBM Heron、一台 IQM Garnet。在五周七轮中，每台测试 84 个电路运行，模拟平均高估相对理想分布的 Hellinger 保真度 0.085–0.114。",
+    "limitations": "用前三轮实测拟合误差参数，再以之后四轮检验，偏差减小。设备排序在研究样本内保留，单电路的绝对质量门槛仍可能误判。证据范围限于所测硬件及电路。",
+    "read_first": "§§III–IV、表 II、图 4",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.16677",
+    "title": "The Bi-O edge wavefront sensor: laboratory validation",
+    "authors": "François Leroux; Cédric Taïssir Héritier-Salama; Christophe Vérinaud; Vincent Chambouleyron; Romain J.-L. Fétick; Markus Kasper; Sebastiaan Y. Haffert; Rico Landman; David Doelman; Frans Snik; Thierry Fusco",
+    "arxiv": "2612.16677",
+    "url": "https://arxiv.org/abs/2612.16677v1",
+    "fulltext_url": "https://arxiv.org/html/2612.16677v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-12",
+    "evidence": "Bi-O edge 波前传感器在真实实验台上用预生成湍流检验逐帧物理闭环。台架实际约 5 Hz，1 kHz 来自按固定湍流步长设定的等效离散采样。",
+    "limitations": "由残余相位重建得到的平均 Strehl 比为实验台 75%、匹配模拟 79%。结果来自台架和重建，未验证在天闭环，低阶大振幅条件仍有实测与仿真差异。",
+    "read_first": "§§3.1–3.3、4.3–4.4、图 17–19",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

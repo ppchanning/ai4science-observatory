@@ -186,3 +186,4 @@
 - [中国农业科学院蔬菜花卉研究所 · 科研与种业项目](https://ivf.caas.cn/) · S184 · 机构项目页介绍育种模型；综合新闻栏目同时覆盖其他农业工作。 [项目资料](https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm)。核查：2026-12-01。
 
 - [Skoltech · 科研项目原始新闻](https://www.skoltech.ru/en) · S185 · 官方综合新闻按主题筛选。已核三篇公开样本；更新频率未知。[样本](https://www.skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis)。核查：2026-12-03。
+| [中国农业科学院农业信息研究所｜科研与综合动态](https://aii.caas.cn/xwdt/zhdt/index.htm) | 低频机构项目参考 | 中文 | 2026-12-12 |

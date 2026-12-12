@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-12** — 新增 [5 条新闻](digests/ai4science/2026/2026-12-12.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-12.md)、[1 项平台证据](resources/remote-labs.md#ncu-tom-and-the-lulin-one-meter-telescope)和 [1 个信源](resources/sources.md)。方法目录也收录 [1 篇已在日报解读的观点文](data/README.md#2026-12-12-多组学方法资料)。从太阳辐射估算读到望远镜跟进。
+
 - **2026-12-11** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-11.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-11.md)和 [1 项平台证据](resources/remote-labs.md#osprey--lcls-facet-ii-and-als)。从天气预报读到加速器实机调参。
 
 - **2026-12-10** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-10.md)与 [5 篇论文](digests/scientific-computer-use/2026/2026-12-10.md)。从聚变光谱回读到压痕仪自主测量。另收录 [1 家公司及 1 条融资记录](data/README.md#2026-12-10-融资资料)和 [4 项平台证据](resources/remote-labs.md#goats--gemini-program-platform--aeon)。

@@ -251,3 +251,5 @@
 - [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
+- [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)

@@ -89,3 +89,12 @@ Gemini、LCO 与 SOAR 望远镜。 文档说明获批计划可读取 Gemini 的�
 LCLS、FACET-II 和 ALS 实体加速器。 作者使用共享的 EPICS 与 Xopt，分别结合 Badger、定制 Python 和 APEX。 现场测量用于判断重试、推进或调参。人员批准并可回退。 FACET-II 五次完整启动各 16–24 分钟。设施排队、分项分析时间、公开接入和费用未知。
 
 [原始论文](https://arxiv.org/html/2612.12438v1)
+
+## NCU TOM and the Lulin One-meter Telescope
+
+- **verified_at**: 2026-12-12
+- **source_urls**: ["https://tom.astro.ncu.edu.tw/about", "https://arxiv.org/pdf/2612.16274v1"]
+- **hardware**: 鹿林一米望远镜为真实设备。NCU TOM 页面将跨太平洋两米望远镜列为后续设备。
+- **interface**: 官方 TOM 页面列出目标管理、观测排程、测光和实时告警。论文记录的是程序向 Slack 转发告警与人员操作望远镜的流程。
+- **feedback**: 研究人员依据图像和光度分析审核通报。论文未证实由 TOM 自动执行观测或依据结果自动重排任务。
+- **timing_evidence**: EP250421a 从告警到首次光学观测为 27 分钟。作者报告多数通报在观测结束后一小时内提交，包含分析与审核。当前排队、费用和自动化权限未知。

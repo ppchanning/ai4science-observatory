@@ -6037,6 +6037,40 @@
       "evidence_url": "https://www.skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis",
       "evidence_note": "官方英文新闻是综合栏目。核验钯质谱、化学研究综述、病理图像方法三篇原文及可见日期；本轮为样本基线，完整窗口覆盖待验证。",
       "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "S186",
+      "name": "中国农业科学院农业信息研究所｜科研与综合动态",
+      "nature": "低频机构项目参考",
+      "region": "中国",
+      "language": "中文",
+      "priority": "P2",
+      "role": "科研机构原始项目公告",
+      "discipline_tags": {
+        "生命医药": "未见",
+        "化学": "未见",
+        "材料": "未见",
+        "物理": "未见",
+        "地球气候": "很多",
+        "能源": "未见",
+        "数学与科学计算": "中"
+      },
+      "facet_tags": {
+        "技术": "多",
+        "商业": "未见",
+        "金融": "未见",
+        "政策": "中"
+      },
+      "focus": "农业AI、地表辐射和农业气象、科研数据基础设施与农业监测预警",
+      "home_url": "https://aii.caas.cn/",
+      "collect_url": "https://aii.caas.cn/xwdt/zhdt/index.htm",
+      "method": "html_agent",
+      "access_status": "历史抽样核验",
+      "observed_frequency": "首页样本跨 11/27–12/11；频率未推定",
+      "official_frequency": "未声明",
+      "evidence_url": "https://aii.caas.cn/xwdt/zhdt/8fa301b3f8754142a2aae78133a4626d.htm",
+      "evidence_note": "历史抽样包含地表辐射估算等原文。综合栏目也发布其他农业信息，样本不足以估计更新频率。",
+      "checked_at": "2026-12-12"
     }
   ],
   "note": "Historical checks; access and frequency may change."

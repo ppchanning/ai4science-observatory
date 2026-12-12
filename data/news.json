@@ -12703,5 +12703,90 @@
       "digests/ai4science/2026/2026-12-11.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261212-05",
+    "title": "AI 浪潮继续席卷数学界",
+    "original_title": "The AI Avalanche Continues to Sweep Over Math",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "published_at": "2026-12-11T16:15:03Z",
+    "date_precision": "second",
+    "discipline": "数学",
+    "summary": [
+      "Quanta 访问数学研究者，梳理 AI 参与的不变子空间、四维拓扑、奇点消解和 abc 猜想等进展。条目记的是此次专题采访，涉及的成果各有自己的披露日期。",
+      "文章中的证据形态从可供检查的 Lean 代码，到当时只公布研究者声明的结果。形式化检查还需核对定义、假设和定理是否表达了原问题。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261212-02",
+    "title": "数据与物理机理融合驱动地表太阳辐射精准估算",
+    "original_title": "数据与物理机理融合驱动地表太阳辐射精准估算",
+    "url": "https://aii.caas.cn/xwdt/zhdt/8fa301b3f8754142a2aae78133a4626d.htm",
+    "published_at": "2026-12-11T01:06:00Z",
+    "date_precision": "second",
+    "discipline": "地球与气候",
+    "summary": [
+      "中国农科院农业信息研究所介绍一项地表短波辐射估算研究。团队把从卫星、再分析及地面资料直接学习的估计，与借助辐射传输的机器学习代理按权重合成。",
+      "机构报告相对 Himawari-8 短波辐射产品的均方根误差降幅为 7.53% 至 26.96%。范围对应论文的比较条件，其他地区与作物任务需要另行评估。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261212-04",
+    "title": "《理论物理中的 AI 能力进步快过评估》采访补记",
+    "original_title": "Bonus Info for ”AI Capabilities in Theoretical Physics Outpace Attempts to Measure Them”",
+    "url": "https://4gravitons.com/2026/12/11/bonus-info-for-ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them/",
+    "published_at": "2026-12-11T17:00:00Z",
+    "date_precision": "second",
+    "discipline": "理论物理",
+    "summary": [
+      "物理学作者 Matt von Hippel 补充《Physics Today》报道的访谈。受访者以领域熟悉度和训练阶段解释，为何同一道理论物理计算题对不同研究者的难度差异很大。",
+      "这篇访谈可用于理解题目与参照人群的选择。沿已知方法做完一道题所测的能力，与选择值得研究的问题和提出新方法所需的能力有别。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261212-03",
+    "title": "多组学机器学习建模实用指南",
+    "original_title": "Practical guidance for multi-omics machine learning modelling",
+    "url": "https://www.nature.com/articles/s42003-026-11413-3",
+    "published_at": "2026-12-11",
+    "date_precision": "day",
+    "discipline": "生命医药",
+    "summary": [
+      "这篇同行评审方法观点文梳理多组学研究的数据对齐、融合和外部验证。作者建议围绕受试者组织数据划分，并将学习型预处理限制在训练流程，以避免同一受试者的信息进入两侧。",
+      "单组学和简单模型可以作为对照，外部队列可用于检查跨机构与批次推广。文章给出研究设计建议，无法据此给任何具体模型的实际表现打分。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261212-01",
+    "title": "Delightful AI 公开亮相，获 1,250 万美元打造科学与医学模拟实验室",
+    "original_title": "Delightful AI Emerges with $12.5M to Build Simulated Research Labs Across Science and Medicine",
+    "url": "https://www.webwire.com/ViewPressRel.asp?aId=365421",
+    "published_at": "2026-12-11",
+    "date_precision": "day",
+    "discipline": "科研实验与自动化",
+    "summary": [
+      "Delightful AI 在公司公告中披露 1,250 万美元种子轮，由 Nava Ventures 领投。公司计划把未用于论文的科研记录整理成模拟任务，并请科研和临床专家制定评价标准。",
+      "公告描述的是公司披露的融资和产品方向，未提供可比较的模型成绩或独立评估。判断模拟任务是否有价值，要看它能否保留当时可见信息及可核查的决策证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-12.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

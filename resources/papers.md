@@ -293,3 +293,8 @@
 | [Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values](https://arxiv.org/abs/2612.14449v1) | 华威大学、赫尔辛基大学 | 2026-12-09 | arXiv 预印本 |
 | [From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era](https://arxiv.org/abs/2612.14701v1) | 中科院计算机网络信息中心 | 2026-11 | 观点论文英文作者版 |
 | [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) | 波士顿大学 | 2026-12-08 | arXiv 预印本 |
+| [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769v1) | Shray Mathur; Esther H. R. Tsai; Kevin G. Yager | 2026-12-09 | arXiv 预印本 |
+| [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) | Jiaxuan Luo; Xiangxi Shi; Yingxin Jia; Wenqi Zheng; Yuanyuan Tan; Fiona Gu | 2026-12-10 | arXiv 预印本 |
+| [Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?](https://arxiv.org/abs/2612.16274v1) | Amar Aryan | 2026-12-10 | 会议文集录用稿（作者预印本） |
+| [Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions](https://arxiv.org/abs/2612.15947v1) | Asif Mohammed Saad | 2026-12-10 | arXiv 预印本 |
+| [The Bi-O edge wavefront sensor: laboratory validation](https://arxiv.org/abs/2612.16677v1) | François Leroux; Cédric Taïssir Héritier-Salama; Christophe Vérinaud; Vincent Chambouleyron; Romain J.-L. Fétick; Markus Kasper; Sebastiaan Y. Haffert; Rico Landman; David Doelman; Frans Snik; Thierry Fusco | 2026-12-10 | arXiv 预印本 |
