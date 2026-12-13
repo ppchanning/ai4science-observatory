@@ -253,3 +253,6 @@
 - [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-11.md)
 - [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](https://arxiv.org/abs/2612.15769v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
 - [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools](https://arxiv.org/abs/2604.01532v3) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)

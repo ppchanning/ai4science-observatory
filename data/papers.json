@@ -5528,5 +5528,115 @@
       "digests/scientific-computer-use/2026/2026-12-12.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.13082",
+    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+    "authors": "Hongjin Qian; Jingsong Gao; Lei Xiong; Yuyang Hu; Guanting Dong; Yutao Zhu; Zhicheng Dou; Zheng Liu",
+    "doi": "10.48550/arXiv.2612.13082",
+    "arxiv": "2612.13082",
+    "url": "https://arxiv.org/abs/2612.13082v2",
+    "fulltext_url": "https://arxiv.org/html/2612.13082v2",
+    "first_published": "2026-12-08",
+    "verified_version": "v2",
+    "version_date": "2026-12-09",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-13",
+    "evidence": "18 个模型在同一组 200 项光学仿真任务上接受评估，最高完成 110 项。作者另用台架验证模拟器，留出的 T21 任务中，偏振度预测为 0.787，测量为 0.768，预设容差为 0.08。",
+    "limitations": "模型使用的框架并不完全一致。实际台架用于检验模拟器的预测，论文没有用实物台架测量代理的成功率。",
+    "read_first": "§§4–5、表 9、§10.2、§16",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.18452",
+    "title": "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS",
+    "authors": "Te Han; Jeroen Audenaert; Avi Shporer; Daniel Muthukrishna; George R. Ricker",
+    "doi": "10.48550/arXiv.2611.18452",
+    "arxiv": "2611.18452",
+    "url": "https://arxiv.org/abs/2611.18452v1",
+    "fulltext_url": "https://arxiv.org/pdf/2611.18452v1",
+    "first_published": "2026-11-13",
+    "verified_version": "v1",
+    "version_date": "2026-11-13",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-13",
+    "evidence": "团队检索 95 个 TESS 观测区段中的 572 个 CCD 视场，沿候选运动轨迹叠加影像。作者用独立地基档案影像复核，确认 11 个新海王星外天体，另列 8 个未确认候选。",
+    "limitations": "直径估计依赖反照率假设。论文描述的是档案数据分析，作者没有比较代理、人工或界面操作方式的表现。",
+    "read_first": "§§2.4–2.6、§3.1",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2604.01532",
+    "title": "PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools",
+    "authors": "Yusheng Li 等",
+    "doi": "10.48550/arXiv.2604.01532",
+    "arxiv": "2604.01532",
+    "url": "https://arxiv.org/abs/2604.01532v3",
+    "fulltext_url": "https://arxiv.org/html/2604.01532v3",
+    "first_published": "2026-04-02",
+    "verified_version": "v3",
+    "version_date": "2026-08-24",
+    "type": "预印本及 NeurIPS 会议记录",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-13",
+    "evidence": "PHMForge 以 MCP 提供电池诊断工具。作者在 24 个电池案例中划出 5 项剩余寿命任务，在两种措辞下比较了有领域工具和纯文本的设置。三次均通过的任务分别为 5/5 和 1/5。",
+    "limitations": "该比较同时改变了工具能力和交互方式，无法单独估算协议的贡献。论文没有评估现场作业或接入成本。",
+    "read_first": "§§2.1–2.3、§3.4、附录 F.3 表 13–14",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.16226",
+    "title": "Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry",
+    "authors": "Jeremy Shears",
+    "doi": "10.48550/arXiv.2612.16226",
+    "arxiv": "2612.16226",
+    "url": "https://arxiv.org/abs/2612.16226v1",
+    "fulltext_url": "https://arxiv.org/pdf/2612.16226v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "version_date": "2026-12-10",
+    "type": "综述（作者注明 JBAA 已接收）",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-13",
+    "evidence": "作者讨论小型望远镜如何补足大巡天的采样空档。RZ Cassiopeiae 个案中，三位观测者在约六个月内测定 19 次食的时刻，与历史时刻比较后提示既有周期需修订。",
+    "limitations": "个案缺少同条件的大设施对照和统一的误差口径。结果支持持续跟踪的价值，尚不足以比较不同设施的测量性能。",
+    "read_first": "食双星小节的 RZ Cassiopeiae 个案及参考文献 28",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.10395",
+    "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+    "authors": "Jianbiao He; Dawei Wang; Ruofeng Yang; Haoyuan Hu; Mengru Wang; Haifeng Bai; Lei Yang; Linyi Yang",
+    "doi": "10.48550/arXiv.2612.10395",
+    "arxiv": "2612.10395",
+    "url": "https://arxiv.org/abs/2612.10395v1",
+    "fulltext_url": "https://arxiv.org/html/2612.10395v1",
+    "first_published": "2026-12-07",
+    "verified_version": "v1",
+    "version_date": "2026-12-07",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-13",
+    "evidence": "基准对 7 套框架、4 种模型配置和 5 项计算研究任务评分，140 种组合中 125 种得到有效成绩。一次过程审计发现报告对观测的解释缺少依据，且最终估计器变更后没有配对复测记录。",
+    "limitations": "运行预算及版本存在差异，过程分依赖证据留存和判分。基准未测量截图式软件操作。",
+    "read_first": "§§3–5、表 2 与 5–6、附录 A.4 及图 A3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

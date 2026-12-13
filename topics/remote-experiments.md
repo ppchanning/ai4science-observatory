@@ -120,3 +120,5 @@
 - [Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?](https://arxiv.org/abs/2612.16274v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
 - [Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions](https://arxiv.org/abs/2612.15947v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
 - [The Bi-O edge wavefront sensor: laboratory validation](https://arxiv.org/abs/2612.16677v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
+- [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry](https://arxiv.org/abs/2612.16226v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)

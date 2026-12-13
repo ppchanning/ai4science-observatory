@@ -12788,5 +12788,39 @@
       "digests/ai4science/2026/2026-12-12.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261213-01",
+    "title": "科算智药创新创业大赛公布获奖结果",
+    "original_title": "2026全国科算智药创新创业大赛圆满收官 获奖名单公布",
+    "url": "https://www.vbdata.cn/1519109224",
+    "published_at": "2026-12-12T18:00:00+08:00",
+    "date_precision": "minute",
+    "discipline": "医药研发",
+    "summary": [
+      "动脉网报道，本届赛事收到 466 个报名项目，40 支团队获奖。赛道覆盖药物研发、生物制造、算力应用与医疗器械。评委会观察到，部分团队将计算设计和实验验证接入同一流程。",
+      "与赛事相关的现金、算力和落地支持按不同条款发放。12 月报道由赛事支持方之一发布，列出的支持上限属于条件性安排。公开报道未提供各团队模型性能或后续实验结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261213-02",
+    "title": "数学家的伊甸园",
+    "original_title": "The Eden’s garden of mathematicians",
+    "url": "https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/",
+    "published_at": "2026-12-12T15:00:00Z",
+    "date_precision": "minute",
+    "discipline": "数学与科研评价",
+    "summary": [
+      "Elsa Maneval 从数学学习和学术评价经历出发，讨论机器参与生成和检查证明之后，数学界如何认定人的贡献。她借招生研究说明，评委认可的解题风格与应试者获得的训练机会有关。",
+      "这是一篇署名评论。作者借此追问，选题、方法判断、解释与培养新人，如何在评价制度中得到承认。文章未评测模型的数学能力。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-13.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

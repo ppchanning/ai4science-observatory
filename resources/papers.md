@@ -298,3 +298,8 @@
 | [Optical Insights to the Einstein Probe Fast X-ray Transients from Lulin Observatory: A New Class or Just Faint GRBs?](https://arxiv.org/abs/2612.16274v1) | Amar Aryan | 2026-12-10 | 会议文集录用稿（作者预印本） |
 | [Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions](https://arxiv.org/abs/2612.15947v1) | Asif Mohammed Saad | 2026-12-10 | arXiv 预印本 |
 | [The Bi-O edge wavefront sensor: laboratory validation](https://arxiv.org/abs/2612.16677v1) | François Leroux; Cédric Taïssir Héritier-Salama; Christophe Vérinaud; Vincent Chambouleyron; Romain J.-L. Fétick; Markus Kasper; Sebastiaan Y. Haffert; Rico Landman; David Doelman; Frans Snik; Thierry Fusco | 2026-12-10 | arXiv 预印本 |
+| [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) | Hongjin Qian; Jingsong Gao; Lei Xiong; Yuyang Hu; Guanting Dong; Yutao Zhu; Zhicheng Dou; Zheng Liu | 2026-12-08 | arXiv 预印本 |
+| [Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS](https://arxiv.org/abs/2611.18452v1) | Te Han; Jeroen Audenaert; Avi Shporer; Daniel Muthukrishna; George R. Ricker | 2026-11-13 | arXiv 预印本 |
+| [PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools](https://arxiv.org/abs/2604.01532v3) | Yusheng Li 等 | 2026-04-02 | 预印本及 NeurIPS 会议记录 |
+| [Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry](https://arxiv.org/abs/2612.16226v1) | Jeremy Shears | 2026-12-10 | 综述（作者注明 JBAA 已接收） |
+| [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) | Jianbiao He; Dawei Wang; Ruofeng Yang; Haoyuan Hu; Mengru Wang; Haifeng Bai; Lei Yang; Linyi Yang | 2026-12-07 | arXiv 预印本 |
