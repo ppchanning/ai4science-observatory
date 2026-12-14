@@ -103,3 +103,6 @@
 - [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
 - [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools](https://arxiv.org/abs/2604.01532v3) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [RemoteRF: System Architecture of a Globally Distributed Wireless Testbed](https://arxiv.org/abs/2612.12615) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [用电脑界面操作缩微胶片扫描仪](../digests/ai4science/2026/2026-12-14.md#1-用电脑界面操作缩微胶片扫描仪)

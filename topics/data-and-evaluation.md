@@ -224,3 +224,7 @@
 - [Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry](https://arxiv.org/abs/2612.16226v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [数学家的伊甸园](https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/) · [阅读笔记](../digests/ai4science/2026/2026-12-13.md)
+- [RemoteRF: System Architecture of a Globally Distributed Wireless Testbed](https://arxiv.org/abs/2612.12615) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Cloud-Adaptive Observation Replanning with All-Sky Camera Semantic Segmentation at Xinglong Observatory](https://www.mdpi.com/2218-1997/12/7/199) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Coding agents in the social sciences](https://www.anthropic.com/research/working-papers/2026-03) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)

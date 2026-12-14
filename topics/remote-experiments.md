@@ -122,3 +122,7 @@
 - [The Bi-O edge wavefront sensor: laboratory validation](https://arxiv.org/abs/2612.16677v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-12.md)
 - [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry](https://arxiv.org/abs/2612.16226v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [RemoteRF: System Architecture of a Globally Distributed Wireless Testbed](https://arxiv.org/abs/2612.12615) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Cloud-Adaptive Observation Replanning with All-Sky Camera Semantic Segmentation at Xinglong Observatory](https://www.mdpi.com/2218-1997/12/7/199) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)

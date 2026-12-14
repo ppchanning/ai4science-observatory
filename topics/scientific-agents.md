@@ -256,3 +256,5 @@
 - [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://arxiv.org/abs/2612.13082v2) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools](https://arxiv.org/abs/2604.01532v3) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
+- [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Coding agents in the social sciences](https://www.anthropic.com/research/working-papers/2026-03) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)

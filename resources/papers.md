@@ -303,3 +303,8 @@
 | [PHMForge: Evaluating LLM Agents on Industrial Prognostics through MCP-Native, Algorithm-Grounded Tools](https://arxiv.org/abs/2604.01532v3) | Yusheng Li 等 | 2026-04-02 | 预印本及 NeurIPS 会议记录 |
 | [Small Telescopes, Big Surveys: The Continuing Value of Amateur Variable Star Photometry](https://arxiv.org/abs/2612.16226v1) | Jeremy Shears | 2026-12-10 | 综述（作者注明 JBAA 已接收） |
 | [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) | Jianbiao He; Dawei Wang; Ruofeng Yang; Haoyuan Hu; Mengru Wang; Haifeng Bai; Lei Yang; Linyi Yang | 2026-12-07 | arXiv 预印本 |
+| [RemoteRF: System Architecture of a Globally Distributed Wireless Testbed](https://arxiv.org/abs/2612.12615) | Ethan Y. Ge、Ian P. Roberts（UCLA Wireless Lab） | 2026-12-08 | arXiv 预印本 |
+| [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) | Viraj Karambelkar 等，WINTER 合作组（Columbia、Caltech、MIT Kavli、CfA 等） | 2026-09-09 | 期刊论文 |
+| [Cloud-Adaptive Observation Replanning with All-Sky Camera Semantic Segmentation at Xinglong Observatory](https://www.mdpi.com/2218-1997/12/7/199) | Jinhao Fan 等，电子科技大学、中国科学院国家天文台、中国科学院大学 | 2026-07-03 | 期刊论文 |
+| [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) | Christoph Bergmann 等，德国航空航天中心、伯尔尼大学 | 2025-06-21 | 期刊论文 |
+| [Coding agents in the social sciences](https://www.anthropic.com/research/working-papers/2026-03) | Thomas Lyttelton、Maxim Massenkoff、Nathan Wilmers（University of Kentucky、Anthropic、MIT Sloan） | 2026-12-07 | 工作论文 |

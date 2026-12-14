@@ -130,16 +130,19 @@
     {
       "key": "remoterf",
       "name": "UCLA RemoteRF",
-      "verified_at": "2026-11-30",
+      "verified_at": "2026-12-14",
       "source_urls": [
         "https://remoterf.net/deployments/ucla/",
         "https://remoterf.net/docs/server/",
-        "https://arxiv.org/html/2606.22161v2"
+        "https://arxiv.org/html/2606.22161v2",
+        "https://remoterf.net/deployments/",
+        "https://wireless.ee.ucla.edu/remoterf/",
+        "https://arxiv.org/html/2612.12615v1"
       ],
       "hardware": "UCLA 实体软件定义无线电台架。",
-      "interface": "预约时段内可通过 Python 操作获授权的设备，部署者可以单独配置设备组访问。",
+      "interface": "UCLA 的公开流程列出账号、预约、访问权限与校内网络或 VPN。跨站目录的设备组默认不公开，部署者可自行开放特定组。预约时段内可通过 Python 操作获授权的设备。",
       "feedback": "论文展示实体无线电样本用于微调译码器，未报告可复核的逐轮自主仪器决策。",
-      "timing_evidence": "每个预约时段 30 分钟。论文的历史排队观察仅覆盖当时已有预约；当前可预约性、费用和个人资格待核。"
+      "timing_evidence": "预约单位 30 分钟。架构论文图 5 的同一跨太平洋 USRP 查询中，直连和中继的中位数分别为 204.2 和 307.3 毫秒；给定配置的采样时间约 64 毫秒。当前资格、排队、费用、部署工时和完整实验用时未知。"
     },
     {
       "key": "goats-gemini-gpp",
