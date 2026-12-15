@@ -126,3 +126,6 @@
 - [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
 - [Cloud-Adaptive Observation Replanning with All-Sky Camera Semantic Segmentation at Xinglong Observatory](https://www.mdpi.com/2218-1997/12/7/199) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
 - [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory](https://arxiv.org/abs/2612.17547) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)

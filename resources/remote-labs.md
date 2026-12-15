@@ -110,3 +110,15 @@ LCLS、FACET-II 和 ALS 实体加速器。 作者使用共享的 EPICS 与 Xopt�
 官方说明所称通常数分钟适用于新数据到优先级更新。站点排队、曝光、分析和接入费用暂无可核数字。
 
 [亚利桑那大学 NEOfixer FAQ](https://neofixer.arizona.edu/faq)
+
+## Rubin Prompt Products
+
+告警基于 LSSTCam 的真实巡天曝光和差分检测。官方状态页仍将完整曝光、差分图及模板图列为未开放。
+
+社区 broker 可公开获取告警包，含候选附近的小图。2026-11-30 开放的 PPDB 目录内容可公开使用，查询经受限的 Rubin Science Platform。
+
+用户可将候选告警用作复核或后续观测的输入。资料未确认此入口可操控望远镜或自动触发曝光。
+
+官方访问说明规定 PPDB 在告警分发后 24 小时内更新。后续观测的排队、曝光及分析用时，以及费用和接入工时均未知。
+
+[产品状态](https://prompt-products.lsst.io/) · [访问政策](https://prompt-products.lsst.io/access/index.html) · [官方 broker 清单](https://rubinobs.org/for-scientists/data-products/alerts-and-brokers)

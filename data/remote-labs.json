@@ -232,6 +232,20 @@
       "interface": "依据小行星中心新发布的测量更新轨道解和观测优先级。参与站点可以通过网页或 API 反馈计划与结果。",
       "feedback": "站点提交测量后，新数据可进入后续的轨道拟合。排序考虑可见性、紧迫性及观测对改善轨道解的预期贡献。",
       "timing_evidence": "官方说明所称通常数分钟适用于新数据到优先级更新。站点排队、曝光、分析和接入费用暂无可核数字。"
+    },
+    {
+      "key": "rubin-prompt-products",
+      "name": "Rubin Prompt Products",
+      "verified_at": "2026-12-15",
+      "source_urls": [
+        "https://prompt-products.lsst.io/",
+        "https://prompt-products.lsst.io/access/index.html",
+        "https://rubinobs.org/for-scientists/data-products/alerts-and-brokers"
+      ],
+      "hardware": "告警基于 LSSTCam 的真实巡天曝光和差分检测。官方状态页仍将完整曝光、差分图及模板图列为未开放。",
+      "interface": "社区 broker 可公开获取告警包，含候选附近的小图。2026-11-30 开放的 PPDB 目录内容可公开使用，查询经受限的 Rubin Science Platform。",
+      "feedback": "用户可将候选告警用作复核或后续观测的输入。资料未确认此入口可操控望远镜或自动触发曝光。",
+      "timing_evidence": "官方访问说明规定 PPDB 在告警分发后 24 小时内更新。后续观测的排队、曝光及分析用时，以及费用和接入工时均未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

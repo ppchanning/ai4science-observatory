@@ -308,3 +308,8 @@
 | [Cloud-Adaptive Observation Replanning with All-Sky Camera Semantic Segmentation at Xinglong Observatory](https://www.mdpi.com/2218-1997/12/7/199) | Jinhao Fan 等，电子科技大学、中国科学院国家天文台、中国科学院大学 | 2026-07-03 | 期刊论文 |
 | [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) | Christoph Bergmann 等，德国航空航天中心、伯尔尼大学 | 2025-06-21 | 期刊论文 |
 | [Coding agents in the social sciences](https://www.anthropic.com/research/working-papers/2026-03) | Thomas Lyttelton、Maxim Massenkoff、Nathan Wilmers（University of Kentucky、Anthropic、MIT Sloan） | 2026-12-07 | 工作论文 |
+| [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) | Anqi Zou 等 | 2026-12-11 | arXiv 预印本 |
+| [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) | Suheng Xu 等 | 2026-12-10 | arXiv 预印本 |
+| [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](https://arxiv.org/abs/2612.17605) | Zhengzhou Cai 等 | 2026-12-10 | arXiv 预印本 |
+| [The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory](https://arxiv.org/abs/2612.17547) | Tatiana Acero-Cuellar 等 | 2026-12-10 | arXiv 预印本 |
+| [A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips](https://arxiv.org/abs/2612.18517) | Wei-Feng Zhuang 等 | 2026-12-11 | arXiv 预印本 |

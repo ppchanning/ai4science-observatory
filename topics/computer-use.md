@@ -106,3 +106,6 @@
 - [RemoteRF: System Architecture of a Globally Distributed Wireless Testbed](https://arxiv.org/abs/2612.12615) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
 - [SMARTies: a software suite for flexible and fully automated control of multi-sensor telescope stations](https://link.springer.com/article/10.1007/s12567-025-00623-w) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
 - [用电脑界面操作缩微胶片扫描仪](../digests/ai4science/2026/2026-12-14.md#1-用电脑界面操作缩微胶片扫描仪)
+- [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](https://arxiv.org/abs/2612.17605) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)

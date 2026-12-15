@@ -17,7 +17,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
 | [industry/startups.csv](industry/startups.csv) | 公司主表，51 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，65 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，66 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -136,3 +136,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-12 多组学方法资料
 
 新增 [多组学机器学习方法观点文](https://doi.org/10.1038/s42003-026-11413-3)。文中讨论数据整合、对照与外部验证。它与同日新闻解读指向同一来源。
+
+### 2026-12-15 融资资料
+
+根据[雷峰网报道](https://m.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html)及[证券之星报道](https://wap.stockstar.com/detail/RB2026121400030229)，补录元材新界种子+轮融资，并更新 1 条既有公司记录。原种子轮保留。近亿元为本轮人民币披露约数，两轮累计超亿元，实际交割日未知。同日新闻整理的是同一融资事件。

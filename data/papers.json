@@ -5741,5 +5741,105 @@
       "digests/scientific-computer-use/2026/2026-12-14.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.17965",
+    "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+    "arxiv": "2612.17965",
+    "authors": "Anqi Zou 等",
+    "url": "https://arxiv.org/abs/2612.17965",
+    "fulltext_url": "https://arxiv.org/html/2612.17965v1",
+    "first_published": "2026-12-11",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-15",
+    "evidence": "实机显微、微型 CT 和衍射案例将新图像或谱图用于选择下一步动作。作者在同一试样的微型 CT 定心任务上报告 3 次运行达到可扫描状态，用时 9 分 10 秒至 11 分 25 秒，最后投影残差 27–35 微米。",
+    "limitations": "三次记录支持该流程在给定条件下可执行。论文没有同设备 GUI 与程序接口对照，也未给统一验收容差。表 3 的 6 项衍射分析中，2 项明确属于闭环采集。",
+    "read_first": "§§4.5–4.8、表 1–3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.17752",
+    "title": "Agentic Probe of Hyperbolic Cavities: From Theory to Experiment",
+    "arxiv": "2612.17752",
+    "authors": "Suheng Xu 等",
+    "url": "https://arxiv.org/abs/2612.17752",
+    "fulltext_url": "https://arxiv.org/pdf/2612.17752v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-15",
+    "evidence": "AIDAA 以共同的样品参数连接理论计算、有限尺寸针尖的散射模拟和实际近场显微测量。研究者准备设备并批准运行，实验代理经高层接口执行测量和检查输出。",
+    "limitations": "仪器记录的是散射曲线。离表面约 150 纳米处的光学态密度增强属于结合模型的推断。主文展示可选回扫路径，未报告代理自行触发实际补测。另附补充材料未纳入本期核对。",
+    "read_first": "主文图 2、图 3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.17605",
+    "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+    "arxiv": "2612.17605",
+    "authors": "Zhengzhou Cai 等",
+    "url": "https://arxiv.org/abs/2612.17605",
+    "fulltext_url": "https://arxiv.org/html/2612.17605v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-15",
+    "evidence": "基准在浏览器仿真中实现了 110 道入门物理实验。每题单次尝试、至多 500 次工具调用，作者最好的模型与运行框架组合通过 55 道。滑线变阻器例中，两次测量虽然读数正确，固定测点仍使目标参数无法识别。",
+    "limitations": "实验装置、噪声和验收真值均在仿真中。分数取决于题目容差与工具预算，无法据此估计实体仪器成功率。",
+    "read_first": "附录 E.3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.17547",
+    "title": "The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory",
+    "arxiv": "2612.17547",
+    "authors": "Tatiana Acero-Cuellar 等",
+    "url": "https://arxiv.org/abs/2612.17547",
+    "fulltext_url": "https://arxiv.org/html/2612.17547v1",
+    "first_published": "2026-12-10",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-15",
+    "evidence": "Rubin 的实时告警管线为差分图像检测打可靠性分数。早期模型在阈值 0.5 时只保留 316 条已知变星匹配检测中的 3.5%。混合人标与注入样本训练的 v0.3 在另一套 1,647 条高置信人标测试数据中，阈值 0.596 时精确率、召回率均为 93.1%。",
+    "limitations": "两组数字使用不同分母、标签和阈值。分数用于评价检测是否像真实天体信号，后续曝光是否发生还取决于下游选择。",
+    "read_first": "第 VI 节、图 10、表 6",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.18517",
+    "title": "A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips",
+    "arxiv": "2612.18517",
+    "authors": "Wei-Feng Zhuang 等",
+    "url": "https://arxiv.org/abs/2612.18517",
+    "fulltext_url": "https://arxiv.org/html/2612.18517v1",
+    "first_published": "2026-12-11",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-15",
+    "evidence": "作者从采样数据绘制控制与读出之间的依赖图，以共享一次查询中的非重叠扰动。在无噪声的 8 量子比特、24 控制量模拟中，一套分段耦合设置每轮损失和梯度估计从 25 次向量查询降到 10 次。稠密设置两种方法均需 25 次。",
+    "limitations": "建图及核查另耗查询，其中额外响应核查每模型为 520 次。本对照用固定模拟设置，真实设备噪声、漂移和读出限制可能改变预算。",
+    "read_first": "§IV.3、图 5、表 3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

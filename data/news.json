@@ -12876,5 +12876,175 @@
       "digests/ai4science/2026/2026-12-14.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-01",
+    "title": "元材新界披露材料研发种子+轮",
+    "original_title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+    "url": "https://m.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+    "published_at": "2026-12-14T14:15:00+08:00",
+    "date_precision": "timestamp",
+    "discipline": "材料科学",
+    "summary": [
+      "雷峰网报道元材新界的种子+轮融资约为人民币近亿元，两轮累计超亿元。团队参与的 FrontierMat 基准包含 330 道由领域专家依据实测结果核验的材料问题。",
+      "融资是媒体披露的约数。基准结果、企业试点和生产性能各需不同的证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-02",
+    "title": "钙钛矿器件试验线串联制备与检测",
+    "original_title": "当AI成为超级“合作人” “人工智能+”为科学研究注入新动能",
+    "url": "https://news.cctv.com/2026/12/14/ARTIiovXMXucIQkbNiGuyrfZ261214.shtml",
+    "published_at": "2026-12-14T10:00:29+08:00",
+    "date_precision": "timestamp",
+    "discipline": "材料科学",
+    "summary": [
+      "央视网展示中科先进技术温州研究院的自动化试验线，介绍配方模型如何调度合成、加工和原位检测。报道说，合作项目在六个月内制备并测试了五万多个钙钛矿太阳能器件。",
+      "器件数衡量报道中的流程规模。相同配方的离散程度、对照结果与长期稳定性仍需看实验记录。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-03",
+    "title": "用语言模型整理跨语言抗议叙事",
+    "original_title": "How artificial intelligence reveals distinct narrative patterns in protest-related debates",
+    "url": "https://idw-online.de/de/news882637",
+    "published_at": "2026-12-14T08:29:00+01:00",
+    "date_precision": "timestamp",
+    "discipline": "计算社会科学",
+    "summary": [
+      "美因茨大学报道，研究组对四个平台逾 88 万条德语和英语帖子进行分层聚类，先归并相近断言，再梳理相互关联的叙事。在另一项回溯中，175 条后来被媒体查核的主张里有 146 条落入事先识别的聚类。",
+      "回溯覆盖率的分母是后来被查核的主张。每日约 4,100 条自动警报的实际查核负担很高，平台样本也有代表性限制。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-04",
+    "title": "ECMWF 展示区域天气模型与地方运行试点",
+    "original_title": "ECMWF showcases AI developments at Adopt AI summit",
+    "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/adopt-ai-summit-2026",
+    "published_at": "2026-12-14",
+    "date_precision": "date_only",
+    "discipline": "天气与气候",
+    "summary": [
+      "ECMWF 的会议回顾把业务运行的 AIFS、法国实时区域预报试验及马拉维 Forecast-in-a-Box 试点放在一起。法国团队开发区域模型，马拉维试点尝试在当地硬件运行已有模型。",
+      "机构回顾交代了部署阶段。区域极端天气表现仍需结合本地观测与专门的验证指标。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-05",
+    "title": "中外制药与 Frontier 签订早期药物发现许可",
+    "original_title": "Chugai and Frontier Medicines Enter into a License Agreement for Covalent Drug Discovery in Oncology",
+    "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261214210000_1314.html",
+    "published_at": "2026-12-14T13:00:00+00:00",
+    "date_precision": "timestamp",
+    "discipline": "药物发现",
+    "summary": [
+      "双方公告称，Frontier 负责早期发现，中外制药接手优化和后续开发。公告把 2,000 万美元首付款与最高 10.26 亿美元的条件性付款分列。",
+      "企业将 AI 描述为发现平台的一部分。公告确认许可及分工，候选物的有效性仍须后续验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-06",
+    "title": "UC San Diego Health 研究如何审核心衰 AI 建议",
+    "original_title": "UC San Diego Health Leads Research for AI in Heart Failure Treatment",
+    "url": "https://health.ucsd.edu/news/press-releases/2026-12-14-uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment/",
+    "published_at": "2026-12-14",
+    "date_precision": "date_only",
+    "discipline": "临床研究",
+    "summary": [
+      "大学医疗系统披露最高 540 万美元的 ARPA-H 研究资助。研究拟由临床人员参照指南和证据，审查模型建议并研究医生如何纠正错误。",
+      "公告描述资助和拟开展的评估。临床安全性、准确度和患者结局要等研究数据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-07",
+    "title": "横琴会议发布跨机构医疗数据计算方案",
+    "original_title": "新药研发与医疗AI的数据协作路径——医药健康数据多中心密态计算平台在横琴大会发布",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576310.shtm",
+    "published_at": "2026-12-14T13:34:56+08:00",
+    "date_precision": "timestamp",
+    "discipline": "科研数据",
+    "summary": [
+      "科学网报道的方案让获准任务在医院侧处理数据，由医院审核结果的输出。公开报道以一家医院的风险模型为训练与推理示范。",
+      "单院案例支持理解计算与授权流程。跨院泛化仍需统一结局定义并另行验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-08",
+    "title": "RTI 讨论模型如何帮助选择下一轮观测",
+    "original_title": "AI for Scientific Discovery: Beyond Computation",
+    "url": "https://www.rti.org/insights/ai-for-scientific-discovery",
+    "published_at": "2026-12-14",
+    "date_precision": "date_only",
+    "discipline": "科研方法",
+    "summary": [
+      "RTI 署名评论用 PIVOT 举例，说明如何把空间风险预测与检测覆盖放在一起，形成优先核查的地点清单。另一例讨论自动提取教育研究的试验设计信息。",
+      "优先级源于模型与数据覆盖。探测不足和模型误差都可能造成缺口，需要新观测区分。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-09",
+    "title": "美国化学会作者讨论自动化时代的化学训练",
+    "original_title": "Comment: AI is reshaping the chemistry workforce, and ACS is supporting the next generation",
+    "url": "https://cen.acs.org/acs-news/comment-ai-reshaping-chemistry-workforce/104/web/2026/12",
+    "published_at": "2026-12-14",
+    "date_precision": "date_only",
+    "discipline": "化学教育",
+    "summary": [
+      "C&EN 署名评论主张将化学、编程、统计和跨学科沟通共同纳入训练。作者以候选筛选、对照设计和仪器故障诊断说明各项能力如何衔接。",
+      "这是学会作者的职业教育观点。文中没有提供岗位增长的实际统计。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261215-10",
+    "title": "从望远镜档案候选信号到补充轨道观测",
+    "original_title": "How an astronomer discovered another potential Pluto in 5 hours",
+    "url": "https://www.washingtonpost.com/science/2026/12/14/how-an-astronomer-discovered-new-potential-dwarf-planet-5-hours/",
+    "published_at": "2026-12-14T05:00:00-05:00",
+    "date_precision": "timestamp",
+    "discipline": "天文学",
+    "summary": [
+      "华盛顿邮报采访记录了研究者使用模型辅助搜索公开影像、识别海王星外候选体及与独立团队交换观测的过程。移位叠加用于在多张影像中累积沿特定方向移动的微弱信号。",
+      "约五小时指候选搜索阶段。轨道判断随后使用额外观测和人工核查，报道时仍是候选对象。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-15.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

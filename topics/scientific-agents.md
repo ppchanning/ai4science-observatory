@@ -258,3 +258,6 @@
 - [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395v1) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-13.md)
 - [A Data Processing Pipeline for the WINTER Near-infrared Surveyor Using the Mirar Framework](https://iopscience.iop.org/article/10.1088/1538-3873/aec196/meta) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
 - [Coding agents in the social sciences](https://www.anthropic.com/research/working-papers/2026-03) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-14.md)
+- [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](https://arxiv.org/abs/2612.17605) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
