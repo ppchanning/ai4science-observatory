@@ -109,3 +109,7 @@
 - [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
 - [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
 - [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](https://arxiv.org/abs/2612.17605) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
+- [Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory](https://arxiv.org/abs/2612.22291) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
+- [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
+- [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)

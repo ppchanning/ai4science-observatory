@@ -6071,6 +6071,41 @@
       "evidence_url": "https://aii.caas.cn/xwdt/zhdt/8fa301b3f8754142a2aae78133a4626d.htm",
       "evidence_note": "历史抽样包含地表辐射估算等原文。综合栏目也发布其他农业信息，样本不足以估计更新频率。",
       "checked_at": "2026-12-12"
+    },
+    {
+      "source_id": "S187",
+      "name": "Earth Species Project · Blog",
+      "nature": "机构研究博客",
+      "region": "美国",
+      "language": "英文",
+      "priority": "P1",
+      "role": "机构/研究团队原始解读",
+      "discipline_tags": {
+        "生命医药": "很多",
+        "化学": "未见",
+        "材料": "未见",
+        "物理": "未见",
+        "地球气候": "很少",
+        "能源": "未见",
+        "数学与科学计算": "未见",
+        "生态与生物声学": "很多"
+      },
+      "facet_tags": {
+        "技术": "很多",
+        "商业": "未见",
+        "金融": "未见",
+        "政策": "很少"
+      },
+      "focus": "机器学习用于野生动物叫声辨识、行为生态与跨物种声学测量",
+      "home_url": "https://earthspecies.org/blog/",
+      "collect_url": "https://earthspecies.org/feed/",
+      "method": "rss_atom",
+      "access_status": "已实测结构化读取",
+      "observed_frequency": "10条样本，2026-08-20至12-15；更新不定期",
+      "official_frequency": "博客未公布固定频率",
+      "evidence_url": "https://earthspecies.org/2026/12/15/listening-in-studying-killer-whales-with-raincoast-conservation-foundation/",
+      "evidence_note": "原始机构博客与 RSS 提供合作项目报道及生物声学案例。",
+      "checked_at": "2026-12-15T23:53:00.338822+00:00"
     }
   ],
   "note": "Historical checks; access and frequency may change."

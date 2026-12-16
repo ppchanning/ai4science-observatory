@@ -246,6 +246,19 @@
       "interface": "社区 broker 可公开获取告警包，含候选附近的小图。2026-11-30 开放的 PPDB 目录内容可公开使用，查询经受限的 Rubin Science Platform。",
       "feedback": "用户可将候选告警用作复核或后续观测的输入。资料未确认此入口可操控望远镜或自动触发曝光。",
       "timing_evidence": "官方访问说明规定 PPDB 在告警分发后 24 小时内更新。后续观测的排队、曝光及分析用时，以及费用和接入工时均未知。"
+    },
+    {
+      "key": "ctao-observation-data-access",
+      "name": "CTAO Observation and Data Access",
+      "verified_at": "2026-12-16",
+      "source_urls": [
+        "https://www.ctao.org/emission-to-discovery/data-and-computing/",
+        "https://www.ctao.org/for-scientists/"
+      ],
+      "hardware": "官网介绍 CTAO 阵列。晨读论文的大气标定演示使用独立的拉曼激光雷达原型。",
+      "interface": "机构资料区分观测提案、阵列排程和数据产品。外部用户直接控制激光雷达或取得原始剖面的条件未知。",
+      "feedback": "官网将实时告警描述为排程调整的输入。该设计在常规观测中的自动执行情况待核。",
+      "timing_evidence": "当前资格、费用、排队、曝光、分析及集成工时未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

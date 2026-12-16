@@ -129,3 +129,7 @@
 - [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
 - [Agentic Probe of Hyperbolic Cavities: From Theory to Experiment](https://arxiv.org/abs/2612.17752) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
 - [The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory](https://arxiv.org/abs/2612.17547) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-15.md)
+- [用成对偏好优化加速器束流](../digests/ai4science/2026/2026-12-16.md#2-用成对偏好优化加速器束流)
+- [在无空气条件下自动筛选电池溶剂](../digests/ai4science/2026/2026-12-16.md#4-在无空气条件下自动筛选电池溶剂)
+- [多智能体共享显微镜时的吞吐量](../digests/ai4science/2026/2026-12-16.md#9-多智能体共享显微镜时的吞吐量)
+- [Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory](https://arxiv.org/abs/2612.22291) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)

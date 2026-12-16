@@ -122,3 +122,15 @@ LCLS、FACET-II 和 ALS 实体加速器。 作者使用共享的 EPICS 与 Xopt�
 官方访问说明规定 PPDB 在告警分发后 24 小时内更新。后续观测的排队、曝光及分析用时，以及费用和接入工时均未知。
 
 [产品状态](https://prompt-products.lsst.io/) · [访问政策](https://prompt-products.lsst.io/access/index.html) · [官方 broker 清单](https://rubinobs.org/for-scientists/data-products/alerts-and-brokers)
+
+## CTAO Observation and Data Access
+
+官网介绍 CTAO 阵列。晨读论文的大气标定演示使用独立的拉曼激光雷达原型。
+
+机构资料区分观测提案、阵列排程和数据产品。外部用户直接控制激光雷达或取得原始剖面的条件未知。
+
+官网将实时告警描述为排程调整的输入。该设计在常规观测中的自动执行情况待核。
+
+当前资格、费用、排队、曝光、分析及集成工时未知。
+
+[计算与数据说明](https://www.ctao.org/emission-to-discovery/data-and-computing/) · [科研人员入口](https://www.ctao.org/for-scientists/)

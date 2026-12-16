@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-16** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-16.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-16.md)、[1 个信源](resources/sources.md)和 [1 项平台证据](resources/remote-labs.md#ctao-observation-and-data-access)。从专家引导的宇宙学推断，到地球观测中间产物的验收。
+
 - **2026-12-15** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-15.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-15.md)和 [1 项平台证据](resources/remote-labs.md#rubin-prompt-products)。从显微镜反馈到天文巡天告警。 目录也补录了同一消息的[融资记录并更新 1 家公司](data/README.md#2026-12-15-融资资料)。
 
 - **2026-12-14** — 新增 [3 条新闻](digests/ai4science/2026/2026-12-14.md)和 [5 篇论文](digests/scientific-computer-use/2026/2026-12-14.md)，修订 [1 项平台证据](resources/remote-labs.md#ucla-remoterf)。从缩微胶片扫描读到望远镜与无线电实验。

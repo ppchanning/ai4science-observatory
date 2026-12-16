@@ -313,3 +313,8 @@
 | [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](https://arxiv.org/abs/2612.17605) | Zhengzhou Cai 等 | 2026-12-10 | arXiv 预印本 |
 | [The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory](https://arxiv.org/abs/2612.17547) | Tatiana Acero-Cuellar 等 | 2026-12-10 | arXiv 预印本 |
 | [A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips](https://arxiv.org/abs/2612.18517) | Wei-Feng Zhuang 等 | 2026-12-11 | arXiv 预印本 |
+| [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462) | Bingxian Wu 等 | 2026-12-14 | arXiv 预印本 |
+| [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](https://arxiv.org/abs/2612.22815) | Francesco Compagno 等 | 2026-12-14 | arXiv 预印本 |
+| [Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory](https://arxiv.org/abs/2612.22291) | Markus Gaug 等 | 2026-12-14 | arXiv 预印本 |
+| [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | Fritz Lekschas 与 Emily Reif | 2026-12-12 | arXiv 预印本 |
+| [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) | Shang Liu 等 | 2026-12-13 | arXiv 预印本 |

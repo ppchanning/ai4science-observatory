@@ -187,3 +187,4 @@
 
 - [Skoltech · 科研项目原始新闻](https://www.skoltech.ru/en) · S185 · 官方综合新闻按主题筛选。已核三篇公开样本；更新频率未知。[样本](https://www.skoltech.ru/en/news/ai-tool-spots-palladium-chemical-mixtures-faster-paving-way-more-efficient-drug-and-agrochemical-synthesis)。核查：2026-12-03。
 | [中国农业科学院农业信息研究所｜科研与综合动态](https://aii.caas.cn/xwdt/zhdt/index.htm) | 低频机构项目参考 | 中文 | 2026-12-12 |
+| [Earth Species Project · Blog](https://earthspecies.org/blog/) | 机构研究博客 | 英文 | 2026-12-15 |

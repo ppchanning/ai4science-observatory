@@ -5841,5 +5841,105 @@
       "digests/scientific-computer-use/2026/2026-12-15.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.22462",
+    "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+    "arxiv": "2612.22462",
+    "authors": "Bingxian Wu 等",
+    "url": "https://arxiv.org/abs/2612.22462",
+    "fulltext_url": "https://arxiv.org/html/2612.22462v1",
+    "first_published": "2026-12-14",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-16",
+    "evidence": "作者从 36 篇地球观测论文提取案例，拆为 129 个可执行任务。后续任务接收前一任务实际交付并通过验收的文件，因此可以观察输入错误怎样传到下游。",
+    "limitations": "10 个精简案例的视觉消融中，GPT-6-Luna 的答案分从 20.20 升到 22.87，产物分从 14.80 降到 11.70。该结果仅涉及这组案例和模型设置。",
+    "read_first": "§§3.3–3.4、§4.3.1 表 3",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-16.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.22815",
+    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+    "arxiv": "2612.22815",
+    "authors": "Francesco Compagno 等",
+    "url": "https://arxiv.org/abs/2612.22815",
+    "fulltext_url": "https://arxiv.org/html/2612.22815v1",
+    "first_published": "2026-12-14",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-16",
+    "evidence": "作者设计 5 套工程系统与 135 种注入故障的场景。助手按模拟测量结果选择下一步，程序执行探测或修复。实物原型用来核对部分行为和估计操作耗时，评测轨迹来自仿真。",
+    "limitations": "主要成功指标是功能恢复。一次动作可能顺带修复系统，一条建议也可打包多项检查。作者未用已标注的根因判定成功。",
+    "read_first": "基准构建中的评分规则、结果表 1–2",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-16.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.22291",
+    "title": "Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory",
+    "arxiv": "2612.22291",
+    "authors": "Markus Gaug 等",
+    "url": "https://arxiv.org/abs/2612.22291",
+    "fulltext_url": "https://arxiv.org/pdf/2612.22291v1",
+    "first_published": "2026-12-14",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-16",
+    "evidence": "CTAO 的 LPP 软件能通过网页上传或目录监视接收激光雷达数据。作者以实测云层为例，独立比较两条处理路径，得到约 1.07 ± 0.01 和 1.003 ± 0.007 的垂直光学厚度。",
+    "limitations": "两条路径的差距超过所报不确定度。估计未计入多次散射校正误差，并受通道漏光和基线扰动影响。演示为对既有采集的离线处理。",
+    "read_first": "§2 图 1、§6",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-16.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.19621",
+    "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+    "arxiv": "2612.19621",
+    "authors": "Fritz Lekschas 与 Emily Reif",
+    "url": "https://arxiv.org/abs/2612.19621",
+    "fulltext_url": "https://arxiv.org/pdf/2612.19621v1",
+    "first_published": "2026-12-12",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-16",
+    "evidence": "MCP-Web 把前端状态与动作映射为结构化工具。作者在三类可视化语法的 4,320 次生成中发现，组合多个小工具时，一次程序调用耗用的 token 约为逐次 JSON 工具调用的九分之一至十九分之一。",
+    "limitations": "比较的两侧都是结构化工具接口。论文没有在同一批任务中评估截图点击，结果受工具粒度、文档和应用设置影响。",
+    "read_first": "§3 表 1",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-16.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.20526",
+    "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+    "arxiv": "2612.20526",
+    "authors": "Shang Liu 等",
+    "url": "https://arxiv.org/abs/2612.20526",
+    "fulltext_url": "https://arxiv.org/pdf/2612.20526v1",
+    "first_published": "2026-12-13",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-16",
+    "evidence": "作者从 30 个开源 SystemVerilog 仓库整理 94 项设计任务。提交物在独立容器内经过私有测试与任务对应的综合、门级、时序或实现检查。",
+    "limitations": "六种模型共运行 564 次。在失败运行中，21.3% 通过了行为仿真但未通过后续检查。该比例对应此基准的软件验收流程。",
+    "read_first": "§§III–IV、表 I",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-16.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]
