@@ -259,6 +259,19 @@
       "interface": "机构资料区分观测提案、阵列排程和数据产品。外部用户直接控制激光雷达或取得原始剖面的条件未知。",
       "feedback": "官网将实时告警描述为排程调整的输入。该设计在常规观测中的自动执行情况待核。",
       "timing_evidence": "当前资格、费用、排队、曝光、分析及集成工时未知。"
+    },
+    {
+      "key": "superbit-csbf-flight-728nt",
+      "name": "SuperBIT Flight 728NT",
+      "verified_at": "2026-12-17",
+      "source_urls": [
+        "https://www.csbf.nasa.gov/map/balloon10/flight728NT.htm",
+        "https://arxiv.org/html/2612.24798v1"
+      ],
+      "hardware": "2023 年 SuperBIT 气球望远镜。",
+      "interface": "CSBF 任务页提供历史轨迹和最后定位。论文记录飞行期间的文件回传及失效后的备用通信。",
+      "feedback": "已报告历史回传和链路切换。公开资料未确认外部用户可控制设备，也未确认回传触发了观测计划变更。",
+      "timing_evidence": "作者报告平均文件下传速率为 16 Mbps。任务已经结束，外部接入条件和历史追测周转用时未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

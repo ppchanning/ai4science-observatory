@@ -17,7 +17,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
 | [industry/startups.csv](industry/startups.csv) | 公司主表，51 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，66 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，67 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -140,3 +140,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-15 融资资料
 
 根据[雷峰网报道](https://m.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html)及[证券之星报道](https://wap.stockstar.com/detail/RB2026121400030229)，补录元材新界种子+轮融资，并更新 1 条既有公司记录。原种子轮保留。近亿元为本轮人民币披露约数，两轮累计超亿元，实际交割日未知。同日新闻整理的是同一融资事件。
+
+### 2026-12-17 融资资料
+
+据[上海证券报的公开报道](https://finance.eastmoney.com/a/202612143954684289.html)，百曜科技于 12 月 14 日披露完成连续两轮融资。按一次合并披露收录 1 条记录，保留历史轮次。该报道未给出两轮合计金额、各投资方对应轮次或具体交割日。

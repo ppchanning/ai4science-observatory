@@ -133,3 +133,6 @@
 - [在无空气条件下自动筛选电池溶剂](../digests/ai4science/2026/2026-12-16.md#4-在无空气条件下自动筛选电池溶剂)
 - [多智能体共享显微镜时的吞吐量](../digests/ai4science/2026/2026-12-16.md#9-多智能体共享显微镜时的吞吐量)
 - [Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory](https://arxiv.org/abs/2612.22291) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
+- [温室机器人和水稻亲本筛选](../digests/ai4science/2026/2026-12-17.md#3-温室机器人和水稻亲本筛选)
+- [Starlink Takes Flight: High-Bandwidth Communication for Scientific Ballooning](https://arxiv.org/abs/2612.24798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
+- [Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching](https://arxiv.org/abs/2612.23013) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)

@@ -318,3 +318,8 @@
 | [Development of a LIDAR data processing software suite for the Cherenkov Telescope Array Observatory](https://arxiv.org/abs/2612.22291) | Markus Gaug 等 | 2026-12-14 | arXiv 预印本 |
 | [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) | Fritz Lekschas 与 Emily Reif | 2026-12-12 | arXiv 预印本 |
 | [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) | Shang Liu 等 | 2026-12-13 | arXiv 预印本 |
+| [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://arxiv.org/abs/2612.24260) | Yaopeng Yang 等 | 2026-12-15 | arXiv 预印本 |
+| [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) | Ziang Liu 等 | 2026-12-15 | arXiv 预印本 |
+| [Starlink Takes Flight: High-Bandwidth Communication for Scientific Ballooning](https://arxiv.org/abs/2612.24798) | Emaad Paracha 等 | 2026-12-15 | arXiv 预印本 |
+| [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607) | Xudong Li 等 | 2026-12-15 | arXiv 预印本 |
+| [Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching](https://arxiv.org/abs/2612.23013) | Kainan Chen 等 | 2026-10-07 | arXiv 预印本 |

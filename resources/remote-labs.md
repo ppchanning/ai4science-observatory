@@ -134,3 +134,15 @@ LCLS、FACET-II 和 ALS 实体加速器。 作者使用共享的 EPICS 与 Xopt�
 当前资格、费用、排队、曝光、分析及集成工时未知。
 
 [计算与数据说明](https://www.ctao.org/emission-to-discovery/data-and-computing/) · [科研人员入口](https://www.ctao.org/for-scientists/)
+
+## SuperBIT Flight 728NT
+
+2023 年 SuperBIT 气球望远镜。
+
+CSBF 任务页提供历史轨迹和最后定位。论文记录飞行期间的文件回传及失效后的备用通信。
+
+已报告历史回传和链路切换。公开资料未确认外部用户可控制设备，也未确认回传触发了观测计划变更。
+
+作者报告平均文件下传速率为 16 Mbps。任务已经结束，外部接入条件和历史追测周转用时未知。
+
+[任务轨迹](https://www.csbf.nasa.gov/map/balloon10/flight728NT.htm) · [作者的通信报告](https://arxiv.org/html/2612.24798v1)

@@ -268,3 +268,6 @@
 - [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](https://arxiv.org/abs/2612.22815) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
 - [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
 - [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
+- [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://arxiv.org/abs/2612.24260) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
+- [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
+- [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)

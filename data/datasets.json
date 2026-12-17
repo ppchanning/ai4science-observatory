@@ -210,7 +210,7 @@
   },
   {
     "file": "data/industry/funding-events.csv",
-    "rows": 66,
+    "rows": 67,
     "source_sheet": "融资事件",
     "fields": [
       "事件ID",
@@ -225,7 +225,7 @@
       "投资方/领投",
       "来源页面"
     ],
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-17"
   },
   {
     "file": "data/industry/research-programs.csv",
