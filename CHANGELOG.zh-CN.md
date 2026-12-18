@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-18** — 新增 [9 条新闻](digests/ai4science/2026/2026-12-18.md)、[5 项首次收录论文](digests/scientific-computer-use/2026/2026-12-18.md)、[1 项平台证据](resources/remote-labs.md#rubin-target-of-opportunity-follow-up)及 [1 家公司和 1 条融资记录](data/README.md#2026-12-18-融资资料)。从临床试验指标到 Rubin 望远镜追测。
+
 - **2026-12-17** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-17.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-17.md)、[1 项平台证据](resources/remote-labs.md#superbit-flight-728nt)和 [1 条融资记录](data/README.md#2026-12-17-融资资料)。从实测超导转变到审计科学主张。
 
 - **2026-12-16** — 新增 [10 条新闻](digests/ai4science/2026/2026-12-16.md)、[5 篇论文](digests/scientific-computer-use/2026/2026-12-16.md)、[1 个信源](resources/sources.md)和 [1 项平台证据](resources/remote-labs.md#ctao-observation-and-data-access)。从专家引导的宇宙学推断，到地球观测中间产物的验收。

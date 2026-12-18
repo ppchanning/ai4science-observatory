@@ -136,3 +136,5 @@
 - [温室机器人和水稻亲本筛选](../digests/ai4science/2026/2026-12-17.md#3-温室机器人和水稻亲本筛选)
 - [Starlink Takes Flight: High-Bandwidth Communication for Scientific Ballooning](https://arxiv.org/abs/2612.24798) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
 - [Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching](https://arxiv.org/abs/2612.23013) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
+- [NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm](https://arxiv.org/abs/2612.27087) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
+- [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)

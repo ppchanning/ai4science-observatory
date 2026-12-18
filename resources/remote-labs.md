@@ -146,3 +146,17 @@ CSBF 任务页提供历史轨迹和最后定位。论文记录飞行期间的文
 作者报告平均文件下传速率为 16 Mbps。任务已经结束，外部接入条件和历史追测周转用时未知。
 
 [任务轨迹](https://www.csbf.nasa.gov/map/balloon10/flight728NT.htm) · [作者的通信报告](https://arxiv.org/html/2612.24798v1)
+
+## Rubin Target-of-Opportunity Follow-up
+
+Simonyi Survey Telescope 与 LSSTCam 的真实观测。
+
+设施技术记录描述外部告警接收和台内专用排程，并列出真实与模拟告警的测试。
+
+S251112cm 追测经台方批准。外部人员能否自行接入排程，以及资格、工时和费用均未知。
+
+初次曝光后按候选筛选条件分析。候选公开周转无法拆分为计算与人工审核用时。
+
+本案触发至首轮观测约 2.5 天，单次曝光 30 秒，初批候选约 45 天后公开。数字只描述本案。
+
+[设施技术说明](https://rtn-098.lsst.io/RTN-098.pdf) · [台方追测记录](https://www.rubin.community/t/update-rubin-too-observations-of-gw-candidate-s251112cm/11419) · [观测论文](https://arxiv.org/html/2612.27087v1)

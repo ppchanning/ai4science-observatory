@@ -115,3 +115,7 @@
 - [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](https://arxiv.org/abs/2612.20526) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-16.md)
 - [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://arxiv.org/abs/2612.24260) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
 - [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
+- [ScienceOra 增加科研工具入口](../digests/ai4science/2026/2026-12-18.md#5-scienceora-增加科研工具入口)
+- [CASCADE 如何复用科研软件流程](../digests/ai4science/2026/2026-12-18.md#9-cascade-如何复用科研软件流程)
+- [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
+- [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)

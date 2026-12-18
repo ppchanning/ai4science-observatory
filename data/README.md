@@ -16,8 +16,8 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
-| [industry/startups.csv](industry/startups.csv) | 公司主表，51 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，67 条 |
+| [industry/startups.csv](industry/startups.csv) | 公司主表，52 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，68 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -144,3 +144,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-17 融资资料
 
 据[上海证券报的公开报道](https://finance.eastmoney.com/a/202612143954684289.html)，百曜科技于 12 月 14 日披露完成连续两轮融资。按一次合并披露收录 1 条记录，保留历史轮次。该报道未给出两轮合计金额、各投资方对应轮次或具体交割日。
+
+### 2026-12-18 融资资料
+
+补录复创智源 1 家公司与 1 条种子轮融资记录。12 月 16 日为公开报道日期，金额及交割日未披露。投资方角色据简讯核对。[科创板日报报道](https://api3.cls.cn/share/article/2564200?app=stib&os=web&sv=849) · [融资简讯](https://finance.eastmoney.com/a/202612163956978870.html)

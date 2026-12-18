@@ -13386,5 +13386,158 @@
       "digests/ai4science/2026/2026-12-17.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-01",
+    "title": "临床试验怎样验证连续疾病指标",
+    "original_title": "Clinical Trials: Learning to See Disease",
+    "url": "https://deepphenotype.substack.com/p/clinical-trials-learning-to-see-disease",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "临床研究方法",
+    "summary": [
+      "两位作者讨论从超声等常规检查提取病情评分，作为分层依据或与住院等真实结局并行记录。",
+      "指标与住院风险相关，还需要检验干预引起的评分变化是否对应患者获益，才能判断它能否承担替代终点的角色。短期试验仍可能漏掉罕见风险。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-02",
+    "title": "同时描述蛋白质的折叠形状和动态变化",
+    "original_title": "中外科研团队研发出新一代蛋白质动态结构预测大模型",
+    "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750325.shtml",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "结构生物学",
+    "summary": [
+      "报道介绍一个构象预测模型，尝试在同一框架内描述形态相对稳定和更灵活的蛋白质区域。作者将预测的构象分布与实验测量比较。",
+      "构象分布是结构层面的证据。分子功能和相互作用仍需专门验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-03",
+    "title": "待验证的生物学假设与资助提案",
+    "original_title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科学证据",
+    "summary": [
+      "Nature 报道 Anthropic 公布了一批 AI 提出的待验证假设，并提出最高 1 亿美元的验证资助承诺。",
+      "承诺上限、实际资助和实验结果属于不同证据。衡量项目的发现价值，需要跟踪独立审查及实验结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-04",
+    "title": "用形式验证检查量子门反例",
+    "original_title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "数学与物理",
+    "summary": [
+      "报道列举一个四量子比特 Fredkin 门案例。团队用模型搜索可能超过猜想上界 2 的构造，报道的候选值约为 2.00034。",
+      "差值很小，读者应同时检查精确构造和定义是否忠实于原命题。此处保留报道归属，未独立验算。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-05",
+    "title": "ScienceOra 增加科研工具入口",
+    "original_title": "磐石·智研ScienceOra平台接入阿里巴巴千问办公",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576517.shtm",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科学软件",
+    "summary": [
+      "中国科学报报道 ScienceOra 接入千问办公。报道描述的入口连接研究资料与计算工具，材料研究是列举的使用场景之一。",
+      "接入公告支持入口变化。具体任务的收益还需要公开参数、产物和对照。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-06",
+    "title": "投稿增长怎样改变审稿负担",
+    "original_title": "AI催生的论文通胀冲击全球同行评审体系，多家期刊被迫暂停投稿",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34721371",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科研出版",
+    "summary": [
+      "媒体将期刊暂停收稿与会议、预印本平台的投稿增长并列，讨论限制投稿、辅助筛查等应对方式。",
+      "投稿统计衡量系统负担，无法量化 AI 对增长的贡献。评价规则变化还应观察排队用时与误筛。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-07",
+    "title": "访谈讨论生命科学中的实验反馈",
+    "original_title": "AI与生命科学的交汇时刻：一场论坛呈现的技术进展与产业命题",
+    "url": "https://www.vbdata.cn/1519110040",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科研工作流",
+    "summary": [
+      "产业论坛报道讨论实验数据质量、重做实验和用反馈修正模型，以及专业人员和计算助手的分工。",
+      "这些主张来自论坛访谈，报道未提供可比较的工作流成效。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-08",
+    "title": "跨学科研究中的证据核对",
+    "original_title": "一群不到40岁的科学家，给2030年出了道题",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576487.shtm",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科研工作流",
+    "summary": [
+      "采访举例说明 AI 如何协助形成研究问题和分析遥感数据。受访研究者分别指出文献检查、实验和地面观测在各自工作中的作用。",
+      "报道提供研究者经验。不同学科的经验无法直接汇总为统一的性能指标。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261218-09",
+    "title": "CASCADE 如何复用科研软件流程",
+    "original_title": "AI agent called CASCADE builds and reuses its own software skills for chemistry research",
+    "url": "https://dexscience.eu/ai/ai-agent-called-cascade-builds-and-reuses-its-own-software-skills-for/",
+    "published_at": "2026-12-17",
+    "date_precision": "source_local_date",
+    "discipline": "科学软件",
+    "summary": [
+      "报道介绍 CASCADE 保存可再次执行的计算流程，并在 SciSkillBench 的 116 项化学与材料任务中评估。电池材料例子以已发表电压作为复算对照。",
+      "已知结果适合检查流程是否可复用。将流程用于新材料时，输入、软件版本和独立检验仍需记录。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

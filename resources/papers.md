@@ -323,3 +323,8 @@
 | [Starlink Takes Flight: High-Bandwidth Communication for Scientific Ballooning](https://arxiv.org/abs/2612.24798) | Emaad Paracha 等 | 2026-12-15 | arXiv 预印本 |
 | [Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607) | Xudong Li 等 | 2026-12-15 | arXiv 预印本 |
 | [Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching](https://arxiv.org/abs/2612.23013) | Kainan Chen 等 | 2026-10-07 | arXiv 预印本 |
+| [NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm](https://arxiv.org/abs/2612.27087) | Shreya Anand 等 | 2026-12-16 | arXiv 预印本 |
+| [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) | Haowen Hu 等 | 2026-12-16 | arXiv 预印本 |
+| [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) | Junjie Zhou 等 | 2026-10-21 | arXiv 预印本 |
+| [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) | Nimrod Glazer 等 | 2026-12-16 | arXiv 预印本 |
+| [AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | Mihai Codreanu 等 | 2026-09-15 | arXiv 预印本 |
