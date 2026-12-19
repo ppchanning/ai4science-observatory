@@ -328,3 +328,8 @@
 | [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) | Junjie Zhou 等 | 2026-10-21 | arXiv 预印本 |
 | [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) | Nimrod Glazer 等 | 2026-12-16 | arXiv 预印本 |
 | [AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) | Mihai Codreanu 等 | 2026-09-15 | arXiv 预印本 |
+| [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265) | Jingchen Nie 等 | 2026-12-17 | arXiv 预印本 |
+| [Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](https://arxiv.org/abs/2612.28288) | Hadi Tavassol 等 | 2026-12-17 | arXiv 预印本 |
+| [RomanXYZ II: The discovery of a z∼1 LRD from the Roman Space Telescope Commissioning Data](https://arxiv.org/abs/2612.27363) | Yichen Liu 等 | 2026-12-16 | arXiv 预印本 |
+| [Meet Skydive](https://openai.com/index/meet-skydive/) | OpenAI | 2026-12-14 | 官方技术说明 |
+| [Benchmarking design-of-experiments guidance in physics-grounded engineering simulations](https://arxiv.org/abs/2612.28262) | Binglin Wang 等 | 2026-12-17 | arXiv 预印本 |

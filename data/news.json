@@ -11123,7 +11123,8 @@
     "date_precision": "second",
     "summary": [
       "机器人用机器视觉定位薄片，再控制转角、转移及封装。新华社报道，约 200 小时制备约 100 个氮化硼封装的转角双层石墨烯异质结。",
-      "魔角器件验证中有 44 次转移，16 个器件完成低温测量，其中 9 个表现出超导。转移、器件和超导观察分别使用不同计数口径。"
+      "魔角器件验证中有 44 次转移，16 个器件完成低温测量，其中 9 个表现出超导。转移、器件和超导观察分别使用不同计数口径。",
+      "研究论文图 5a 将流失分为叠层、扭角筛选和器件加工阶段。低温表现只能按进入该阶段的器件解读，制备流程的总体表现还应追溯到 44 次初始尝试。"
     ],
     "appearances": [
       "digests/ai4science/2026/2026-12-02.md"
@@ -13537,6 +13538,125 @@
     ],
     "appearances": [
       "digests/ai4science/2026/2026-12-18.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-01",
+    "title": "高校拟比较人、AI与人机组合的创意表现",
+    "original_title": "Stony Brook University Partners with OpenAI to Understand How People and AI Work Together",
+    "url": "https://news.stonybrook.edu/newsroom/press-release/general/stony-brook-university-partners-with-openai-to-understand-how-people-and-ai-work-together/",
+    "published_at": "2026-12-18",
+    "date_precision": "source_local_date",
+    "discipline": "认知科学",
+    "summary": [
+      "石溪大学公告提出比较人独立完成、模型独立完成和人机合作三种条件，以创意质量及原创性为观察指标。",
+      "现阶段可查的是研究合作和比较设计，公告未给出实验效应或完整评估结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-02",
+    "title": "从站点观测推估海洋微生物氮循环格局",
+    "original_title": "Ocean Microbe Genes Reveal Distinct Nitrogen-Cycling Patterns",
+    "url": "https://scienmag.com/ocean-microbe-genes-reveal-distinct-nitrogen-cycling-patterns/",
+    "published_at": "2026-12-18T07:19:27+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "地球科学",
+    "summary": [
+      "报道介绍将采样站点的环境变量与微生物基因信息结合，借助机器学习推估五类氮转化潜力的空间分布。",
+      "潜力反映可推断的功能分布，解释实际转化速率仍需过程测量；未采样海区的估计受外推条件影响。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-03",
+    "title": "反应预测如何接入材料研发试验",
+    "original_title": "清华团队投入AI for Reaction 用化学反应基础模型重构材料研发",
+    "url": "https://www.tokendh.com/news/e64a872d12",
+    "published_at": "2026-12-18T09:04:23.212+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "化学与材料",
+    "summary": [
+      "企业在采访中介绍用反应图模型提出候选，再通过自动化实验和工程测试迭代筛选，举例涉及工业催化剂和电化学模块。",
+      "这些是团队披露的应用实例，报道未给出足以比较模型增益的统一对照和实验明细。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-04",
+    "title": "神经网络为拉伸网格上的湍流重建调权",
+    "original_title": "Neural-Network Tuning Improved Turbulent-Flow Predictions on Stretched Grids",
+    "url": "https://scienmag.com/neural-network-tuning-improved-turbulent-flow-predictions-on-stretched-grids/",
+    "published_at": "2026-12-18T04:51:18+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "工程计算",
+    "summary": [
+      "报道回顾一项有限体积法研究。神经网络参与预测重建权重，作者通过二维拉伸非结构网格算例检查近壁流动预测。",
+      "结论依赖求解器、离散方案和所选算例；其他网格和三维工况需另行验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-05",
+    "title": "美国成人调查中的混合暴露与尿酸指标",
+    "original_title": "PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey",
+    "url": "https://scienmag.com/pfas-mixtures-linked-to-hyperuricemia-in-a-u-s-adult-survey/",
+    "published_at": "2026-12-18T09:32:11+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "环境健康",
+    "summary": [
+      "研究使用 NHANES 调查数据分析多种 PFAS 共同暴露与高尿酸血症的统计关联，机器学习用于预测和变量排序。",
+      "横断面数据缺少暴露先于结局的时间证据，变量重要度也不能单独识别哪一种暴露导致结局。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-06",
+    "title": "儿童尿液标志物试点中的模型筛查",
+    "original_title": "Pilot Models Flag Lithium in Children’s Kidney Biomarker Patterns",
+    "url": "https://scienmag.com/pilot-models-flag-lithium-in-childrens-kidney-biomarker-patterns/",
+    "published_at": "2026-12-18T11:14:49+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "环境健康",
+    "summary": [
+      "一项探索性研究用梯度提升树比较环境暴露变量对尿液肾损伤标志物预测的重要性。锂、锌的排名随模型和指标变化。",
+      "测试拟合有限。排序适合提出后续研究问题，仍需独立人群验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261219-07",
+    "title": "药物研发公告中的候选发现与申报文档",
+    "original_title": "FDA Clears Enveda’s AI-Drafted IND for ENV-096, Its Fourth Asset to Enter Clinical Trials",
+    "url": "https://wgem.marketminute.com/article/bizwire-2026-12-18-fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials",
+    "published_at": "2026-12-18T13:00:00+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "生命医药",
+    "summary": [
+      "Enveda 在商业通讯社公告中称，PRISM 用于识别候选分子，生成式 AI 用于起草研究者手册，并由临床和质量人员复核。",
+      "公司披露试验申请获放行及首批给药；安全性、药代和疗效需分别看后续试验数据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-19.md"
     ],
     "provenance": "ai-assisted-source-digest"
   }

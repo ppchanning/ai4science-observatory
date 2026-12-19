@@ -278,3 +278,5 @@
 - [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
+- [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
+- [Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](https://arxiv.org/abs/2612.28288) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)

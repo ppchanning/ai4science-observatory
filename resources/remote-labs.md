@@ -160,3 +160,17 @@ S251112cm 追测经台方批准。外部人员能否自行接入排程，以及�
 本案触发至首轮观测约 2.5 天，单次曝光 30 秒，初批候选约 45 天后公开。数字只描述本案。
 
 [设施技术说明](https://rtn-098.lsst.io/RTN-098.pdf) · [台方追测记录](https://www.rubin.community/t/update-rubin-too-observations-of-gw-candidate-s251112cm/11419) · [观测论文](https://arxiv.org/html/2612.27087v1)
+
+## Roman Commissioning Data in MAST
+
+Roman 太空望远镜广域仪器的真实调试观测。
+
+MAST 提供网页和编程查询。复查时显式指定调试数据范围，并记录产品版本。
+
+官方手册称 2026-12-08 起，调试及科学数据在处理入库后公开。观测申请、远控权限和排队条件未由本案例验证。
+
+公开档案用于重新分析历史曝光；早期 Prompt 产品可能由后续处理版本替换。
+
+RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 小时。观测排队及数据入库周转时长未知。
+
+[MAST 档案手册](https://outerspace.stsci.edu/spaces/Roman/pages/473858394/Quick%2BStart%2BGuide) · [观测论文 §II.1](https://arxiv.org/html/2612.27363v1)

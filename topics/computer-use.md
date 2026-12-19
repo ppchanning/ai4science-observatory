@@ -119,3 +119,4 @@
 - [CASCADE 如何复用科研软件流程](../digests/ai4science/2026/2026-12-18.md#9-cascade-如何复用科研软件流程)
 - [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
+- [Meet Skydive](https://openai.com/index/meet-skydive/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)

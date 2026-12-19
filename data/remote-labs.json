@@ -288,6 +288,21 @@
       "access_evidence": "S251112cm 追测经台方批准。外部人员能否自行接入排程，以及资格、工时和费用均未知。",
       "feedback": "初次曝光后按候选筛选条件分析。候选公开周转无法拆分为计算与人工审核用时。",
       "timing_evidence": "本案触发至首轮观测约 2.5 天，单次曝光 30 秒，初批候选约 45 天后公开。数字只描述本案。"
+    },
+    {
+      "key": "roman-mast-public-commissioning-202612",
+      "name": "Roman Commissioning Data in MAST",
+      "record_kind": "historical_observation",
+      "verified_at": "2026-12-19",
+      "source_urls": [
+        "https://outerspace.stsci.edu/spaces/Roman/pages/473858394/Quick%2BStart%2BGuide",
+        "https://arxiv.org/html/2612.27363v1"
+      ],
+      "hardware": "Roman 太空望远镜广域仪器的真实调试观测。",
+      "interface": "MAST 提供网页和编程查询。复查时显式指定调试数据范围，并记录产品版本。",
+      "access_evidence": "官方手册称 2026-12-08 起，调试及科学数据在处理入库后公开。观测申请、远控权限和排队条件未由本案例验证。",
+      "feedback": "公开档案用于重新分析历史曝光；早期 Prompt 产品可能由后续处理版本替换。",
+      "timing_evidence": "RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 小时。观测排队及数据入库周转时长未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

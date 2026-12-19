@@ -6142,5 +6142,106 @@
     "provenance": "ai-assisted-literature-notes",
     "authors": "Mihai Codreanu 等",
     "version_date": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.28265",
+    "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+    "url": "https://arxiv.org/abs/2612.28265",
+    "first_published": "2026-12-17",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-19",
+    "evidence": "实物交互轨迹用于校准仿真资产，回到仿真环境回放并改进策略后，再在实物上测量表现。作者在四种操作任务各进行 13 次试验，部署反馈前后由 36/52 次成功升至 44/52 次。",
+    "limitations": "结果依赖对象状态采集和专用硬件。整体改进掩盖了任务间差异，其中软玩偶任务少成功一次。",
+    "read_first": "实物反馈实验、各任务成功数与仿真回放",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "authors": "Jingchen Nie 等",
+    "arxiv": "2612.28265",
+    "fulltext_url": "https://arxiv.org/html/2612.28265v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.28288",
+    "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+    "url": "https://arxiv.org/abs/2612.28288",
+    "first_published": "2026-12-17",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-19",
+    "evidence": "流程从实验一维核磁数据和分子式生成候选，用前向谱模拟约束候选排序。在所选 20 项实验谱测试中，完整流程首选命中 19 项的原子连接关系；单代理加验证器命中 13 项。",
+    "limitations": "样本小且经挑选，使用公开谱；评价针对原子连接关系，未评价立体构型。",
+    "read_first": "测试集选择、消融设计与评价口径",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "authors": "Hadi Tavassol 等",
+    "arxiv": "2612.28288",
+    "fulltext_url": "https://arxiv.org/html/2612.28288v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.27363",
+    "title": "RomanXYZ II: The discovery of a z∼1 LRD from the Roman Space Telescope Commissioning Data",
+    "url": "https://arxiv.org/abs/2612.27363",
+    "first_published": "2026-12-16",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-19",
+    "evidence": "团队对 Roman 望远镜调试数据的宽线候选开展筛选。295 个候选中有 13 个经过人工详查，最终确认 1 个满足所用观测条件的红色致密源，红移约为 1。",
+    "limitations": "这是对已有观测数据的再分析。单个发现和先导筛查不足以验证样本完整性，也未展示望远镜远程控制。",
+    "read_first": "候选筛选、人工核查与选择函数",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "authors": "Yichen Liu 等",
+    "arxiv": "2612.27363",
+    "fulltext_url": "https://arxiv.org/html/2612.27363v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-16"
+  },
+  {
+    "id": "url:https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "first_published": "2026-12-14",
+    "type": "官方技术说明",
+    "verification": "official_release_and_system_card",
+    "verified_at": "2026-12-19",
+    "evidence": "官方发布资料报告，在其 OSWorld 2.1 比较中，两种电脑操作模式准确度相近，用时约从 11 分钟降至 2 分钟。报告另给出了同模型默认点击响应的加速比较。",
+    "limitations": "公开说明没有交代用时比较的样本量和汇总口径，整任务耗时与点击响应属于不同的测量。",
+    "read_first": "构建说明中的评测口径与限制",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "authors": "OpenAI"
+  },
+  {
+    "id": "arxiv:2612.28262",
+    "title": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
+    "url": "https://arxiv.org/abs/2612.28262",
+    "first_published": "2026-12-17",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-19",
+    "evidence": "研究比较 34 个确定性工程模拟器上的采样与代理模型组合。对照面板中每个输入维度分配 10 个训练点时，方法排名的 Spearman 相关为 0.914；按点估计，仅 7 组中的 3 组有至少半数方法达到预设精度。",
+    "limitations": "方法排名相近不能替代对所需精度的检查。现场噪声、漂移和运营约束未进入这套对照。",
+    "read_first": "匹配面板、预算门槛和失效概率校准",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-19.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "authors": "Binglin Wang 等",
+    "arxiv": "2612.28262",
+    "fulltext_url": "https://arxiv.org/html/2612.28262v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-17"
   }
 ]

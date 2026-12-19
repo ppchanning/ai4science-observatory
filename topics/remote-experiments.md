@@ -138,3 +138,5 @@
 - [Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching](https://arxiv.org/abs/2612.23013) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-17.md)
 - [NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm](https://arxiv.org/abs/2612.27087) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
+- [反应预测如何接入材料研发试验](../digests/ai4science/2026/2026-12-19.md)
+- [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
