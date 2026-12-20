@@ -57,7 +57,7 @@
   },
   {
     "file": "data/catalogs/surveys.csv",
-    "rows": 23,
+    "rows": 24,
     "source_sheet": "综述论文库",
     "fields": [
       "题名",
@@ -78,7 +78,7 @@
       "主链接",
       "标准引文"
     ],
-    "snapshot": "2026-12-12"
+    "snapshot": "2026-12-20"
   },
   {
     "file": "data/catalogs/published-papers.csv",
@@ -186,7 +186,7 @@
   },
   {
     "file": "data/industry/startups.csv",
-    "rows": 52,
+    "rows": 53,
     "source_sheet": "公司主表",
     "fields": [
       "地点",
@@ -206,11 +206,11 @@
       "融资来源2",
       "证据等级"
     ],
-    "snapshot": "2026-12-18"
+    "snapshot": "2026-12-20"
   },
   {
     "file": "data/industry/funding-events.csv",
-    "rows": 68,
+    "rows": 69,
     "source_sheet": "融资事件",
     "fields": [
       "事件ID",
@@ -225,7 +225,7 @@
       "投资方/领投",
       "来源页面"
     ],
-    "snapshot": "2026-12-18"
+    "snapshot": "2026-12-20"
   },
   {
     "file": "data/industry/research-programs.csv",

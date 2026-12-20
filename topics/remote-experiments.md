@@ -140,3 +140,6 @@
 - [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [反应预测如何接入材料研发试验](../digests/ai4science/2026/2026-12-19.md)
 - [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
+- [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
+- [Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study](https://arxiv.org/abs/2612.27290) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
+- [A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems](https://arxiv.org/abs/2612.25455) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)

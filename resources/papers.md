@@ -333,3 +333,8 @@
 | [RomanXYZ II: The discovery of a z∼1 LRD from the Roman Space Telescope Commissioning Data](https://arxiv.org/abs/2612.27363) | Yichen Liu 等 | 2026-12-16 | arXiv 预印本 |
 | [Meet Skydive](https://openai.com/index/meet-skydive/) | OpenAI | 2026-12-14 | 官方技术说明 |
 | [Benchmarking design-of-experiments guidance in physics-grounded engineering simulations](https://arxiv.org/abs/2612.28262) | Binglin Wang 等 | 2026-12-17 | arXiv 预印本 |
+| [DIRA: An Agentic Feedback Loop for Earth Mapping](https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/) | — | 2026-12-15 | 官方技术报告 |
+| [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471) | — | 2026-12-16 | arXiv 预印本 |
+| [Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study](https://arxiv.org/abs/2612.27290) | — | 2026-10-30 | 会议论文与 arXiv 版本 |
+| [CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol](https://arxiv.org/abs/2612.25155) | — | 2026-10-11 | arXiv 预印本 |
+| [A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems](https://arxiv.org/abs/2612.25455) | — | 2026-12-15 | arXiv 预印本 |

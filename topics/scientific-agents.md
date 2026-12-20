@@ -280,3 +280,5 @@
 - [AI in Science: Early Insights](https://arxiv.org/abs/2609.28504) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation](https://arxiv.org/abs/2612.28265) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
 - [Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](https://arxiv.org/abs/2612.28288) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
+- [DIRA: An Agentic Feedback Loop for Earth Mapping](https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
+- [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)

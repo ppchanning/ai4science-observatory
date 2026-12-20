@@ -11,13 +11,13 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [remote-labs.json](remote-labs.json) | 平台证据及未知条件 |
 | [catalogs/cited-papers.csv](catalogs/cited-papers.csv) | 被引文献库，1290 条 |
 | [catalogs/core-papers.csv](catalogs/core-papers.csv) | 全部核心论文，282 条 |
-| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，23 条 |
+| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，24 条 |
 | [catalogs/published-papers.csv](catalogs/published-papers.csv) | 严格纳入，1243 条 |
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
-| [industry/startups.csv](industry/startups.csv) | 公司主表，52 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，68 条 |
+| [industry/startups.csv](industry/startups.csv) | 公司主表，53 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，69 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -148,3 +148,11 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-18 融资资料
 
 补录复创智源 1 家公司与 1 条种子轮融资记录。12 月 16 日为公开报道日期，金额及交割日未披露。投资方角色据简讯核对。[科创板日报报道](https://api3.cls.cn/share/article/2564200?app=stib&os=web&sv=849) · [融资简讯](https://finance.eastmoney.com/a/202612163956978870.html)
+
+### 2026-12-20 综述目录
+
+收录 1 条[材料发现观点文章](https://www.nature.com/articles/s43588-026-01077-8)。文章提出检查泛化、不确定性与实验验证的框架。来源类型为 Perspective，文中框架不等于已经通过独立验证。
+
+### 2026-12-20 融资资料
+
+据[动脉网](https://www.vbdata.cn/1519109909)与[投资界](https://news.pedaily.cn/202612/573385.shtml) 12 月 18 日报道，收录生鹜医药 1 家公司及 1 条种子轮记录。超亿元人民币为公开披露的下限，交割日期未知。

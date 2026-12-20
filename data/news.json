@@ -13659,5 +13659,124 @@
       "digests/ai4science/2026/2026-12-19.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-01",
+    "title": "期刊访谈讨论如何保留 AI 使用记录",
+    "original_title": "王景周：AI可助写论文，不能替科学家做判断",
+    "url": "http://news.sciencenet.cn/htmlnews/2026/12/576593.shtm",
+    "published_at": "2026-12-19T21:38:23+08:00",
+    "date_precision": "source_timestamp",
+    "discipline": "科学出版",
+    "summary": [
+      "《中国科学报》访谈从稿件、代码和同行评议三个环节讨论如何交代 AI 的使用及作者复核。",
+      "访谈提出的是编辑与科研实践建议，没有量化不同政策的影响。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-02",
+    "title": "旱区作物研究机构设立两个卓越中心",
+    "original_title": "ICRISAT Inaugurates Two Centers of Excellence to Accelerate Genetic Gains and Harness AI for the World’s Drylands",
+    "url": "https://pressroom.icrisat.org/icrisat-inaugurates-two-centers-of-excellence-to-accelerate-genetic-gains-and-harness-ai-for-the-worlds-drylands",
+    "published_at": "2026-12-19T06:02:00+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "农业科学",
+    "summary": [
+      "ICRISAT 的公告将遗传改良与数字农业列为两个中心的方向，现有项目包括农情监测和表型观测。",
+      "公告确认了机构安排。新中心对育种周期或产量的影响仍需后续数据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-03",
+    "title": "科研团队发布两项形式化验证成果",
+    "original_title": "中国科学院战略先导专项成果“源生”“源证”在京发布",
+    "url": "http://news.sciencenet.cn/htmlnews/2026/12/576587.shtm",
+    "published_at": "2026-12-19T21:34:38+08:00",
+    "date_precision": "source_timestamp",
+    "discipline": "计算机科学",
+    "summary": [
+      "报道介绍大模型辅助构造证明，再由验证工具检查软件和处理器的特定功能性质。",
+      "已验证的结论取决于所写规格和覆盖范围，不能据此推断整个系统的正确性。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-04",
+    "title": "四川设立 AI 赋能科研促进中心",
+    "original_title": "四川省人工智能赋能科技创新促进中心揭牌成立",
+    "url": "https://www.stdaily.com/web/gdxw/2026-12/19/content_633010.html",
+    "published_at": "2026-12-19T16:56:01+08:00",
+    "date_precision": "source_timestamp",
+    "discipline": "科研基础设施",
+    "summary": [
+      "报道确认新中心揭牌，并提到此前发布的科学研究平台和材料研究智能体。",
+      "揭牌说明组织建设进展。具体项目的可用条件和实际研究效果仍待查证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-05",
+    "title": "卫星植被研究的验证证据分布不均",
+    "original_title": "Satellite Review Finds Uneven Evidence on Vegetation and Climate",
+    "url": "https://scienmag.com/satellite-review-finds-uneven-evidence-on-vegetation-and-climate/",
+    "published_at": "2026-12-19T19:18:51+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "地球科学",
+    "summary": [
+      "综述梳理了使用卫星观测研究植被和气候关系的工作，其中包括随机森林和深度学习方法。 [原研究](https://doi.org/10.1007/s44415-026-00159-9)",
+      "解释不同地区的结果时，应同时看观测覆盖与独立验证条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-06",
+    "title": "工业终端数据用于排放预测和边缘调度",
+    "original_title": "Edge System Links Emission Prediction to Faster Energy Scheduling",
+    "url": "https://scienmag.com/edge-system-links-emission-prediction-to-faster-energy-scheduling/",
+    "published_at": "2026-12-19T19:34:02+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "能源工程",
+    "summary": [
+      "作者用来自 82 个工业终端的记录评估图注意力模型，并比较同一实验中的边缘调度策略。 [原研究](https://doi.org/10.1186/s40807-026-00280-5)",
+      "预测表现和调度耗时是不同指标，实际减排量需要另行测量。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "A4S-20261220-07",
+    "title": "设拉子的土地覆盖变化与候选生态廊道",
+    "original_title": "Shiraz Grassland Shrunk While Candidate Core Patches Increased",
+    "url": "https://scienmag.com/shiraz-grassland-shrunk-while-candidate-core-patches-increased/",
+    "published_at": "2026-12-19T20:00:14+00:00",
+    "date_precision": "source_timestamp",
+    "discipline": "生态学",
+    "summary": [
+      "作者用监督分类得到三期土地覆盖图，再据此估计生态核心斑块和廊道。报道描述草地缩减与候选核心斑块增加同时出现。 [原研究](https://doi.org/10.1007/s44327-026-00434-6)",
+      "候选斑块来自模型，调查动物通行或栖息还需要独立现场证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

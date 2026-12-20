@@ -6243,5 +6243,103 @@
     "fulltext_url": "https://arxiv.org/html/2612.28262v1",
     "verified_version": "v1",
     "version_date": "2026-12-17"
+  },
+  {
+    "id": "url:https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/",
+    "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+    "url": "https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/",
+    "fulltext_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/dira-paper-12_14_2026.pdf",
+    "type": "官方技术报告",
+    "verification": "official_report_and_public_source",
+    "verified_at": "2026-12-20",
+    "evidence": "研究在七个地区分别保留 30% 图块作测试。每项任务使用 100 条标签时，基础流程、允许查看证据的流程和主动选样流程的平均任务分数分别为 0.45、0.66 和 0.70。",
+    "limitations": "作物分类用宏平均 F1，建筑分割用 IoU。综合分不能单独解释接口所起的作用。",
+    "read_first": "地理留出、标签预算和任务分项结果",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.27471",
+    "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+    "url": "https://arxiv.org/abs/2612.27471",
+    "fulltext_url": "https://arxiv.org/html/2612.27471v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-20",
+    "evidence": "作者在五个实体双臂工位累计运行 311 个回合、200.6 机器人小时。同一组 10 个桌面任务中，初始系统完成 2 个，迭代后完成 10 个。",
+    "limitations": "结论来自固定工位与任务。接入新设备所需工时和跨实验室复用尚无对应数据。",
+    "read_first": "实物工位设置、固定任务和前后对照",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-16",
+    "arxiv": "2612.27471",
+    "verified_version": "v1",
+    "version_date": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.27290",
+    "title": "Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study",
+    "url": "https://arxiv.org/abs/2612.27290",
+    "fulltext_url": "https://arxiv.org/html/2612.27290v1",
+    "type": "会议论文与 arXiv 版本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-20",
+    "evidence": "作者自动配置并运行依赖实体设备和照明条件的 Android 摄像头测试。12 次运行平均用时 134 分钟，涵盖配置、测试、重试和结果更新。",
+    "limitations": "约 260 分钟是参考开发流程的估计。作者未在同一设备上做受控耗时对照。",
+    "read_first": "计时范围、运行配置及原始失败结果",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-10-30",
+    "arxiv": "2612.27290",
+    "doi": "10.1007/978-3-032-36590-3_34",
+    "verified_version": "v1",
+    "version_date": "2026-10-30"
+  },
+  {
+    "id": "arxiv:2612.25155",
+    "title": "CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol",
+    "url": "https://arxiv.org/abs/2612.25155",
+    "fulltext_url": "https://arxiv.org/html/2612.25155v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-20",
+    "evidence": "实验比较代理通过 CLI 和 MCP 操作同一账务软件，并改变速查表及批处理条件。纳入的 704 次运行中有 693 次正确。",
+    "limitations": "令牌成本大多在缓存已预热的条件下测得，实验未包含图形界面或人工核验组。",
+    "read_first": "速查表、批处理、正确性和缓存条件",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-10-11",
+    "arxiv": "2612.25155",
+    "verified_version": "v1",
+    "version_date": "2026-10-11"
+  },
+  {
+    "id": "arxiv:2612.25455",
+    "title": "A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems",
+    "url": "https://arxiv.org/abs/2612.25455",
+    "fulltext_url": "https://arxiv.org/html/2612.25455v1",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-20",
+    "evidence": "报告在实验采集时钟台架上比较独立与共享参考。在 1000 秒窗口中记录 444 个读数，均值与预测相差不到 1.5 个标准误。",
+    "limitations": "频率准确度和采样相位对齐需要分别验收。该台架实验没有报告代理操作。",
+    "read_first": "参考时钟设置、采样窗口和误差口径",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-20.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-15",
+    "arxiv": "2612.25455",
+    "verified_version": "v1",
+    "version_date": "2026-12-15"
   }
 ]

@@ -120,3 +120,4 @@
 - [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-18.md)
 - [Meet Skydive](https://openai.com/index/meet-skydive/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
+- [CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol](https://arxiv.org/abs/2612.25155) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
