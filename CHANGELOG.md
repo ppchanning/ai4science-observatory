@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-21** — Added [5 news items](digests/ai4science/2026/2026-12-21.md) and [4 preprints plus 1 technical report](digests/scientific-computer-use/2026/2026-12-21.md) to the reading bibliography in two new issues. The microscopy report also appeared in an earlier news digest.
+
 - **2026-12-20** — Added [7 news items](digests/ai4science/2026/2026-12-20.md), [5 reading entries](digests/scientific-computer-use/2026/2026-12-20.md), [1 perspective in the survey catalog](data/catalogs/surveys.csv), and recorded [1 company and 1 funding round](data/README.md#2026-12-20-融资资料). The two new issues cover satellite evidence and tests on physical devices.
 
 - **2026-12-19** — Added [7 news items](digests/ai4science/2026/2026-12-19.md), [4 preprints and 1 technical note](digests/scientific-computer-use/2026/2026-12-19.md) and [1 archive evidence entry](resources/remote-labs.md#roman-commissioning-data-in-mast), and revised [1 earlier news item](digests/ai4science/2026/2026-12-02.md). From ocean mapping to testing simulation budgets.

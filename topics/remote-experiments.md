@@ -143,3 +143,6 @@
 - [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
 - [Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study](https://arxiv.org/abs/2612.27290) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
 - [A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems](https://arxiv.org/abs/2612.25455) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
+- [低温拉曼实验室试用多模态科研系统](https://www.qbitai.com/2026/12/518027.html) · [日报](../digests/ai4science/2026/2026-12-21.md)
+- [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
+- [A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA](https://arxiv.org/abs/2612.27396) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)

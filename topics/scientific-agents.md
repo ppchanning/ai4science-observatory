@@ -282,3 +282,6 @@
 - [Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](https://arxiv.org/abs/2612.28288) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-19.md)
 - [DIRA: An Agentic Feedback Loop for Earth Mapping](https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
 - [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
+- [低温拉曼实验室试用多模态科研系统](https://www.qbitai.com/2026/12/518027.html) · [日报](../digests/ai4science/2026/2026-12-21.md)
+- [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
+- [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)

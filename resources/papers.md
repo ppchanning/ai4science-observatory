@@ -338,3 +338,8 @@
 | [Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study](https://arxiv.org/abs/2612.27290) | — | 2026-10-30 | 会议论文与 arXiv 版本 |
 | [CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol](https://arxiv.org/abs/2612.25155) | — | 2026-10-11 | arXiv 预印本 |
 | [A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems](https://arxiv.org/abs/2612.25455) | — | 2026-12-15 | arXiv 预印本 |
+| [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) | Anthropic Institute | 2026-12-15 | 机构技术报告 |
+| [A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA](https://arxiv.org/abs/2612.27396) | Shoko Sakai 等 | 2026-12-16 | arXiv 预印本 |
+| [Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks](https://arxiv.org/abs/2612.27401) | Dripta Bhattacharjee 等 | 2026-12-16 | arXiv 预印本 |
+| [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436) | Shukai Liu 等 | 2026-12-17 | arXiv 预印本 |
+| [Streaming ChaNGa Simulation Output to VisIVO and ParaView: Costs and Benefits of an In-situ Pipeline](https://arxiv.org/abs/2612.28219) | Nicola Tuccari 等 | 2026-12-17 | arXiv 预印本 |

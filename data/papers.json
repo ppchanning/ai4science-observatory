@@ -6341,5 +6341,106 @@
     "arxiv": "2612.25455",
     "verified_version": "v1",
     "version_date": "2026-12-15"
+  },
+  {
+    "id": "https://www.anthropic.com/institute/scaling-agents",
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "type": "机构技术报告",
+    "team": "Anthropic Institute",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-21",
+    "evidence": "报告在同一台实体自动化显微镜上比较多代理协作。16 个代理在约 10 分钟内达到 4 个代理约 24 分钟时的观测量。",
+    "limitations": "图 14 的比较限定在该设备和观测任务内；独立的科研质量验收、重复次数和人工接入工时仍缺少可比较的证据。该来源曾在新闻归档出现。",
+    "read_first": "图 14、两组观测量与设备配置",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-21.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.27396",
+    "title": "A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA",
+    "url": "https://arxiv.org/abs/2612.27396",
+    "type": "arXiv 预印本",
+    "team": "Shoko Sakai 等",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-21",
+    "evidence": "作者合并更新后的射电脉泽自行与红外拼接测量，建立银河中心天体测量参考系。作者估计两个轴的参考系自行稳定度分别为每年 0.013 和 0.016 毫角秒。",
+    "limitations": "新旧分析覆盖的时段不同，改进无法仅归因于某一个测量环节。这是观测校准的背景资料。",
+    "read_first": "参考系构建与表 5 的测量跨度",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-21.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-16",
+    "arxiv": "2612.27396",
+    "fulltext_url": "https://arxiv.org/html/2612.27396v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.27401",
+    "title": "Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks",
+    "url": "https://arxiv.org/abs/2612.27401",
+    "type": "arXiv 预印本",
+    "team": "Dripta Bhattacharjee 等",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-21",
+    "evidence": "作者用神经网络回归 Advanced LIGO 应变重建的频率相关校准误差，比较不同训练数据构成。表 1 对照给出了 Hanford 幅度与相位误差的中位偏差。",
+    "limitations": "历史数据轮换不能验证未来仪器漂移。比较时应以各表列所述训练和测试条件为准。",
+    "read_first": "训练数据定义及表 1 的幅度与相位口径",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-21.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-16",
+    "arxiv": "2612.27401",
+    "fulltext_url": "https://arxiv.org/html/2612.27401v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.28436",
+    "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+    "url": "https://arxiv.org/abs/2612.28436",
+    "type": "arXiv 预印本",
+    "team": "Shukai Liu 等",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-21",
+    "evidence": "系统根据寄存器传输级电路任务规划工具流程，并用仿真、综合或形式化检查反馈决定局部修复还是重规划。作者在三个分别含 209、50、78 题的套件上报告三轮实验，套件等权均值为 84.11%。",
+    "limitations": "预算曲线由已有轨迹截断得到。不同预算下从头调度的表现，需要独立运行比较。",
+    "read_first": "执行反馈、三个题库的分项结果和预算估计",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-21.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-17",
+    "arxiv": "2612.28436",
+    "fulltext_url": "https://arxiv.org/html/2612.28436v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.28219",
+    "title": "Streaming ChaNGa Simulation Output to VisIVO and ParaView: Costs and Benefits of an In-situ Pipeline",
+    "url": "https://arxiv.org/abs/2612.28219",
+    "type": "arXiv 预印本",
+    "team": "Nicola Tuccari 等",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-21",
+    "evidence": "研究比较天体模拟数据流直达可视化程序与落盘后导入。单节点一亿粒子测试中，VisIVO 的导入时间由 24.19 秒缩至 15.378 秒，每项配置运行十次。",
+    "limitations": "实验生产者从已有文件读入数据。生产规模下由正在运行的 ChaNGa 直接发送数据的耗时仍待测量。",
+    "read_first": "生产者输入、比较路径和计时边界",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-21.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "first_published": "2026-12-17",
+    "arxiv": "2612.28219",
+    "fulltext_url": "https://arxiv.org/html/2612.28219v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-17"
   }
 ]
