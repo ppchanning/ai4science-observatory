@@ -11,7 +11,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [remote-labs.json](remote-labs.json) | 平台证据及未知条件 |
 | [catalogs/cited-papers.csv](catalogs/cited-papers.csv) | 被引文献库，1290 条 |
 | [catalogs/core-papers.csv](catalogs/core-papers.csv) | 全部核心论文，282 条 |
-| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，24 条 |
+| [catalogs/surveys.csv](catalogs/surveys.csv) | 综述论文库，25 条 |
 | [catalogs/published-papers.csv](catalogs/published-papers.csv) | 严格纳入，1243 条 |
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
@@ -156,3 +156,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-20 融资资料
 
 据[动脉网](https://www.vbdata.cn/1519109909)与[投资界](https://news.pedaily.cn/202612/573385.shtml) 12 月 18 日报道，收录生鹜医药 1 家公司及 1 条种子轮记录。超亿元人民币为公开披露的下限，交割日期未知。
+
+### 2026-12-22 综述目录
+
+收录 1 条[二氧化碳电催化剂设计综述](https://doi.org/10.16516/j.ceec.2026-271)。期刊页面标注为接受稿，2026-12-21 优先公开。文章回顾机器学习、高通量筛选和密度泛函理论在催化剂设计中的应用，所述方法的实验验证需查各原始研究。

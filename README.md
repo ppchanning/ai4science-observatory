@@ -24,13 +24,13 @@ The collection brings together science news digests, paper reading notes, topica
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-22** — Added [11 news items](digests/ai4science/2026/2026-12-22.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-22.md) in two new issues, plus [1 survey](data/catalogs/surveys.csv) on CO₂ electrocatalyst design. The reading notes compare circuit-board test decisions and cross-telescope measurements.
 - **2026-12-21** — Added [5 news items](digests/ai4science/2026/2026-12-21.md) and [4 preprints plus 1 technical report](digests/scientific-computer-use/2026/2026-12-21.md) to the reading bibliography in two new issues. The microscopy report also appeared in an earlier news digest.
 - **2026-12-20** — Added [7 news items](digests/ai4science/2026/2026-12-20.md), [5 reading entries](digests/scientific-computer-use/2026/2026-12-20.md), [1 perspective in the survey catalog](data/catalogs/surveys.csv), and recorded [1 company and 1 funding round](data/README.md#2026-12-20-融资资料). The two new issues cover satellite evidence and tests on physical devices.
 - **2026-12-19** — Added [7 news items](digests/ai4science/2026/2026-12-19.md), [4 preprints and 1 technical note](digests/scientific-computer-use/2026/2026-12-19.md) and [1 archive evidence entry](resources/remote-labs.md#roman-commissioning-data-in-mast), and revised [1 earlier news item](digests/ai4science/2026/2026-12-02.md). From ocean mapping to testing simulation budgets.
 - **2026-12-18** — Added [9 news items](digests/ai4science/2026/2026-12-18.md), [5 papers new to the catalog](digests/scientific-computer-use/2026/2026-12-18.md), [1 platform evidence entry](resources/remote-labs.md#rubin-target-of-opportunity-follow-up), and [1 company and 1 funding record](data/README.md#2026-12-18-融资资料). From clinical trial measures to Rubin telescope follow-up.
 - **2026-12-17** — Added [10 news items](digests/ai4science/2026/2026-12-17.md), [5 papers](digests/scientific-computer-use/2026/2026-12-17.md), [1 platform evidence entry](resources/remote-labs.md#superbit-flight-728nt), and [1 funding record](data/README.md#2026-12-17-融资资料). From measured superconductivity to auditing scientific claims.
 - **2026-12-16** — Added [10 news items](digests/ai4science/2026/2026-12-16.md), [5 papers](digests/scientific-computer-use/2026/2026-12-16.md), [1 source](resources/sources.md), and [1 platform evidence entry](resources/remote-labs.md#ctao-observation-and-data-access). From human-guided cosmology to checking the files behind Earth observation results.
-- **2026-12-15** — Added [10 news items](digests/ai4science/2026/2026-12-15.md), [5 papers](digests/scientific-computer-use/2026/2026-12-15.md), and [1 platform evidence entry](resources/remote-labs.md#rubin-prompt-products). From microscope feedback to sky-survey alerts. The catalog also records [the same funding round and 1 company revision](data/README.md#2026-12-15-融资资料).
 <!-- updates-daily:end -->
 
 Last 7 days here; [full update history](CHANGELOG.md). Earlier entries follow material dates, backfilled on **2026-10-10**, when this repository launched.
@@ -69,8 +69,8 @@ Find this skill on [Agent Skill Hub](https://agentskillhub.dev/u/ppchanning/sk/a
 
 | What you want to do | Where to start | What you get |
 | --- | --- | --- |
-| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2026/2026-12-21.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
-| Understand how agents participate in scientific work | [Latest scientific-agent reading notes](digests/scientific-computer-use/2026/2026-12-21.md) | Reading entry points for scientific software, computational workflows, instrument operation, and remote experiments |
+| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2026/2026-12-22.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
+| Understand how agents participate in scientific work | [Latest scientific-agent reading notes](digests/scientific-computer-use/2026/2026-12-22.md) | Reading entry points for scientific software, computational workflows, instrument operation, and remote experiments |
 | Build a reading path around a question | [Topic map](topics/README.md) · [Paper catalog](resources/papers.md) | Papers connected by methods and settings, with original sources for checking claims |
 | Build your own information feed | [Source directory](resources/sources.md) | Institutions, journals, projects, and specialist media, with collection methods and historical verification information |
 | Compare research areas, projects, or industry developments | [Data guide](data/README.md) | Downloadable catalogs of papers, surveys, companies, funding events, jobs, and institutional programs |
@@ -137,9 +137,9 @@ Paper tables may overlap; their row counts cannot be added to obtain a unique pa
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-As of **2026-12-21**: **85 science digests · 740 deduplicated news events · 79 scientific-agent reading issues · 335 bibliography entries · 180 sources · 11 CSV datasets**.
+As of **2026-12-22**: **86 science digests · 751 deduplicated news events · 80 scientific-agent reading issues · 340 bibliography entries · 180 sources · 11 CSV datasets**.
 
-News archives cover 2026-09-22 through 2026-12-21; reading issues cover 2026-09-28 through 2026-12-21. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
+News archives cover 2026-09-22 through 2026-12-22; reading issues cover 2026-09-28 through 2026-12-22. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
 <!-- collection-stats:end -->
 
 ## How to use this repository

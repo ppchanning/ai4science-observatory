@@ -57,7 +57,7 @@
   },
   {
     "file": "data/catalogs/surveys.csv",
-    "rows": 24,
+    "rows": 25,
     "source_sheet": "综述论文库",
     "fields": [
       "题名",
@@ -78,7 +78,7 @@
       "主链接",
       "标准引文"
     ],
-    "snapshot": "2026-12-20"
+    "snapshot": "2026-12-22"
   },
   {
     "file": "data/catalogs/published-papers.csv",

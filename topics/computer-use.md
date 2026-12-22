@@ -123,3 +123,6 @@
 - [CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol](https://arxiv.org/abs/2612.25155) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-20.md)
 - [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
 - [Streaming ChaNGa Simulation Output to VisIVO and ParaView: Costs and Benefits of an In-situ Pipeline](https://arxiv.org/abs/2612.28219) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
+
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+- [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)

@@ -285,3 +285,12 @@
 - [低温拉曼实验室试用多模态科研系统](https://www.qbitai.com/2026/12/518027.html) · [日报](../digests/ai4science/2026/2026-12-21.md)
 - [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
 - [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
+
+- [GPT‑Ada 参与两项理论物理预印本](https://openai.com/index/gpt-ada-physics/) · [日报](../digests/ai4science/2026/2026-12-22.md)
+- [清华统计系与光启技术成立物理人工智能联合研究中心](https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml) · [日报](../digests/ai4science/2026/2026-12-22.md)
+- [PRMT5 临床前案例记录了人机协作的药化流程](https://scienmag.com/ai-guided-design-yields-a-preclinical-prmt5-candidate/) · [日报](../digests/ai4science/2026/2026-12-22.md)
+- [Adam Larios 讨论 AI 参与证明后如何选题](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) · [日报](../digests/ai4science/2026/2026-12-22.md)
+- [丘成桐谈 AI 时代的数学训练和研究组织](https://www.news.cn/tech/20261221/c91a8271d987405fadf412ec396a6353/c.html) · [日报](../digests/ai4science/2026/2026-12-22.md)
+- [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+- [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)

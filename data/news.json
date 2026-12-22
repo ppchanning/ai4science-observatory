@@ -13863,5 +13863,192 @@
       "digests/ai4science/2026/2026-12-21.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-01",
+    "title": "GPT‑Ada 参与两项理论物理预印本",
+    "original_title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "published_at": "2026-12-21T06:00:00Z",
+    "date_precision": "timestamp",
+    "discipline": "物理、天文",
+    "summary": [
+      "工具提供方 OpenAI 介绍两组研究者如何使用模型协助量子引力模型的稳定性检查，以及粒子格点理论构造中的论证和计算。",
+      "材料来自项目方公告及其所引预印本。两项工作各自解决具体理论子问题，构造依赖论文的假设和适用范围。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-02",
+    "title": "超声与电学数据用于估计固态电池老化",
+    "original_title": "Ultrasound-Based Model Estimates Solid-State Battery Health Across Conditions",
+    "url": "https://scienmag.com/ultrasound-based-model-estimates-solid-state-battery-health-across-conditions/",
+    "published_at": "2026-12-21T20:45:33Z",
+    "date_precision": "timestamp",
+    "discipline": "能源工程科学、材料",
+    "summary": [
+      "据 Scienmag 转述的研究，团队把声波传播时间、衰减和电学数据用于受物理约束的模型。在报道所述 25°C、1C 工况下，测试电芯循环 600 次后容量约为初始值的 82%。",
+      "该比例是所述工况的容量观测。更换电芯、安装方式或循环窗口后的估计误差仍需实测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-03",
+    "title": "清华统计系与光启技术成立物理人工智能联合研究中心",
+    "original_title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
+    "published_at": "2026-12-21T19:43:20+08:00",
+    "date_precision": "timestamp",
+    "discipline": "材料、物理",
+    "summary": [
+      "中新社报道中心于 12 月 20 日揭牌，研究议程包括物理先验与数据建模、材料设计到实物验证，以及工程系统的全生命周期管理。",
+      "报道时处于团队组建和数据准备阶段，尚未报告验证结果。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-04",
+    "title": "把稿件错误定位与同行评议分开评估",
+    "original_title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
+    "url": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
+    "published_at": "2026-12-21T08:00:00+05:30",
+    "date_precision": "timestamp",
+    "discipline": "科研方法、生命医药",
+    "summary": [
+      "《印度教徒报》讨论一项在临床试验报告中人工加入错误的预印本。报道提到，研究者在三篇历史测试稿外另对 58 篇较新报告做了类似测试。",
+      "这种设计衡量对指定错误的检出。实际审稿还涉及误报负担、研究设计和科学意义。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-05",
+    "title": "PRMT5 临床前案例记录了人机协作的药化流程",
+    "original_title": "AI-Guided Design Yields a Preclinical PRMT5 Candidate",
+    "url": "https://scienmag.com/ai-guided-design-yields-a-preclinical-prmt5-candidate/",
+    "published_at": "2026-12-21T07:30:45Z",
+    "date_precision": "timestamp",
+    "discipline": "化学、生命医药",
+    "summary": [
+      "据 Scienmag 对论文的报道，研究记录了从计算建议、药化人员选案到合成及检测的多轮协作，两轮共合成九个化合物。",
+      "证据来自单个前瞻项目及所选临床前模型。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-06",
+    "title": "Adam Larios 讨论 AI 参与证明后如何选题",
+    "original_title": "AI and the Infinite Beach of Mathematics",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "published_at": "2026-12-21T04:19:09Z",
+    "date_precision": "timestamp",
+    "discipline": "数学、物理",
+    "summary": [
+      "这篇发表于陶哲轩博客的客稿以流体方程为例，讨论证明进展如何留下关于适用条件、现实建模和后续理论的新问题。",
+      "内容为研究者观点，以既有学科进展作为讨论背景。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-07",
+    "title": "丘成桐谈 AI 时代的数学训练和研究组织",
+    "original_title": "科学圆桌会·趣谈2026丨丘成桐：2026，数学站在AI时代的十字路口",
+    "url": "https://www.news.cn/tech/20261221/c91a8271d987405fadf412ec396a6353/c.html",
+    "published_at": "2026-12-21T15:02:37+08:00",
+    "date_precision": "timestamp",
+    "discipline": "数学",
+    "summary": [
+      "新华社刊发的评论讨论基础训练、长期研究议程和围绕共同问题形成的学术群体，并以几何分析的发展为例。",
+      "内容为观点文章，文中的个别证明消息需要另查原始论证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-08",
+    "title": "两种单细胞模型的压缩结果",
+    "original_title": "Compressed Single-Cell Models Retain Most Performance at One-Fifth Size",
+    "url": "https://scienmag.com/compressed-single-cell-models-retain-most-performance-at-one-fifth-size/",
+    "published_at": "2026-12-21T20:39:56Z",
+    "date_precision": "timestamp",
+    "discipline": "生命医药、科研方法",
+    "summary": [
+      "Scienmag 报道 scGPT 与 scFoundation 在所测压缩设置下分别保留约 24.2% 和 21.3% 的参数。报道给出的一个任务结果是压缩版 scFoundation 在 Segerstolpe 数据上的标注准确率为 88.06%。",
+      "准确率对应特定数据及任务。罕见细胞、跨批次结果及硬件资源使用需要分开查看。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-09",
+    "title": "全景牙片继发龋检测的回顾性对照",
+    "original_title": "AI Model Flags Secondary Caries in Panoramic Dental X-Rays",
+    "url": "https://scienmag.com/ai-model-flags-secondary-caries-in-panoramic-dental-x-rays/",
+    "published_at": "2026-12-21T22:45:54Z",
+    "date_precision": "timestamp",
+    "discipline": "生命医药、科研方法",
+    "summary": [
+      "报道所述研究使用单机构的 596 张回顾性影像，以专家阅片为参照。在所述牙位级阈值下，模型敏感度为 0.692，特异度为 0.915。",
+      "结果受病例取样、设备、阈值和参考标准限制。仍缺跨机构验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-10",
+    "title": "酵母代谢规则复建比较两套注释输入",
+    "original_title": "Comp2GPR Reconstructed Yeast Metabolic Rules with High Agreement",
+    "url": "https://scienmag.com/comp2gpr-reconstructed-yeast-metabolic-rules-with-high-agreement/",
+    "published_at": "2026-12-21T20:39:59Z",
+    "date_precision": "timestamp",
+    "discipline": "生命医药、科研方法",
+    "summary": [
+      "Comp2GPR 报道以 Yeast9 为参照，比较不同注释输入下的规则复建。采用整理注释时约 96.6% 的适用规则完全匹配，从头生成的注释条件下约 73.5% 完全匹配。",
+      "百分比衡量规则与参考库的结构一致性。功能预测另有评价，文中未单独审计语言模型筛选步骤。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261222-11",
+    "title": "临床营养专家调查讨论影像测量辅助",
+    "original_title": "Nutrition Experts Back AI Imaging as a Support Tool, With Caveats",
+    "url": "https://scienmag.com/nutrition-experts-back-ai-imaging-as-a-support-tool-with-caveats/",
+    "published_at": "2026-12-21T06:44:19Z",
+    "date_precision": "timestamp",
+    "discipline": "生命医药、科研方法",
+    "summary": [
+      "据 Scienmag 报道，研究邀请 80 名专业人士，收到 45 份回复。20 项陈述中 19 项达到研究规定的共识水平，包括部分 CT 组织分割辅助用途。",
+      "结果反映单轮专家调查中的意见。样本代表性和临床效果还需验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

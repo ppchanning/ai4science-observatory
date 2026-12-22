@@ -6442,5 +6442,106 @@
     "fulltext_url": "https://arxiv.org/html/2612.28219v1",
     "verified_version": "v1",
     "version_date": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.27211",
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "team": "Ruirong Huang 等，约翰斯·霍普金斯大学、Abaka AI",
+    "arxiv": "2612.27211",
+    "url": "https://arxiv.org/abs/2612.27211",
+    "fulltext_url": "https://arxiv.org/html/2612.27211v1",
+    "first_published": "2026-12-16",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-22T07:09:07.667896+08:00",
+    "evidence": "作者用 PCBUnit 把仿真结果按误差区间分为可下判断与需台架复测两类。在 15 块开源板的对照中，作者复核 832 个故障情形，框架组 832 项遵循区间决策，直接使用代理的一组为 212 项。",
+    "limitations": "该指标衡量判断依据。台架人时和剩余风险来自估计；实体板案例尚无修改后重新测量的闭环。",
+    "read_first": "先看区间判定流程与 832 个情形的对照。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.29645",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "team": "Xuelin Li 等，NVIDIA Labs",
+    "arxiv": "2612.29645",
+    "url": "https://arxiv.org/abs/2612.29645",
+    "fulltext_url": "https://arxiv.org/html/2612.29645v1",
+    "first_published": "2026-12-17",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-22T07:09:07.667896+08:00",
+    "evidence": "NOCA 把桌面代理执行与运行控制结合。作者报告 OSWorld 1.0 完成 317/360 项，OSWorld 2.1 有 48/108 项满分，全套平均部分得分为 83%。",
+    "limitations": "满分任务数与平均部分得分口径不同，榜单之间同时存在环境与运行配置差异。科学任务还需独立验收。",
+    "read_first": "先读运行架构和两个 OSWorld 版本的计分定义。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.31125",
+    "title": "SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance",
+    "team": "Guillermo Abramson，CONICET与Instituto Balseiro",
+    "arxiv": "2612.31125",
+    "url": "https://arxiv.org/abs/2612.31125",
+    "fulltext_url": "https://arxiv.org/pdf/2612.31125",
+    "first_published": "2026-12-18",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-22T07:09:07.667896+08:00",
+    "evidence": "作者把 50 mm 望远镜取得的五个观测历元与专业巡天模型比较，蓝波段峰值时间相差约六小时。颜色自由拟合给出约 15.4 Mpc，使用专业团队的颜色估计则得到约 18.2–19.3 Mpc。",
+    "limitations": "距离对颜色和通道校准敏感，文中颜色参数的符号存在口径冲突。这是观测测量背景。",
+    "read_first": "先读观测标定、距离拟合和表 3。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.30637",
+    "title": "Pulsar RVM Geometry with FAST and MeerKAT: Cross-telescope Reproducibility and Population Trends",
+    "team": "Hai Lei 等，广州大学、中科院等",
+    "arxiv": "2612.30637",
+    "url": "https://arxiv.org/abs/2612.30637",
+    "fulltext_url": "https://arxiv.org/html/2612.30637v1",
+    "first_published": "2026-12-03",
+    "verified_version": "v1",
+    "type": "MNRAS 接收稿与 arXiv 作者稿",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-22T07:09:07.667896+08:00",
+    "evidence": "研究对 FAST 和 MeerKAT 的共同目标使用统一筛选。在 47 颗共同目标中，40 颗可配对比较。偏振位置角拐点斜率绝对值的秩相关为 0.91，而几何倾角差异中位数为 18.1°。",
+    "limitations": "结论只覆盖两套数据均通过筛选的对象。排序一致与倾角数值一致分别评估。",
+    "read_first": "先读跨望远镜样本筛选与斜率、倾角分布。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.1093/mnras/stag2324"
+  },
+  {
+    "id": "arxiv:2612.30130",
+    "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+    "team": "Haoyu Zhao 等，新加坡国立大学",
+    "arxiv": "2612.30130",
+    "url": "https://arxiv.org/abs/2612.30130",
+    "fulltext_url": "https://arxiv.org/html/2612.30130v1",
+    "first_published": "2026-12-18",
+    "verified_version": "v1",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-22T07:09:07.667896+08:00",
+    "evidence": "作者在 MuJoCo 中比较同一计算机操作代理直接绘制姿态曲线与向动力学控制层发命令。转笔成功分别为 0/20 和 20/20。另一随机命令测试有 36/40 个仿真会话持续持笔。",
+    "limitations": "两组使用不同的低层辅助。50 Hz 对应模拟控制层，不能用于推断代理的操作频率或实机表现。",
+    "read_first": "先读图 4、表 1 和随机命令测试协议。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-22.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

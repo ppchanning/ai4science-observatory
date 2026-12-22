@@ -146,3 +146,7 @@
 - [低温拉曼实验室试用多模态科研系统](https://www.qbitai.com/2026/12/518027.html) · [日报](../digests/ai4science/2026/2026-12-21.md)
 - [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
 - [A New Astrometric Reference Frame for Measuring Precession of Stellar Orbits Around the Supermassive Black Hole at the Galactic Center: Leveraging the Strengths of W. M. Keck Observatory Adaptive Optics, Hubble Space Telescope, and GAIA](https://arxiv.org/abs/2612.27396) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-21.md)
+
+- [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+- [SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance](https://arxiv.org/abs/2612.31125) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+- [Pulsar RVM Geometry with FAST and MeerKAT: Cross-telescope Reproducibility and Population Trends](https://arxiv.org/abs/2612.30637) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)

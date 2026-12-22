@@ -343,3 +343,8 @@
 | [Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks](https://arxiv.org/abs/2612.27401) | Dripta Bhattacharjee 等 | 2026-12-16 | arXiv 预印本 |
 | [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436) | Shukai Liu 等 | 2026-12-17 | arXiv 预印本 |
 | [Streaming ChaNGa Simulation Output to VisIVO and ParaView: Costs and Benefits of an In-situ Pipeline](https://arxiv.org/abs/2612.28219) | Nicola Tuccari 等 | 2026-12-17 | arXiv 预印本 |
+| [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) | Ruirong Huang 等，约翰斯·霍普金斯大学、Abaka AI | 2026-12-16 | arXiv 预印本 |
+| [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) | Xuelin Li 等，NVIDIA Labs | 2026-12-17 | arXiv 预印本 |
+| [SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance](https://arxiv.org/abs/2612.31125) | Guillermo Abramson，CONICET与Instituto Balseiro | 2026-12-18 | arXiv 预印本 |
+| [Pulsar RVM Geometry with FAST and MeerKAT: Cross-telescope Reproducibility and Population Trends](https://arxiv.org/abs/2612.30637) | Hai Lei 等，广州大学、中科院等 | 2026-12-03 | MNRAS 接收稿与 arXiv 作者稿 |
+| [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) | Haoyu Zhao 等，新加坡国立大学 | 2026-12-18 | arXiv 预印本 |
