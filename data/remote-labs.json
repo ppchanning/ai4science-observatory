@@ -303,6 +303,20 @@
       "access_evidence": "官方手册称 2026-12-08 起，调试及科学数据在处理入库后公开。观测申请、远控权限和排队条件未由本案例验证。",
       "feedback": "公开档案用于重新分析历史曝光；早期 Prompt 产品可能由后续处理版本替换。",
       "timing_evidence": "RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 小时。观测排队及数据入库周转时长未知。"
+    },
+    {
+      "key": "cal-pathfinder-build-and-software-202612",
+      "name": "CAL-Pathfinder",
+      "source_urls": [
+        "https://physics.berkeley.edu/research-faculty/salemi-group/research/lumped-element-axion-detection",
+        "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "https://github.com/bsafdi/axionMultiPhysics"
+      ],
+      "verified_at": "2026-12-23T07:12:46.656115+08:00",
+      "hardware": "伯克利研究组在建的集总元件轴子探测器。",
+      "interface": "作者技术案例记载 Python、GUI 和 MCP 接口用于电磁仿真。实体仪器的外部远程接入权限未知。",
+      "feedback": "作者报告使用仿真辅助磁场抵消线圈设计。仪器首测在案例发表时计划于 2027 年初进行。",
+      "timing_evidence": "排队、实测、分析周转、接入工时及运行费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

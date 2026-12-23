@@ -294,3 +294,11 @@
 - [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 - [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 - [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+
+- [中国教育报访谈讨论数学选题和证明训练](https://www.shedunews.sh.cn/guonei/con/2026-12/22/content_34230.html) · [日报](../digests/ai4science/2026/2026-12-23.md)
+- [Nature 社论呼吁披露 AI 科研过程](https://www.nature.com/articles/d41586-026-03980-6) · [日报](../digests/ai4science/2026/2026-12-23.md)
+- [Langlands Lab 公告介绍形式化证明研究计划](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/) · [日报](../digests/ai4science/2026/2026-12-23.md)
+- [Parallax: Addressing Grounding Asymmetry in Human–Agent Collaboration Across Conversation and Applications](https://arxiv.org/abs/2612.33706) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+- [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+- [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)

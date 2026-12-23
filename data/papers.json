@@ -6543,5 +6543,107 @@
       "digests/scientific-computer-use/2026/2026-12-22.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.33706",
+    "title": "Parallax: Addressing Grounding Asymmetry in Human–Agent Collaboration Across Conversation and Applications",
+    "team": "Haoze Guo 等，佛罗里达州立大学、微软亚洲研究院、威斯康星大学麦迪逊分校",
+    "url": "https://arxiv.org/abs/2612.33706",
+    "first_published": "2026-12-20",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-23T07:12:46.656115+08:00",
+    "evidence": "Parallax 的应用适配器把 PDF 批注和 Gephi 选区等状态带回对话。在 12 位研究者参与的配对比较中，作者核查了 Gephi 条件下 20 个可判定请求，其中 16 个按预期完成。",
+    "limitations": "Gephi 样本为 4 人，文献条件的标注要求存在差异。研究未量化扩展到其他应用的适配时间。",
+    "read_first": "§5.3 与附录 C.4–C.6，核对选区与全图状态如何进入回答。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-23.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.33706",
+    "fulltext_url": "https://arxiv.org/html/2612.33706v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-20",
+    "doi": "10.1145/3856830.3875688"
+  },
+  {
+    "id": "arxiv:2612.34082",
+    "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+    "team": "Xuanhe Zhou 等，上海交通大学、清华大学、Theseus Labs、TAIYI Quantum、QuSpect、Scientica Labs",
+    "url": "https://arxiv.org/abs/2612.34082",
+    "first_published": "2026-12-21",
+    "type": "arXiv 预印本",
+    "verification": "已核完整原始 PDF 与相关正文",
+    "verified_at": "2026-12-23T07:12:46.656115+08:00",
+    "evidence": "RealQ-Bench 用真实处理器归档测试离线推断，并用数字孪生测试主动校准。22 个任务包合计评估 14 种组合、308 次运行。综合排名首位的组合在归档校准全量条件中有 23/418 个案例同时达到频率和振幅容差。",
+    "limitations": "主动追加测量在模拟器中执行。现实设备的队列、漂移与接入工时仍待核实。",
+    "read_first": "§3.1–3.2、图 7 与图 12b，检查归档条件、模拟读数和指令幅度的定义。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-23.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.34082",
+    "fulltext_url": "https://arxiv.org/html/2612.34082v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-21"
+  },
+  {
+    "id": "url:https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+    "team": "Ben Safdi，UC Berkeley",
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "first_published": "2026-12-22",
+    "type": "作者技术案例",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-23T07:12:46.656115+08:00",
+    "evidence": "作者复盘团队用代码代理搭建轴子探测器电磁仿真工具并建立回归测试。一次受控审阅发现了 72 个植入错误中的 71 个；另有三种数值方法共享错误和优化约束丢失来源的实例。",
+    "limitations": "结果是作者报告的一轮植入错误测试。CAL-Pathfinder 当时仍在建设，仿真设计尚待仪器测试。",
+    "read_first": "Designing a harness 一节，以及几何约束来源的案例。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-23.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.35346",
+    "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+    "team": "Matteo Rufolo、Dario Piga、Marco Forgione，IDSIA–SUPSI、瑞士意大利语区大学",
+    "url": "https://arxiv.org/abs/2612.35346",
+    "first_published": "2026-12-21",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-23T07:12:46.656115+08:00",
+    "evidence": "ASIA 在 10 个系统辨识任务中用既有输入输出序列试验动态模型，每个搜索最多训练 20 次，每次至多一小时。带噪声的电路任务在两个留出切分的预测均方根误差是 0.016、0.034 mV，文献比较值为 0.022、0.038 mV。",
+    "limitations": "各方法共享测试切分与指标，历史方法的先验和训练预算未统一。代理得到新训练反馈，使用的物理观测序列事先固定。",
+    "read_first": "§2 和图 3，定位初始物理模型、冻结验证规则及机械臂的搜索轨迹。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-23.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.35346",
+    "fulltext_url": "https://arxiv.org/html/2612.35346v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.35443",
+    "title": "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+    "team": "Bangzheng Sun 等，Caltech/IPAC、Yale 等",
+    "url": "https://arxiv.org/abs/2612.35443",
+    "first_published": "2026-12-21",
+    "type": "arXiv 预印本",
+    "verification": "已核原始来源与相关正文",
+    "verified_at": "2026-12-23T07:12:46.656115+08:00",
+    "evidence": "Roman 的无狭缝光谱管线用两个角度的实测曝光区分发射线与邻源污染。在 42,244 个满足母样本条件的星系中，1,874 个取得发射线红移，其中 1,090 个有多条发射线。",
+    "limitations": "该比例衡量特定母样本的红移取得率。论文未提供同场独立的外部光谱金标准，论文也未报告由分析触发新曝光。",
+    "read_first": "§II.3 与 §III.1–III.4，沿双角度检查和单线、多线规则追踪一个候选。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-23.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.35443",
+    "fulltext_url": "https://arxiv.org/html/2612.35443v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-21"
   }
 ]

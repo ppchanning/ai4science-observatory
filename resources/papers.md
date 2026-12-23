@@ -348,3 +348,8 @@
 | [SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance](https://arxiv.org/abs/2612.31125) | Guillermo Abramson，CONICET与Instituto Balseiro | 2026-12-18 | arXiv 预印本 |
 | [Pulsar RVM Geometry with FAST and MeerKAT: Cross-telescope Reproducibility and Population Trends](https://arxiv.org/abs/2612.30637) | Hai Lei 等，广州大学、中科院等 | 2026-12-03 | MNRAS 接收稿与 arXiv 作者稿 |
 | [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) | Haoyu Zhao 等，新加坡国立大学 | 2026-12-18 | arXiv 预印本 |
+| [Parallax: Addressing Grounding Asymmetry in Human–Agent Collaboration Across Conversation and Applications](https://arxiv.org/abs/2612.33706) | Haoze Guo 等，佛罗里达州立大学、微软亚洲研究院、威斯康星大学麦迪逊分校 | 2026-12-20 | arXiv 预印本 |
+| [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) | Xuanhe Zhou 等，上海交通大学、清华大学、Theseus Labs、TAIYI Quantum、QuSpect、Scientica Labs | 2026-12-21 | arXiv 预印本 |
+| [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) | Ben Safdi，UC Berkeley | 2026-12-22 | 作者技术案例 |
+| [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) | Matteo Rufolo、Dario Piga、Marco Forgione，IDSIA–SUPSI、瑞士意大利语区大学 | 2026-12-21 | arXiv 预印本 |
+| [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](https://arxiv.org/abs/2612.35443) | Bangzheng Sun 等，Caltech/IPAC、Yale 等 | 2026-12-21 | arXiv 预印本 |

@@ -174,3 +174,15 @@ MAST 提供网页和编程查询。复查时显式指定调试数据范围，并
 RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 小时。观测排队及数据入库周转时长未知。
 
 [MAST 档案手册](https://outerspace.stsci.edu/spaces/Roman/pages/473858394/Quick%2BStart%2BGuide) · [观测论文 §II.1](https://arxiv.org/html/2612.27363v1)
+
+## CAL-Pathfinder
+
+伯克利研究组在建的集总元件轴子探测器。
+
+作者技术案例记载 Python、GUI 和 MCP 接口用于电磁仿真。实体仪器的外部远程接入权限未知。
+
+作者报告使用仿真辅助磁场抵消线圈设计。仪器首测在案例发表时计划于 2027 年初进行。
+
+排队、实测、分析周转、接入工时及运行费用未知。
+
+[伯克利研究组](https://physics.berkeley.edu/research-faculty/salemi-group/research/lumped-element-axion-detection) · [作者技术案例](https://www.anthropic.com/research/will-claude-discover-dark-matter)

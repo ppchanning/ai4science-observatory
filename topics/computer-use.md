@@ -126,3 +126,5 @@
 
 - [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 - [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+
+- [Parallax: Addressing Grounding Asymmetry in Human–Agent Collaboration Across Conversation and Applications](https://arxiv.org/abs/2612.33706) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)

@@ -150,3 +150,7 @@
 - [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 - [SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance](https://arxiv.org/abs/2612.31125) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 - [Pulsar RVM Geometry with FAST and MeerKAT: Cross-telescope Reproducibility and Population Trends](https://arxiv.org/abs/2612.30637) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
+
+- [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+- [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](https://arxiv.org/abs/2612.35443) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
