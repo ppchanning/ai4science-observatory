@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-24** — Added [9 news items](digests/ai4science/2026/2026-12-24.md), [5 reading entries](digests/scientific-computer-use/2026/2026-12-24.md) and [1 facility evidence record](resources/remote-labs.md#panoseti-帕洛马原型) across two new issues. The news digest revisits an earlier paper on identifying molecules from NMR spectra.
+
 - **2026-12-23** — Added [12 news items](digests/ai4science/2026/2026-12-23.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-23.md) in two new issues, plus [1 facility evidence record](resources/remote-labs.md#cal-pathfinder). Updated [1 survey citation](data/README.md#2026-12-23-综述目录). From electrolyzer bench tests to comparing archived and simulated quantum calibration.
 
 - **2026-12-22** — Added [11 news items](digests/ai4science/2026/2026-12-22.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-22.md) in two new issues, plus [1 survey](data/catalogs/surveys.csv) on CO₂ electrocatalyst design. The reading notes compare circuit-board test decisions and cross-telescope measurements.

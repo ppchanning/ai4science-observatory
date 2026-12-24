@@ -302,3 +302,8 @@
 - [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
 - [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
 - [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+
+- [FX-Bio-1215 将生物信息学分析连接到执行记录](https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml) · [日报](../digests/ai4science/2026/2026-12-24.md)
+- [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates](https://arxiv.org/abs/2612.36802) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)

@@ -154,3 +154,6 @@
 - [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
 - [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
 - [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](https://arxiv.org/abs/2612.35443) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+
+- [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection](https://arxiv.org/abs/2612.37050) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)

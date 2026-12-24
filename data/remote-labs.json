@@ -317,6 +317,19 @@
       "interface": "作者技术案例记载 Python、GUI 和 MCP 接口用于电磁仿真。实体仪器的外部远程接入权限未知。",
       "feedback": "作者报告使用仿真辅助磁场抵消线圈设计。仪器首测在案例发表时计划于 2027 年初进行。",
       "timing_evidence": "排队、实测、分析周转、接入工时及运行费用未知。"
+    },
+    {
+      "key": "panoseti-palomar-prototype",
+      "name": "PANOSETI 帕洛马原型",
+      "source_urls": [
+        "https://panoseti.ucsd.edu/",
+        "https://arxiv.org/html/2612.37050v1#S2"
+      ],
+      "verified_at": "2026-12-24T07:11:35.144617+08:00",
+      "hardware": "论文 §2 记录帕洛马山当时运行四台真实原型望远镜。",
+      "interface": "论文记载可远程控制防护外壳。全自动观测列为后续目标，外部研究者提交、运行和结果导出权限未知。",
+      "feedback": "校准论文公开了夜间背景触发率和相机读出模式的差异。",
+      "timing_evidence": "纳秒量级是相机采样参数。排队、单次观测与分析周转、接入工时及费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

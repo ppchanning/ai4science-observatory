@@ -128,3 +128,7 @@
 - [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-22.md)
 
 - [Parallax: Addressing Grounding Asymmetry in Human–Agent Collaboration Across Conversation and Applications](https://arxiv.org/abs/2612.33706) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-23.md)
+
+- [FX-Bio-1215 将生物信息学分析连接到执行记录](https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml) · [日报](../digests/ai4science/2026/2026-12-24.md)
+- [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://arxiv.org/abs/2612.37049) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)

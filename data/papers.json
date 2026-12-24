@@ -6176,7 +6176,8 @@
     "limitations": "样本小且经挑选，使用公开谱；评价针对原子连接关系，未评价立体构型。",
     "read_first": "测试集选择、消融设计与评价口径",
     "appearances": [
-      "digests/scientific-computer-use/2026/2026-12-19.md"
+      "digests/scientific-computer-use/2026/2026-12-19.md",
+      "digests/ai4science/2026/2026-12-24.md"
     ],
     "provenance": "ai-assisted-literature-notes",
     "authors": "Hadi Tavassol 等",
@@ -6645,5 +6646,110 @@
     "fulltext_url": "https://arxiv.org/html/2612.35443v1",
     "verified_version": "v1",
     "version_date": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.37225",
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "team": "Joonho Seo、Seongbo Shim、Deokgi Jeong，韩国机械材料研究院",
+    "url": "https://arxiv.org/abs/2612.37225",
+    "first_published": "2026-12-22",
+    "type": "arXiv 预印本",
+    "verification": "上游已核 arXiv v1 原始正文相关方法与结果",
+    "verified_at": "2026-12-24T07:11:35.144617+08:00",
+    "evidence": "代码智能体通过设备说明与安全规则生成控制代码，根据超声图像决定探头下一步动作。作者用同一设备完成三类各五次的测试，12/15 满足全部验收条件，其中复扫成像为 4/5。",
+    "limitations": "同一套装置上的原型测试。报告的准备时间未涵盖部分预调和等待，迁移接入工时未知。",
+    "read_first": "§III-E、表 IV、X 和 XI，比较安全规则、验收项及失败条件。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.37225",
+    "fulltext_url": "https://arxiv.org/html/2612.37225v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.37520",
+    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "team": "Benhou Xiang、Shuangshi Fang、Beijiang Liu，中科院高能物理研究所等",
+    "url": "https://arxiv.org/abs/2612.37520",
+    "first_published": "2026-12-22",
+    "type": "arXiv 预印本",
+    "verification": "上游已核 arXiv v1 原始正文相关方法与结果",
+    "verified_at": "2026-12-24T07:11:35.144617+08:00",
+    "evidence": "Auto-PWA 以确定性物理检查约束振幅模型，交替提出方案、拟合和检验。三个模拟通道都恢复了注入共振，最复杂的四体衰变中完整系统探索了九条模型链，对照为六条。",
+    "limitations": "对照同时去掉知识与记忆，每个配置在每通道只跑一次，组件的单独贡献和真实数据表现仍待确认。",
+    "read_first": "§5 图 2 与 §6.3 表 2，查看候选链通过检查的条件。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.37520",
+    "fulltext_url": "https://arxiv.org/html/2612.37520v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.37050",
+    "title": "Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection",
+    "team": "Y. Popovych 等，波鸿鲁尔大学、UC San Diego、UC Berkeley、Harvard 等",
+    "url": "https://arxiv.org/abs/2612.37050",
+    "first_published": "2026-12-22",
+    "type": "arXiv 预印本",
+    "verification": "上游已核 arXiv v1 原始正文相关方法与结果",
+    "verified_at": "2026-12-24T07:11:35.144617+08:00",
+    "evidence": "作者用帕洛马山原型测量硅光电倍增器相机的触发和读出。在图 4 的 6.5 光电子阈值下，整夜背景触发率约 1.5–2.5 Hz。均匀照明时自触发模式的读数约低 10%。",
+    "limitations": "这些数字来自设施调试和仪器诊断。两种读出模式的换算仍有差异，外部科研接入条件未知。",
+    "read_first": "§3–4 的图 3、4 与 6，比较暗噪声、天光和均匀照明条件。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.37050",
+    "fulltext_url": "https://arxiv.org/html/2612.37050v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.36802",
+    "title": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+    "team": "Hang Diao、Fan Zhang，浙江大学",
+    "url": "https://arxiv.org/abs/2612.36802",
+    "first_published": "2026-12-22",
+    "type": "arXiv 预印本",
+    "verification": "上游已核 arXiv v1 原始正文相关方法与结果",
+    "verified_at": "2026-12-24T07:11:35.144617+08:00",
+    "evidence": "作者把数值证据、报告结论与下游执行条件单独检查。Darcy 流试验用 20 对可见种子与 32 个独立种子作参照，24 个案例中有证据支持的方向判断由 13 增至 20，等价判断由 6 增至 12，新增判断均为拒绝等价。",
+    "limitations": "结果来自预设求解任务和固定种子，无法据此估计罕见错误率或推断对真实仪器漂移的适用性。",
+    "read_first": "图 5 和表 3，核对方向、等价判定及后续动作分别依赖哪些数值。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.36802",
+    "fulltext_url": "https://arxiv.org/html/2612.36802v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.37049",
+    "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+    "team": "Jiahao Zeng 等，港科大（广州）、浙江大学、南方科技大学等",
+    "url": "https://arxiv.org/abs/2612.37049",
+    "first_published": "2026-12-22",
+    "type": "arXiv 预印本",
+    "verification": "上游已核 arXiv v1 原始正文相关方法与结果",
+    "verified_at": "2026-12-24T07:11:35.144617+08:00",
+    "evidence": "MobiCLI 在 18 个应用中设置 122 项任务，每题上限 50 步。Claude Opus 4.8 使用图形界面的成功率为 7.4%，同时开放命令行和技能后为 55.7%。",
+    "limitations": "数据集专门选取适合命令行的场景，并同时改变接口可用性与工具说明，尚不能分开估计两者的收益。",
+    "read_first": "§3.2 与表 3–4，比较 63 个命令行可完成项和 59 个混合项。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.37049",
+    "fulltext_url": "https://arxiv.org/html/2612.37049v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-22"
   }
 ]

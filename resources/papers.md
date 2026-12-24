@@ -353,3 +353,8 @@
 | [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) | Ben Safdi，UC Berkeley | 2026-12-22 | 作者技术案例 |
 | [Agentic AI in System Identification: An Extensive Benchmark Study](https://arxiv.org/abs/2612.35346) | Matteo Rufolo、Dario Piga、Marco Forgione，IDSIA–SUPSI、瑞士意大利语区大学 | 2026-12-21 | arXiv 预印本 |
 | [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](https://arxiv.org/abs/2612.35443) | Bangzheng Sun 等，Caltech/IPAC、Yale 等 | 2026-12-21 | arXiv 预印本 |
+| [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) | Joonho Seo、Seongbo Shim、Deokgi Jeong，韩国机械材料研究院 | 2026-12-22 | arXiv 预印本 |
+| [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](https://arxiv.org/abs/2612.37520) | Benhou Xiang、Shuangshi Fang、Beijiang Liu，中科院高能物理研究所等 | 2026-12-22 | arXiv 预印本 |
+| [Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection](https://arxiv.org/abs/2612.37050) | Y. Popovych 等，波鸿鲁尔大学、UC San Diego、UC Berkeley、Harvard 等 | 2026-12-22 | arXiv 预印本 |
+| [Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates](https://arxiv.org/abs/2612.36802) | Hang Diao、Fan Zhang，浙江大学 | 2026-12-22 | arXiv 预印本 |
+| [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://arxiv.org/abs/2612.37049) | Jiahao Zeng 等，港科大（广州）、浙江大学、南方科技大学等 | 2026-12-22 | arXiv 预印本 |

@@ -14254,5 +14254,158 @@
       "digests/ai4science/2026/2026-12-23.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-01",
+    "title": "在论文索引中追踪疑似虚构引用",
+    "original_title": "AI sometimes gives credit where it’s not due in research citations",
+    "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+    "published_at": "2026-12-23",
+    "date_precision": "publisher_date",
+    "discipline": "科学计量",
+    "summary": [
+      "康奈尔大学报道介绍了在四个资料库中检查 1.11 亿条引用的研究。作者估计，2025 年样本中约有 12.8 万条虚构引用。",
+      "匹配失败也可能源自拼写或录入问题。核查时可分别检查论文是否存在、作者是否正确，以及原文是否支持所引主张。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-02",
+    "title": "MOSAiC 多传感器融合估计北极边界层高度",
+    "original_title": "Arctic Sensor Fusion Estimates Boundary Layer Height Across MOSAiC",
+    "url": "https://scienmag.com/arctic-sensor-fusion-estimates-boundary-layer-height-across-mosaic/",
+    "published_at": "2026-12-23T12:24:50Z",
+    "date_precision": "timestamp",
+    "discipline": "地球与气候",
+    "summary": [
+      "模型融合辐射、云和风的观测，在与训练数据相隔至少半小时的 834 个探空时点，相对探空诊断高度的均方根误差为 34.04 米。",
+      "取消时间间隔后误差变小。主模型与参考高度共享探空风数据，跨站结果也以同类诊断作为参考。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-03",
+    "title": "FX-Bio-1215 将生物信息学分析连接到执行记录",
+    "original_title": "上海交通大学团队研发生物信息学大模型FX-Bio-1215上线",
+    "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml",
+    "published_at": "2026-12-23T16:14:32+08:00",
+    "date_precision": "timestamp",
+    "discipline": "生物信息学",
+    "summary": [
+      "发布报道介绍了从任务规划、代码运行到统计图表的工作流，并称可保留参数和运行记录，以便研究者追踪结果。",
+      "发布报道描述了功能与拟应用场景。实际使用仍需独立核对样本选择、统计假设和结果解释。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-04",
+    "title": "研发方披露 ALC01 获准开展人体研究",
+    "original_title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "published_at": "2026-12-23T12:53:46+08:00",
+    "date_precision": "timestamp",
+    "discipline": "临床转化",
+    "summary": [
+      "研发方披露 AI 辅助分析细胞分化路径和筛选制备方案，候选细胞治疗项目随后进入可开展人体研究的监管阶段。",
+      "12 月 23 日是研发方披露日，监管决定日期待核。所述工艺和动物结果不能回答人体疗效或安全性。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-05",
+    "title": "按实验条件留组检验水处理预测",
+    "original_title": "A Reanalysis Finds Limits in Oxytetracycline Adsorption Predictions",
+    "url": "https://scienmag.com/a-reanalysis-finds-limits-in-oxytetracycline-adsorption-predictions/",
+    "published_at": "2026-12-23T20:35:16Z",
+    "date_precision": "timestamp",
+    "discipline": "环境化学",
+    "summary": [
+      "土霉素吸附重分析整理出 29 种条件、290 条观测。按物理条件分组时，模型总体决定系数为 0.817，120 分钟末次测量为 0.706。",
+      "留出整组因子模块时，七组末次预测均低于各自均值参照的表现。结果用于识别新工况需要补测的范围。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-06",
+    "title": "淡水研究如何对齐监测、实验与模型",
+    "original_title": "Freshwater Research Needs Integrated Monitoring, Experiments and Models",
+    "url": "https://scienmag.com/freshwater-research-needs-integrated-monitoring-experiments-and-models/",
+    "published_at": "2026-12-23T16:10:01Z",
+    "date_precision": "timestamp",
+    "discipline": "地球与气候",
+    "summary": [
+      "方法综述比较连续传感、操纵实验及流域模型在水质问题上的分工，并讨论把时间序列学习与机理模型结合。",
+      "固定站点所见与流域尺度的预测范围有差异。迁移前应核对采样规程、站点覆盖及校准条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-07",
+    "title": "从验证成本看科研候选的增加",
+    "original_title": "大模型驱动的知识普惠革命：AI加速下的“廉价”知识时代新图景",
+    "url": "https://eu.36kr.com/zh/p/4124390602690563",
+    "published_at": "2026-12-23",
+    "date_precision": "publisher_date",
+    "discipline": "科研方法",
+    "summary": [
+      "胡泳的评论讨论生成候选的成本降低后，实验验证、理论解释和设备分配仍需要投入，并将正确性、新颖性和重要性分别讨论。",
+      "这是科研传播与制度观点。文章用不同学科举例，未对总体研究投入做定量比较。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-08",
+    "title": "用期刊文本观察猜想在数学研究中的呈现",
+    "original_title": "Who turned mathematics into a benchmark?",
+    "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
+    "published_at": "2026-12-23T12:00:00Z",
+    "date_precision": "timestamp",
+    "discipline": "数学",
+    "summary": [
+      "Simon Machado 用 OpenAlex 检查五份数学期刊，标题含 conjecture 的比例从 1950 年代的 0.8% 升至 2020 至 2025 年的 11.8%。",
+      "作者另做摘要前 50 词检查。词频受期刊和写作方式影响，可用于讨论评价指标，无法衡量数学贡献。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261224-09",
+    "title": "Lean 检查杨–米尔斯质量间隙的条件性推导",
+    "original_title": "How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap",
+    "url": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+    "published_at": "2026-12-23",
+    "date_precision": "publisher_date",
+    "discipline": "数学物理",
+    "summary": [
+      "研究者来稿介绍了如何在预印本列明的条件下，把固定物理尺度上的界传到连续极限，并用 Lean 核查形式化步骤。",
+      "适用条件仍需在目标理论中建立。形式化记录可用于查找假设及其依赖，完整的无条件问题仍待解决。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-24.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

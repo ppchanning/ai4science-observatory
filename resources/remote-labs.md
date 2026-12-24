@@ -186,3 +186,15 @@ RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 �
 排队、实测、分析周转、接入工时及运行费用未知。
 
 [伯克利研究组](https://physics.berkeley.edu/research-faculty/salemi-group/research/lumped-element-axion-detection) · [作者技术案例](https://www.anthropic.com/research/will-claude-discover-dark-matter)
+
+## PANOSETI 帕洛马原型
+
+论文 §2 记录帕洛马山当时运行四台真实原型望远镜。
+
+论文记载可远程控制防护外壳。全自动观测列为后续目标，外部研究者提交、运行和结果导出权限未知。
+
+校准论文公开了夜间背景触发率和相机读出模式的差异。
+
+纳秒量级是相机采样参数。排队、单次观测与分析周转、接入工时及费用未知。
+
+[UC San Diego 项目页](https://panoseti.ucsd.edu/) · [仪器论文 §2](https://arxiv.org/html/2612.37050v1#S2)
