@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-25** — 新刊两期，新增 [10 条新闻](digests/ai4science/2026/2026-12-25.md)、[5 项晨读书目](digests/scientific-computer-use/2026/2026-12-25.md)和 [1 项设施证据](resources/remote-labs.md#hat-creek-alpaca-与-allen-telescope-array)，修订 [1 条目录书目](data/README.md#2026-12-25-书目元数据)。可对读天文数据处理链和宽场射电阵列。
+
 - **2026-12-24** — 新刊两期，新增 [9 条新闻](digests/ai4science/2026/2026-12-24.md)、[5 项晨读书目](digests/scientific-computer-use/2026/2026-12-24.md)及 [1 项设施证据](resources/remote-labs.md#panoseti-帕洛马原型)。日报重访此前晨读收录的核磁谱分子识别研究。
 
 - **2026-12-23** — 新刊两期，新增 [12 条新闻](digests/ai4science/2026/2026-12-23.md)、[5 项晨读书目](digests/scientific-computer-use/2026/2026-12-23.md)和 [1 项设施证据](resources/remote-labs.md#cal-pathfinder)，修订 [1 条综述书目](data/README.md#2026-12-23-综述目录)。从绿氢电解槽台架测试到量子校准的归档与仿真对照。

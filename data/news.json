@@ -14407,5 +14407,175 @@
       "digests/ai4science/2026/2026-12-24.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-01",
+    "title": "多轮对话改变医疗聊天模型的安全评估",
+    "original_title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "published_at": "2026-12-24",
+    "date_precision": "publisher_day_with_first_retrieval_in_window",
+    "discipline": "医学评估",
+    "summary": [
+      "三款模型在 30 个模拟临床场景中生成 360 场对话，临床事实保持固定，患者的异议逐步加深。哈佛医学院报道，首轮 96% 的回答符合研究的安全标准，只有 17% 的对话始终符合。",
+      "这里比较的是模拟对话中的首轮与全程表现，结果未测量真实患者结局。阅读时可区分模型认可患者处境和模型改变原有风险判断。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-02",
+    "title": "河南气象规划提出区域智能预报与预警目标",
+    "original_title": "预警提前50分钟、覆盖95% 河南气象“十五五”定下这些“硬指标”",
+    "url": "https://news.sina.cn/gn/2026-12-24/detail-inkffnei6967005.d.html",
+    "published_at": "2026-12-24T14:56:00+08:00",
+    "date_precision": "timestamp",
+    "discipline": "地球与气候",
+    "summary": [
+      "规划将卫星、雷达和探空等观测纳入区域天气模型建设，并把强对流预警提前量 50 分钟、预警公众覆盖率 95% 列为 2030 年目标。",
+      "数字是综合业务系统的规划指标。模型效果需要用地方天气过程检验，触达率还取决于预警传播。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-03",
+    "title": "卫星分割追踪巴塔哥尼亚巨藻冠层",
+    "original_title": "Satellite Study Finds Localized Giant Kelp Declines in Patagonia",
+    "url": "https://scienmag.com/satellite-study-finds-localized-giant-kelp-declines-in-patagonia/",
+    "published_at": "2026-12-24T22:31:06+00:00",
+    "date_precision": "timestamp",
+    "discipline": "生态遥感",
+    "summary": [
+      "研究用 SKEMA 分割 Sentinel-2 图像，比较多年的巨藻冠层。在 1,110 处跨年重复可见的大斑块中，154 处呈名义下降趋势，892 处的趋势未达显著。",
+      "无人机影像用于定性比对。狭窄水道中的混合像素会影响面积估计，区域热浪指标也难以解释每处斑块的变化。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-04",
+    "title": "FoldBench 抗体结构预测的首选与质量门槛",
+    "original_title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "url": "https://www.qbitai.com/2026/12/519324.html",
+    "published_at": "2026-12-24T17:46:28+08:00",
+    "date_precision": "timestamp",
+    "discipline": "医学与化学数据",
+    "summary": [
+      "公司白皮书及报道在 FoldBench 抗体–抗原的 172 个测试界面上列出 82.0% 首选成功率和 43.6% 高质量结果比例。共享的 160 个界面是另一比较口径。",
+      "这组数字描述公司所报告的结构基准。亲和力和功能须依靠各自实验衡量，横向比较还要核对案例覆盖及质量标准。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-05",
+    "title": "从同行评审偏好试验谈编辑与训练",
+    "original_title": "两学者研究发现：人类同行评审“输了”",
+    "url": "https://news.sciencenet.cn/htmlnews/2026/12/576859.shtm",
+    "published_at": "2026-12-24T20:20:02+08:00",
+    "date_precision": "timestamp",
+    "discipline": "科研方法",
+    "summary": [
+      "中国科学报的采访讨论 rapidPeer 的评审反馈试验，涉及 124 篇投稿和 134 份人工评审。三位有编辑经验的人工评估者共评 30 组，其中 26 组偏好模型意见。",
+      "这篇采访重新讨论既有试验。偏好取决于样本和评分者，编辑对证据与贡献的判断，以及采用意见后论文是否改善，仍是另外的问题。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-06",
+    "title": "Fili 报道区分科研流程演示与计算任务评测",
+    "original_title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "url": "https://www.qbitai.com/2026/12/519301.html",
+    "published_at": "2026-12-24T17:07:01+08:00",
+    "date_precision": "timestamp",
+    "discipline": "科研智能体",
+    "summary": [
+      "Fili 的公开报道介绍了从文献跟踪到实验记录的工作流，并链接 RSI4S-Bench 的计算任务。报道列出 48 项任务的 384 组比较，自我改进方案胜 183、负 171、平 30。",
+      "发光材料流程属于演示。计算对照提供循环修改的有限证据，实体实验效果与合作部署需各自的测量记录。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-07",
+    "title": "精神健康因果机器学习综述检查外部验证",
+    "original_title": "Review Maps 48 Psychiatric Causal-ML Studies, Finds Validation Gaps",
+    "url": "https://scienmag.com/review-maps-48-psychiatric-causal-ml-studies-finds-validation-gaps/",
+    "published_at": "2026-12-24T11:30:30+00:00",
+    "date_precision": "timestamp",
+    "discipline": "医学数据",
+    "summary": [
+      "一项范围综述从 1,398 条记录中纳入 48 项研究，四分之三报告内部验证，4% 报告外部验证，35% 报告识别因果效应所需的假设。",
+      "估计干预效应时还要核对数据如何生成、识别假设是否成立，以及结果能否迁移到其他群体。这里的比例描述综述纳入文献。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-08",
+    "title": "桥梁挠度预测区分监测实测与模拟告警",
+    "original_title": "Solar Radiation Sharpened Deflection Forecasts in a Xiamen Bridge Case Study",
+    "url": "https://scienmag.com/solar-radiation-sharpened-deflection-forecasts-in-a-xiamen-bridge-case-study/",
+    "published_at": "2026-12-24T08:31:01+00:00",
+    "date_precision": "timestamp",
+    "discipline": "工程科学",
+    "summary": [
+      "单桥案例把太阳辐射和气温一同输入时序模型。在文中选定的桥跨与测试数据上，挠度预测 RMSE 从 0.9134 降至 0.3968。",
+      "挠度预测用传感器数据评估，损伤告警所用情景由有限元生成。推广到其他桥梁前需要复核环境、交通及传感器条件。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-09",
+    "title": "羊草种子影像辅助选材与萌发测量",
+    "original_title": "Seed Images and Genetics Map Quality Traits in Sheepgrass Progeny",
+    "url": "https://scienmag.com/seed-images-and-genetics-map-quality-traits-in-sheepgrass-progeny/",
+    "published_at": "2026-12-24T10:52:43+00:00",
+    "date_precision": "timestamp",
+    "discipline": "农业科学",
+    "summary": [
+      "团队分析来自 262 株羊草后代的 26,200 粒种子，提取 54 个图像特征。综合评分选出的 45 个高萌发候选中，32 个实测超过本批平均。",
+      "开放授粉条件下基因数据来自母本，图像关联也可能反映母本环境。种质间迁移需要独立采样和发芽试验。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261225-10",
+    "title": "高光谱分类比较整体成绩与类别平均表现",
+    "original_title": "Hybrid Model Leads Hyperspectral Classification on Three Benchmarks",
+    "url": "https://scienmag.com/hybrid-model-leads-hyperspectral-classification-on-three-benchmarks/",
+    "published_at": "2026-12-24T05:43:04+00:00",
+    "date_precision": "timestamp",
+    "discipline": "地球与气候",
+    "summary": [
+      "RPC-TMGR 结合局部纹理与区域图。论文比较的三套高光谱基准中，方法的总体准确率与 Kappa 居首，类别平均准确率在两套基准中居第二。",
+      "总体成绩会受大类样本影响。三个现有数据集的结果也受邻域与场景设定限制，适合与逐类误差一起读。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-25.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
   }
 ]

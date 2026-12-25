@@ -330,6 +330,19 @@
       "interface": "论文记载可远程控制防护外壳。全自动观测列为后续目标，外部研究者提交、运行和结果导出权限未知。",
       "feedback": "校准论文公开了夜间背景触发率和相机读出模式的差异。",
       "timing_evidence": "纳秒量级是相机采样参数。排队、单次观测与分析周转、接入工时及费用未知。"
+    },
+    {
+      "key": "seti-hcro-alpaca-ata-20261222",
+      "name": "Hat Creek ALPACA 与 Allen Telescope Array",
+      "record_kind": "official_facility_announcement",
+      "verified_at": "2026-12-25T07:14:15.831871+08:00",
+      "source_urls": [
+        "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/"
+      ],
+      "hardware": "ALPACA 是已独立运行的 138 单元宽场 L 波段阵列。台方展示了 2026 年 5 月调试期间用实际观测数据生成的银河盘中性氢图。",
+      "interface": "设施使用射电信号处理硬件和 GPU 成像。外部命令、数据导出及使用资格未知。",
+      "feedback": "由 ALPACA 检出短暂事件后交 ATA 缩小定位范围的联动仍在开发，台方未公布端到端触发实测结果。",
+      "timing_evidence": "排队、单次追测、分析周转、接入工时及费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

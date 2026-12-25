@@ -198,3 +198,15 @@ RomanXYZ II 在该试验区使用 78 次 G150 光栅曝光，总曝光约 5.8 �
 纳秒量级是相机采样参数。排队、单次观测与分析周转、接入工时及费用未知。
 
 [UC San Diego 项目页](https://panoseti.ucsd.edu/) · [仪器论文 §2](https://arxiv.org/html/2612.37050v1#S2)
+
+## Hat Creek ALPACA 与 Allen Telescope Array
+
+ALPACA 是已独立运行的 138 单元宽场 L 波段阵列。台方展示了 2026 年 5 月调试期间用实际观测数据生成的银河盘中性氢图。
+
+设施使用射电信号处理硬件和 GPU 成像。外部命令、数据导出及使用资格未知。
+
+由 ALPACA 检出短暂事件后交 ATA 缩小定位范围的联动仍在开发，台方未公布端到端触发实测结果。
+
+排队、单次追测、分析周转、接入工时及费用未知。
+
+[SETI Institute 公告（2026-12-22）](https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/)

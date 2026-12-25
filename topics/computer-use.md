@@ -132,3 +132,6 @@
 - [FX-Bio-1215 将生物信息学分析连接到执行记录](https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml) · [日报](../digests/ai4science/2026/2026-12-24.md)
 - [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
 - [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://arxiv.org/abs/2612.37049) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
+- [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
+- [MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)

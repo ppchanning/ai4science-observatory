@@ -358,3 +358,8 @@
 | [Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection](https://arxiv.org/abs/2612.37050) | Y. Popovych 等，波鸿鲁尔大学、UC San Diego、UC Berkeley、Harvard 等 | 2026-12-22 | arXiv 预印本 |
 | [Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates](https://arxiv.org/abs/2612.36802) | Hang Diao、Fan Zhang，浙江大学 | 2026-12-22 | arXiv 预印本 |
 | [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://arxiv.org/abs/2612.37049) | Jiahao Zeng 等，港科大（广州）、浙江大学、南方科技大学等 | 2026-12-22 | arXiv 预印本 |
+| [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) | A. Molaeinezhad 等，剑桥大学 | 2026-12-23 | arXiv 预印本 |
+| [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) | Sihan Xu 等，密歇根大学、LMMs-Lab 等 | 2026-12-23 | arXiv 预印本 |
+| [MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189) | Zihao Li 等，伊利诺伊大学厄巴纳－香槟分校 | 2026-12-23 | arXiv 预印本 |
+| [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](https://arxiv.org/abs/2612.39325) | Kashyap Manjusha、Murali Emani，伊利诺伊大学厄巴纳－香槟分校、阿贡国家实验室 | 2026-12-23 | arXiv 预印本 |
+| [Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4](https://arxiv.org/abs/2612.39211) | Yoshiaki Sato 等，日本国立天文台、SOKENDAI、UC Berkeley、NASA Marshall 等 | 2026-12-23 | arXiv 预印本（作者注记 JATIS 已接收） |

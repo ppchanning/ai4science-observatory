@@ -157,3 +157,6 @@
 
 - [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
 - [Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection](https://arxiv.org/abs/2612.37050) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-24.md)
+- [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
+- [Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4](https://arxiv.org/abs/2612.39211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
+- [Hat Creek ALPACA 与 Allen Telescope Array](https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/) · [设施证据](../resources/remote-labs.md#hat-creek-alpaca-与-allen-telescope-array)
