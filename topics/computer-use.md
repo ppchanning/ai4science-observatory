@@ -135,3 +135,6 @@
 - [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
 - [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
 - [MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
+- [How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](https://arxiv.org/abs/2612.40874) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)

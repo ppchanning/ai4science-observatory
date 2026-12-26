@@ -160,3 +160,7 @@
 - [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
 - [Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4](https://arxiv.org/abs/2612.39211) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-25.md)
 - [Hat Creek ALPACA 与 Allen Telescope Array](https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/) · [设施证据](../resources/remote-labs.md#hat-creek-alpaca-与-allen-telescope-array)
+- [How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](https://arxiv.org/abs/2612.40874) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](https://arxiv.org/abs/2612.40791) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)

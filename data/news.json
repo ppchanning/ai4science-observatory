@@ -14577,5 +14577,171 @@
       "digests/ai4science/2026/2026-12-25.md"
     ],
     "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261226-01",
+    "title": "双偏振雷达如何辅助区分雨雪相态",
+    "original_title": "安徽：紧盯相态判别难点 气象科技助力雨雪冰冻天气精准研判",
+    "url": "https://www.cma.gov.cn/2011xwzx/2011xqxkj/2011xkjdt/202612/t20261225_8211304.html",
+    "published_at": "2026-12-25T16:58:30+08:00",
+    "date_precision": "minute_or_second",
+    "discipline": "地球与气候",
+    "summary": [
+      "中国气象局报道安徽在 12 月 17 日夜间至 19 日的雨雪过程中，用水凝物分类辅助预报会商。分类器用模糊规则组合多项双偏振雷达观测，并结合地面站记录辨别融化层及混合相态。",
+      "流式拼接耗时不超过一秒是报道中的数据处理时间。案例描述一次业务应用，尚无逐场定量准确率或与独立地面真值的系统比较。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261226-02",
+    "title": "科研出版如何追溯生成式 AI 的使用",
+    "original_title": "AI嵌入文献检索、语言润色、审稿等科研流程——鼓励使用，也要明确边界（延伸阅读）",
+    "url": "https://finance.people.com.cn/n1/2026/1226/c1004-40858230.html",
+    "published_at": "2026-12-26T05:49:00+08:00",
+    "date_precision": "minute_or_second",
+    "discipline": "研究方法与治理",
+    "summary": [
+      "《人民日报》采访介绍科研出版规范如何分别处理文献发现、润色和同行评审中的生成式 AI 使用。文献条目须能追到原文，材料保密与学术判断仍由人负责。",
+      "材料为采访与规范讨论。各期刊对工具使用和披露的要求须从其原文核对。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261226-03",
+    "title": "数学研究中的构造、验证与解释",
+    "original_title": "“AI数学家”袭来，人类数学家何为（瞰前沿）",
+    "url": "https://finance.people.com.cn/n1/2026/1226/c1004-40858229.html",
+    "published_at": "2026-12-26T05:49:00+08:00",
+    "date_precision": "minute_or_second",
+    "discipline": "数学与计算",
+    "summary": [
+      "《人民日报》群访讨论 AI 如何协助早期计算及尝试数学构造，并把检验推导、选择研究问题和说明证明思路分成不同工作。",
+      "报道提供研究者访谈和实践例子，未比较数学系统的通用能力。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest"
+  },
+  {
+    "id": "AI4SCI-20261226-04",
+    "title": "巴黎污染制图区分模拟全图与实测站点",
+    "original_title": "Machine Learning Reconstructs Paris Pollution Fields From Sparse Sensors",
+    "url": "https://scienmag.com/machine-learning-reconstructs-paris-pollution-fields-from-sparse-sensors/",
+    "published_at": "2026-12-25T13:20:42Z",
+    "date_precision": "minute_or_second",
+    "discipline": "地球与气候",
+    "summary": [
+      "研究报道比较稀疏读数重建四类污染物空间场。按报道，扩散模型多次生成后平均，在模拟全图的结构相似度约为 0.727，VUNet 约为 0.685。测试改为留出的真实监测站后，卷积长短期记忆模型的相对误差最低。",
+      "真实监测每种污染物覆盖 9 至 28 站。模拟全图的相似度与实测站点误差是不同证据，未设站格点缺少同样的实测检验。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1038/s44407-026-00118-w"
+      }
+    ],
+    "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
+  },
+  {
+    "id": "AI4SCI-20261226-05",
+    "title": "坦桑尼亚土壤制图用地理块留出验证",
+    "original_title": "Silt Predictions Outperformed Other Soil Measures in Tanzanian Ward Study",
+    "url": "https://scienmag.com/silt-predictions-outperformed-other-soil-measures-in-tanzanian-ward-study/",
+    "published_at": "2026-12-25T20:53:01Z",
+    "date_precision": "minute_or_second",
+    "discipline": "地球与气候",
+    "summary": [
+      "据研究报道，随机森林利用卫星、地形和 64 个表层土样绘制七种土壤属性。在四折空间验证中，粉砂的平均决定系数为 0.652，有机碳为 0.273。",
+      "由样点重建的输入在各折仅使用训练区数据，减少空间泄漏。结果范围为单一行政辖区，地图可辅助安排补测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s44378-026-00423-6"
+      }
+    ],
+    "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
+  },
+  {
+    "id": "AI4SCI-20261226-06",
+    "title": "赖加德滑坡易发性研究比较空间验证",
+    "original_title": "Ensemble Neural Network Leads Landslide Mapping Tests in Raigad",
+    "url": "https://scienmag.com/ensemble-neural-network-leads-landslide-mapping-tests-in-raigad/",
+    "published_at": "2026-12-25T17:16:35Z",
+    "date_precision": "minute_or_second",
+    "discipline": "地球与气候",
+    "summary": [
+      "研究报道中的样本包括 2000 至 2024 年记录的 1,533 个滑坡点及等量对照点。级联集成在普通留出中 AUC 为 0.931，在五折空间块交叉验证中为 0.938，折间标准差 0.015。",
+      "模型比较针对本地样本和易发性制图。预报滑坡实际触发时间还需要连续观测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s44288-026-00869-9"
+      }
+    ],
+    "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
+  },
+  {
+    "id": "AI4SCI-20261226-07",
+    "title": "呼吸音分类把降噪与识别放在同一训练中",
+    "original_title": "Respiratory Sound Model Tops Two Benchmarks Under Controlled Tests",
+    "url": "https://scienmag.com/respiratory-sound-model-tops-two-benchmarks-under-controlled-tests/",
+    "published_at": "2026-12-25T16:10:11Z",
+    "date_precision": "minute_or_second",
+    "discipline": "生命与医学",
+    "summary": [
+      "据研究报道，MRAT 同时学习降噪与分类。在 ICBHI 2017 和 XMCH 2025 两套数据上，按灵敏度和特异度取平均得到的综合分分别为 64.73% 和 69.46%。",
+      "证据来自两套数据及受控噪声实验。跨医院、设备及自然噪声环境的表现仍需进一步验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1038/s44488-026-00037-5"
+      }
+    ],
+    "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
+  },
+  {
+    "id": "AI4SCI-20261226-08",
+    "title": "单药与联用共享模型的跨域验证",
+    "original_title": "A Shared Model Predicts Drug Responses, but Adaptation Remains Limited",
+    "url": "https://scienmag.com/a-shared-model-predicts-drug-responses-but-adaptation-remains-limited/",
+    "published_at": "2026-12-25T11:50:11Z",
+    "date_precision": "minute_or_second",
+    "discipline": "生命与医学",
+    "summary": [
+      "研究报道介绍用分子与细胞信息训练共享模型，覆盖单药剂量响应和联合用药预测，并比较数据域变动时的适配效果。",
+      "报道指出跨域收益有限。这里的证据来自数据集预测，实际疗效需要独立临床研究。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-26.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1186/s13321-026-01360-w"
+      }
+    ],
+    "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
   }
 ]

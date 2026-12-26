@@ -363,3 +363,8 @@
 | [MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189) | Zihao Li 等，伊利诺伊大学厄巴纳－香槟分校 | 2026-12-23 | arXiv 预印本 |
 | [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](https://arxiv.org/abs/2612.39325) | Kashyap Manjusha、Murali Emani，伊利诺伊大学厄巴纳－香槟分校、阿贡国家实验室 | 2026-12-23 | arXiv 预印本 |
 | [Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4](https://arxiv.org/abs/2612.39211) | Yoshiaki Sato 等，日本国立天文台、SOKENDAI、UC Berkeley、NASA Marshall 等 | 2026-12-23 | arXiv 预印本（作者注记 JATIS 已接收） |
+| [How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](https://arxiv.org/abs/2612.40874) | Masatoshi Hanai 等，东京大学、Toyota | 2026-12-24 | arXiv 预印本 |
+| [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](https://arxiv.org/abs/2612.40791) | Ren Iwayama 等，岐阜大学、AIST、J. A. Woollam 等 | 2026-12-24 | arXiv 预印本 |
+| [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) | Yusheng Chen 等，复旦大学 | 2026-12-22 | arXiv 预印本 |
+| [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) | Haocheng Wang 等，Shanghai Innovation Institute、香港中文大学、复旦大学等 | 2026-12-24 | arXiv 预印本 |
+| [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) | Yuxiao Cheng 等，DuplexOne 作者团队 | 2026-12-24 | arXiv 预印本 |
