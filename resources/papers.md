@@ -368,3 +368,8 @@
 | [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) | Yusheng Chen 等，复旦大学 | 2026-12-22 | arXiv 预印本 |
 | [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) | Haocheng Wang 等，Shanghai Innovation Institute、香港中文大学、复旦大学等 | 2026-12-24 | arXiv 预印本 |
 | [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) | Yuxiao Cheng 等，DuplexOne 作者团队 | 2026-12-24 | arXiv 预印本 |
+| [A modular framework for collaborative human-AI, multi-modal and multi-beamline synchrotron experiments](https://arxiv.org/abs/2509.22959) | Adam A. Corrao 等，Brookhaven NSLS-II 及合作者 | 2025-09-26 | arXiv 预印本 |
+| [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) | Ka Hung Chan 等，LBNL ALS 与 Cal Poly 等 | 2026-09-01 | 同行评议期刊论文 |
+| [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://arxiv.org/abs/2612.40685) | Francesco Amadori 等，INAF 与都灵大学等 | 2026-12-24 | arXiv 预印本 |
+| [PowderLine: a programmatic powder diffraction analysis application](https://arxiv.org/abs/2608.17009) | Adam A. Corrao 等，Brookhaven NSLS-II | 2026-08-17 | arXiv 预印本 |
+| [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) | Philippe Nadeau、Miguel Angel Rogel Garcia、Jonathan Kelly | 2026-12-21 | arXiv 预印本 |

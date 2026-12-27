@@ -210,3 +210,15 @@ ALPACA 是已独立运行的 138 单元宽场 L 波段阵列。台方展示了 2
 排队、单次追测、分析周转、接入工时及费用未知。
 
 [SETI Institute 公告（2026-12-22）](https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/)
+
+## Argonne APS 12-ID-B 远程操作
+
+APS 12-ID-B 实体 X 射线束线支持远程 SAXS/WAXS 与掠入射几何测量。外部团队需申请通用用户机时、准备并寄送样品。
+
+设施文档记载 SPEC 和 specGUI 控制、实验日远程指导及 Globus 或 APS FTP 数据获取。
+
+设施提供实时一维与二维数据查看。自动代理权限和接口覆盖范围未知。
+
+安全评估表须在实验日期前 7–10 天提交。排队、运行、分析、接入工时及费用未知。
+
+[远程流程](https://12idb.xray.aps.anl.gov/RemoteOp.html) · [实时查看器](https://12idb.xray.aps.anl.gov/RTDataViewer.html) · [束线配置](https://12idb.xray.aps.anl.gov/BLSetup.html)

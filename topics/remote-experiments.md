@@ -164,3 +164,7 @@
 - [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](https://arxiv.org/abs/2612.40791) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
 - [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
 - [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [A modular framework for collaborative human-AI, multi-modal and multi-beamline synchrotron experiments](https://arxiv.org/abs/2509.22959) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [Argonne APS 12-ID-B 远程操作](https://12idb.xray.aps.anl.gov/RemoteOp.html) · [设施证据](../resources/remote-labs.md#argonne-aps-12-id-b-远程操作)

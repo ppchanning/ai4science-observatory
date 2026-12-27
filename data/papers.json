@@ -6961,5 +6961,108 @@
     "fulltext_url": "https://arxiv.org/html/2612.40869v1",
     "verified_version": "v1",
     "version_date": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2509.22959",
+    "title": "A modular framework for collaborative human-AI, multi-modal and multi-beamline synchrotron experiments",
+    "team": "Adam A. Corrao 等，Brookhaven NSLS-II 及合作者",
+    "url": "https://arxiv.org/abs/2509.22959",
+    "first_published": "2025-09-26",
+    "type": "arXiv 预印本",
+    "verification": "原始正文相关方法与结果",
+    "verified_at": "2026-12-27T07:06:21.796495+08:00",
+    "evidence": "真实衍射结果经共享坐标和 Bluesky 队列决定两条束线的下一批测点。实测选点曾集中在边缘，团队切回网格。另在模拟相图上，每种策略从相同 49 点出发，各跑 10 次。用到 5% 测量预算时，自适应、几何和随机采样准确率分别为 98.9%、95.9% 和 96.6%。",
+    "limitations": "实测使用独立制备的两片薄膜。模拟相图准确率取决于参考相图和测量预算。迁移工时以及吸收谱直接改变后续采集的证据未报告。",
+    "read_first": "第 2.3 节与图 5 核对队列，再读第 2.6 节和图 11 的模拟设定。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2509.22959",
+    "fulltext_url": "https://arxiv.org/html/2509.22959v2",
+    "verified_version": "v2",
+    "version_date": "2025-10-02"
+  },
+  {
+    "id": "doi:10.1107/s1600577526007836",
+    "title": "Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky",
+    "team": "Ka Hung Chan 等，LBNL ALS 与 Cal Poly 等",
+    "url": "https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html",
+    "first_published": "2026-09-01",
+    "type": "同行评议期刊论文",
+    "verification": "原始正文相关方法与结果",
+    "verified_at": "2026-12-27T07:06:21.796495+08:00",
+    "evidence": "Osprey 编排扫描，用户确认参数，Bluesky 操作真实束线。作者在 0.25°–0.55° 记录 31 个角度点。另一个多吸收边案例中，人工和辅助准备约需 4 分钟和 1 分钟，物理采集用时相同。",
+    "limitations": "准备时间只来自一个案例。读数分析和用户追问有记录，真实束线的自动重测与跨束线接入工时缺乏量化证据。",
+    "read_first": "第 4.2–4.3 节。沿用户审批、采集与分析查看每一项输出。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.1107/s1600577526007836",
+    "fulltext_url": "https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html"
+  },
+  {
+    "id": "arxiv:2612.40685",
+    "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+    "team": "Francesco Amadori 等，INAF 与都灵大学等",
+    "url": "https://arxiv.org/abs/2612.40685",
+    "first_published": "2026-12-24",
+    "type": "arXiv 预印本",
+    "verification": "原始正文相关方法与结果",
+    "verified_at": "2026-12-27T07:06:21.796495+08:00",
+    "evidence": "GUIBRUSHR 将 WASP-77Ab 已取得的 IGRINS 和 NIRSpec 观测接入分开或联合的大气反演。作者表 4 的一组高分辨率碳氧比对照为 0.63 ± 0.06 与 0.57 ± 0.06，两组估计区间重叠。",
+    "limitations": "针对一颗行星验证。论文展示研究人员操作分析界面，证据覆盖已有观测的处理及参数反演。",
+    "read_first": "第 2 节和第 8.3 节表 4。核对数据归约、模型和不确定度。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.40685",
+    "fulltext_url": "https://arxiv.org/html/2612.40685v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2608.17009",
+    "title": "PowderLine: a programmatic powder diffraction analysis application",
+    "team": "Adam A. Corrao 等，Brookhaven NSLS-II",
+    "url": "https://arxiv.org/abs/2608.17009",
+    "first_published": "2026-08-17",
+    "type": "arXiv 预印本",
+    "verification": "原始正文相关方法与结果",
+    "verified_at": "2026-12-27T07:06:21.796495+08:00",
+    "evidence": "PowderLine 用带版本的 JSON 保存样品、仪器与拟合参数，再交给精修引擎。既有电池正极衍射数据的双相拟合给出加权图样残差 Rwp = 8.46%。",
+    "limitations": "该残差描述单个示例对观测图样的拟合程度。相比例的独立真值、GUI 对照和第二引擎迁移工时均未知。",
+    "read_first": "图 2 查看接口，再在第 3 节和图 3 核对拟合输出。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2608.17009",
+    "fulltext_url": "https://arxiv.org/html/2608.17009v2",
+    "verified_version": "v2",
+    "version_date": "2026-08-19"
+  },
+  {
+    "id": "arxiv:2612.35689",
+    "title": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+    "team": "Philippe Nadeau、Miguel Angel Rogel Garcia、Jonathan Kelly",
+    "url": "https://arxiv.org/abs/2612.35689",
+    "first_published": "2026-12-21",
+    "type": "arXiv 预印本",
+    "verification": "原始正文相关方法与结果",
+    "verified_at": "2026-12-27T07:06:21.796495+08:00",
+    "evidence": "作者用实时关节与腕部传感器数据估计负载和漂移。在 Franka FR3 配 Axia 的三物体实验中，完整方法的质量误差为 5.7 ± 1.2%，改用直接计算与差分时为 32.3 ± 3.2%。FT300 配置下，完整方法为 56.0 ± 1.8%。",
+    "limitations": "硬件动作轨迹预先设定。负载估计依赖传感器及机器人配置，跨设备接入工时未知。",
+    "read_first": "第 IV 节图 3 与表 I。对照传感器差别、算法消融与实测设置。",
+    "appearances": [
+      "digests/scientific-computer-use/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.35689",
+    "fulltext_url": "https://arxiv.org/html/2612.35689v2",
+    "verified_version": "v2",
+    "version_date": "2026-12-23"
   }
 ]

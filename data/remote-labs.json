@@ -343,6 +343,21 @@
       "interface": "设施使用射电信号处理硬件和 GPU 成像。外部命令、数据导出及使用资格未知。",
       "feedback": "由 ALPACA 检出短暂事件后交 ATA 缩小定位范围的联动仍在开发，台方未公布端到端触发实测结果。",
       "timing_evidence": "排队、单次追测、分析周转、接入工时及费用未知。"
+    },
+    {
+      "key": "argonne-aps-12-id-b-remote",
+      "name": "Argonne APS 12-ID-B 远程操作",
+      "record_kind": "official_facility_documentation",
+      "verified_at": "2026-12-27T07:06:21.796495+08:00",
+      "source_urls": [
+        "https://12idb.xray.aps.anl.gov/RemoteOp.html",
+        "https://12idb.xray.aps.anl.gov/RTDataViewer.html",
+        "https://12idb.xray.aps.anl.gov/BLSetup.html"
+      ],
+      "hardware": "APS 12-ID-B 实体 X 射线束线支持远程 SAXS/WAXS 与掠入射几何测量。外部团队需申请通用用户机时、准备并寄送样品。",
+      "interface": "设施文档记载 SPEC 和 specGUI 控制、实验日远程指导及 Globus 或 APS FTP 数据获取。",
+      "feedback": "设施提供实时一维与二维数据查看。自动代理权限和接口覆盖范围未知。",
+      "timing_evidence": "安全评估表须在实验日期前 7–10 天提交。排队、运行、分析、接入工时及费用未知。"
     }
   ],
   "unknown_policy": "Missing and null are unknown, never zero/free/permitted."

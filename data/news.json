@@ -14743,5 +14743,92 @@
       }
     ],
     "source_verification": "报道入口已核对，期刊正文入口此次返回 503"
+  },
+  {
+    "id": "AI4SCI-20261227-01",
+    "title": "BenchSage 如何检查自动生成的科研题目",
+    "original_title": "BenchSage 从1167套评测的论文和代码中提取出题方法，改善自动生成的科学任务评分",
+    "url": "https://arxiv.org/abs/2612.40707",
+    "published_at": "2026-12-26",
+    "date_precision": "day",
+    "discipline": "跨学科科研方法",
+    "summary": [
+      "研究者从既有评测提炼出题和评分方法，并用多种答卷测试自动生成的评分器。在 20 道科学任务的对照中，四角色构题流程接入技能库后，由模型审计员判断的结果有效性从 36.1% 升至 67.9%。",
+      "研究检查的是评分器能否辨别不同质量的答卷。数据清洗、输出文件和结论与数据的一致性需要分别检验。上述百分比适用于论文的审计设置。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "预印本题录及相应结果已核对；报道日期按期次记录",
+    "related_sources": [
+      {
+        "url": "https://appliedmodels.cn/days/2026-12-26/?tab=opinions"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20261227-02",
+    "title": "AIRBench 发现论文改写改变部分模型评审分数",
+    "original_title": "AIRBench 让五款模型分别审阅同一论文的三个版本，夸大结果的改写稿获得了更高的贡献分",
+    "url": "https://arxiv.org/abs/2612.41229",
+    "published_at": "2026-12-26",
+    "date_precision": "day",
+    "discipline": "跨学科科研方法",
+    "summary": [
+      "研究将 117 篇 ICLR 2022 论文的原稿、表达润色稿和改动证据陈述的稿件交给 5 款模型分别盲评，得到 1,755 次评审。第三种稿件较润色稿的平均贡献分高 0.099 分，表达分低 0.085 分。",
+      "这一比较的总分平均差为 0.116，区间为 −0.007 至 0.239。结果适用于所选论文和模型，可用来检查分项评分理由是否能定位到实验与数据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "预印本题录及相应结果已核对；报道日期按期次记录",
+    "related_sources": [
+      {
+        "url": "https://appliedmodels.cn/days/2026-12-26/?tab=opinions"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20261227-03",
+    "title": "袁新意谈 AI 参与证明后的数学评价",
+    "original_title": "“数学实现了大发展，但数学家的处境变糟了”",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34786225",
+    "published_at": "2026-12-26T09:05:59.102+08:00",
+    "date_precision": "second",
+    "discipline": "数学",
+    "summary": [
+      "澎湃新闻采访袁新意，讨论机器参与证明后，提出问题、解释证明和评价原创贡献各自需要哪些工作。采访也引用席南华对人工审核难以解释的推导所需精力的观察。",
+      "访谈给出研究者的判断和数学评价建议。读者可用它讨论应如何记录贡献，证据范围为采访。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "采访原页及上游核验"
+  },
+  {
+    "id": "AI4SCI-20261227-04",
+    "title": "RSIBench 用留出任务检验智能体框架改动",
+    "original_title": "RSIBench 让 Agent 根据运行记录修改自己的框架，Claude Opus 5 在留出任务上提高8.33分",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "published_at": "2026-12-26",
+    "date_precision": "day",
+    "discipline": "跨学科科研方法",
+    "summary": [
+      "作者用 4 个领域的 100 项任务评测 7 款模型。在其中 50 项留出任务上，Claude Opus 5 改动框架后的总体得分提高 8.33 个百分点。GPT-5.5 在单独的科学留出分项从 11.11 降至 2.78。",
+      "各模型与领域的组合是一次搜索轨迹的结果。读分子描述符分类案例时，可分别检查表格格式、样本和标签的对应关系，以及未见任务上的得分。"
+    ],
+    "appearances": [
+      "digests/ai4science/2026/2026-12-27.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "预印本题录及相应结果已核对；报道日期按期次记录",
+    "related_sources": [
+      {
+        "url": "https://appliedmodels.cn/days/2026-12-26/?tab=opinions"
+      }
+    ]
   }
 ]

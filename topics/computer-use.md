@@ -138,3 +138,6 @@
 - [How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](https://arxiv.org/abs/2612.40874) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
 - [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
 - [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-26.md)
+- [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://arxiv.org/abs/2612.40685) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [PowderLine: a programmatic powder diffraction analysis application](https://arxiv.org/abs/2608.17009) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
