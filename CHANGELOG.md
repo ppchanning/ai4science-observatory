@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-28** — Added [6 news items](digests/ai4science/2026/2026-12-28.md) in one issue. See how a materials line measures daily throughput and how three AI text detectors score the same manuscript.
+
 - **2026-12-27** — Added [4 news items](digests/ai4science/2026/2026-12-27.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-27.md) across two new issues, plus [1 facility evidence record](resources/remote-labs.md#argonne-aps-12-id-b-远程操作). See how research tasks are graded and how diffraction readings guide the next measurements at two beamlines.
 
 - **2026-12-26** — Added [8 news items](digests/ai4science/2026/2026-12-26.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-26.md) across two new issues. Compare pollution maps against held-out sensors and follow the evidence from screen actions to laboratory measurements.

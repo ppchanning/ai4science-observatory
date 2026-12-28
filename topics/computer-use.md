@@ -141,3 +141,4 @@
 - [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://arxiv.org/abs/2612.40685) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [PowderLine: a programmatic powder diffraction analysis application](https://arxiv.org/abs/2608.17009) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [中国科大学者介绍校内模型资源的科研用法](https://www.hunantoday.cn/news/xhn/202612/34625288.html) · [日报](../digests/ai4science/2026/2026-12-28.md)

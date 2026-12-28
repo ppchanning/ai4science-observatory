@@ -325,3 +325,4 @@
 - [RSIBench 用留出任务检验智能体框架改动](https://arxiv.org/abs/2612.41450) · [日报](../digests/ai4science/2026/2026-12-27.md)
 - [A modular framework for collaborative human-AI, multi-modal and multi-beamline synchrotron experiments](https://arxiv.org/abs/2509.22959) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [百洋医药与华为云公布面向药械研发的平台](https://www.stdaily.com/web/gdxw/2026-12/27/content_636706.html) · [日报](../digests/ai4science/2026/2026-12-28.md)

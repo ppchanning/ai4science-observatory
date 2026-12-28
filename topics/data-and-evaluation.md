@@ -365,3 +365,7 @@
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://arxiv.org/abs/2612.40685) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [PowderLine: a programmatic powder diffraction analysis application](https://arxiv.org/abs/2608.17009) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
+- [合肥材料实验线把制样、表征和配方建议接入同一流程](https://www.stdaily.com/web/gdxw/2026-12/27/content_636754.html) · [日报](../digests/ai4science/2026/2026-12-28.md)
+- [韩联社采访讨论科研团队使用外部模型的数据边界](https://www.yna.co.kr/amp/view/AKR20261224165100017) · [日报](../digests/ai4science/2026/2026-12-28.md)
+- [OpenAI 发布新一批数学手稿及 Lean 形式化材料](https://github.com/openai/math/pull/11) · [日报](../digests/ai4science/2026/2026-12-28.md)
+- [同一稿件在三家 AI 文本检测平台的得分有何差异](https://www.thepaper.cn/newsDetail_forward_34795804) · [日报](../digests/ai4science/2026/2026-12-28.md)
