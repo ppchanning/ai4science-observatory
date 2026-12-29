@@ -168,3 +168,4 @@
 - [Orchestrating agentic systems at ALS beamline 5.3.1 with Osprey and Bluesky](https://journals.iucr.org/s/issues/2026/05/00/soo5005/index.html) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [Argonne APS 12-ID-B 远程操作](https://12idb.xray.aps.anl.gov/RemoteOp.html) · [设施证据](../resources/remote-labs.md#argonne-aps-12-id-b-远程操作)
+- [加速器在线强化学习用于抑制电子束横向振荡](https://scienmag.com/online-ai-damped-accelerator-beam-oscillations-in-under-three-microseconds/) · [日报](../digests/ai4science/2026/2026-12-29.md)

@@ -142,3 +142,4 @@
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](https://arxiv.org/abs/2612.40685) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [PowderLine: a programmatic powder diffraction analysis application](https://arxiv.org/abs/2608.17009) · [阅读笔记](../digests/scientific-computer-use/2026/2026-12-27.md)
 - [中国科大学者介绍校内模型资源的科研用法](https://www.hunantoday.cn/news/xhn/202612/34625288.html) · [日报](../digests/ai4science/2026/2026-12-28.md)
+- [加速器在线强化学习用于抑制电子束横向振荡](https://scienmag.com/online-ai-damped-accelerator-beam-oscillations-in-under-three-microseconds/) · [日报](../digests/ai4science/2026/2026-12-29.md)
