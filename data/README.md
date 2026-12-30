@@ -16,8 +16,8 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 | [catalogs/conference-candidates.csv](catalogs/conference-candidates.csv) | AI4Sci主会候选，902 条 |
 | [catalogs/reading-candidates.csv](catalogs/reading-candidates.csv) | 可follow论文库，1197 条 |
 | [industry/jobs.csv](industry/jobs.csv) | 岗位归档，60 条 |
-| [industry/startups.csv](industry/startups.csv) | 公司主表，55 条 |
-| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，71 条 |
+| [industry/startups.csv](industry/startups.csv) | 公司主表，57 条 |
+| [industry/funding-events.csv](industry/funding-events.csv) | 融资事件，74 条 |
 | [industry/research-programs.csv](industry/research-programs.csv) | 机构项目总表，18 条 |
 | [industry/public-company-initiatives.csv](industry/public-company-initiatives.csv) | 核心20家公司，20 条 |
 
@@ -172,3 +172,7 @@ UTF-8 JSON / CSV。空值表示未知，不能解释为零、免费或已获许�
 ### 2026-12-29 融资资料
 
 收录 [原子流融资](https://news.pedaily.cn/202612/573754.shtml) 和 [淇嘉科技 Pre-A 轮](https://www.vbdata.cn/1519111017)，共 2 家公司、2 笔融资披露。超千万元人民币为原子流披露的下限，字母轮次未知；数千万元人民币为淇嘉科技披露的约数。两笔实际交割日均未知。这两笔披露也收录于同日科学日报。
+
+### 2026-12-30 融资资料
+
+收录 [麦麦科技 A 轮](https://finance.eastmoney.com/a/202612293966605280.html) 和 [格物智研种子轮与天使轮](https://m.chinaventure.com.cn/news/113-20261228-394653.html)，共 2 家公司、3 笔融资。麦麦科技公开披露本轮人民币 2.4 亿元，同一事件进入当日科学日报。格物智研两轮同次披露，各为人民币数千万元。三笔实际交割日均未知。

@@ -329,3 +329,6 @@
 - [原子流披露化学数据及研发工具融资](https://news.pedaily.cn/202612/573754.shtml) · [日报](../digests/ai4science/2026/2026-12-29.md)
 - [预印本观察模型辅助研究中的统计方法趋同](https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/) · [日报](../digests/ai4science/2026/2026-12-29.md)
 - [研究观点提出用智能体协调社区水文补测](https://scienmag.com/ai-could-help-communities-target-crowdsourced-water-monitoring/) · [日报](../digests/ai4science/2026/2026-12-29.md)
+
+- [把水稻发育图谱接入育种知识库](https://news.sciencenet.cn/htmlnews/2026/12/577063.shtm) · [科学日报](../digests/ai4science/2026/2026-12-30.md)
+- [稻田取样中的专家经验如何进入模型提示](https://www.brightsurf.com/news/8Y4GQWDL/what-rice-breeders-see-in-the-field-that-ai-misses.html) · [科学日报](../digests/ai4science/2026/2026-12-30.md)

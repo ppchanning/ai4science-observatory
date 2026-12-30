@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-30** — Added [10 news items](digests/ai4science/2026/2026-12-30.md) in one issue and logged [2 companies and 3 funding rounds](data/README.md#2026-12-30-融资资料). Follow rice breeders’ field observations and see how pollution maps fare at unseen stations.
+
 - **2026-12-29** — Added [9 news items](digests/ai4science/2026/2026-12-29.md) in one issue and logged [2 companies and their 2 funding disclosures](data/README.md#2026-12-29-融资资料). See ICML’s disclosure policy and how a preprint studies convergence in statistical methods.
 
 - **2026-12-28** — Added [6 news items](digests/ai4science/2026/2026-12-28.md) in one issue. See how a materials line measures daily throughput and how three AI text detectors score the same manuscript.
