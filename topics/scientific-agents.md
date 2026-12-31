@@ -332,3 +332,6 @@
 
 - [把水稻发育图谱接入育种知识库](https://news.sciencenet.cn/htmlnews/2026/12/577063.shtm) · [科学日报](../digests/ai4science/2026/2026-12-30.md)
 - [稻田取样中的专家经验如何进入模型提示](https://www.brightsurf.com/news/8Y4GQWDL/what-rice-breeders-see-in-the-field-that-ai-misses.html) · [科学日报](../digests/ai4science/2026/2026-12-30.md)
+
+- [怀柔论坛展示科学数据、评测与实验工具的分工](https://finance.people.com.cn/n1/2026/1230/c1004-40860586.html) · [科学日报](../digests/ai4science/2026/2026-12-31.md)
+- [具身显微系统从图像反馈决定下一步拍摄](https://scienmag.com/microscope-ai-achieves-94-83-task-success-across-six-categories/) · [科学日报](../digests/ai4science/2026/2026-12-31.md)
