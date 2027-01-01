@@ -24,13 +24,13 @@ The collection brings together science news digests, paper reading notes, topica
 ## Updates
 
 <!-- updates-daily:start -->
+- **2027-01-01** — Added [one science digest with 10 new items](digests/ai4science/2027/2027-01-01.md). See how a farm-vision review tests whether scores generalize across studies and how battery models balance physical consistency and prediction error.
 - **2026-12-31** — Added [one science digest with 10 new items](digests/ai4science/2026/2026-12-31.md). See how solar radio bursts are detected and how microscope images guide the next acquisition.
 - **2026-12-30** — Added [10 news items](digests/ai4science/2026/2026-12-30.md) in one issue and logged [2 companies and 3 funding rounds](data/README.md#2026-12-30-融资资料). Follow rice breeders’ field observations and see how pollution maps fare at unseen stations.
 - **2026-12-29** — Added [9 news items](digests/ai4science/2026/2026-12-29.md) in one issue and logged [2 companies and their 2 funding disclosures](data/README.md#2026-12-29-融资资料). See ICML’s disclosure policy and how a preprint studies convergence in statistical methods.
 - **2026-12-28** — Added [6 news items](digests/ai4science/2026/2026-12-28.md) in one issue. See how a materials line measures daily throughput and how three AI text detectors score the same manuscript.
 - **2026-12-27** — Added [4 news items](digests/ai4science/2026/2026-12-27.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-27.md) across two new issues, plus [1 facility evidence record](resources/remote-labs.md#argonne-aps-12-id-b-远程操作). See how research tasks are graded and how diffraction readings guide the next measurements at two beamlines.
 - **2026-12-26** — Added [8 news items](digests/ai4science/2026/2026-12-26.md) and [5 reading entries](digests/scientific-computer-use/2026/2026-12-26.md) across two new issues. Compare pollution maps against held-out sensors and follow the evidence from screen actions to laboratory measurements.
-- **2026-12-25** — Added [10 news items](digests/ai4science/2026/2026-12-25.md), [5 reading entries](digests/scientific-computer-use/2026/2026-12-25.md) and [1 facility evidence record](resources/remote-labs.md#hat-creek-alpaca-与-allen-telescope-array) across two new issues. Updated [1 catalog citation](data/README.md#2026-12-25-书目元数据). Includes an astronomy data pipeline and a wide-field radio array.
 <!-- updates-daily:end -->
 
 Last 7 days here; [full update history](CHANGELOG.md). Earlier entries follow material dates, backfilled on **2026-10-10**, when this repository launched.
@@ -69,7 +69,7 @@ Find this skill on [Agent Skill Hub](https://agentskillhub.dev/u/ppchanning/sk/a
 
 | What you want to do | Where to start | What you get |
 | --- | --- | --- |
-| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2026/2026-12-31.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
+| Catch up on recent developments | [Latest AI4Science digest](digests/ai4science/2027/2027-01-01.md) | Event context, the connection between AI and the scientific problem, original sources, and evidence limitations |
 | Understand how agents participate in scientific work | [Latest scientific-agent reading notes](digests/scientific-computer-use/2026/2026-12-27.md) | Reading entry points for scientific software, computational workflows, instrument operation, and remote experiments |
 | Build a reading path around a question | [Topic map](topics/README.md) · [Paper catalog](resources/papers.md) | Papers connected by methods and settings, with original sources for checking claims |
 | Build your own information feed | [Source directory](resources/sources.md) | Institutions, journals, projects, and specialist media, with collection methods and historical verification information |
@@ -137,9 +137,9 @@ Paper tables may overlap; their row counts cannot be added to obtain a unique pa
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-As of **2026-12-31**: **95 science digests · 829 deduplicated news events · 85 scientific-agent reading issues · 365 bibliography entries · 180 sources · 11 CSV datasets**.
+As of **2027-01-01**: **96 science digests · 839 deduplicated news events · 85 scientific-agent reading issues · 365 bibliography entries · 180 sources · 11 CSV datasets**.
 
-News archives cover 2026-09-22 through 2026-12-31; reading issues cover 2026-09-28 through 2026-12-27. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
+News archives cover 2026-09-22 through 2027-01-01; reading issues cover 2026-09-28 through 2026-12-27. There may be gaps within these date ranges. New and revised material is archived by date, with current entry points, topic indexes, and structured data maintained together.
 <!-- collection-stats:end -->
 
 ## How to use this repository

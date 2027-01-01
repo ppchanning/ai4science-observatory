@@ -15619,5 +15619,235 @@
         "url": "https://kandian.sina.cn/article_5044281310_12ca99fde02002mpco.html?from=science"
       }
     ]
+  },
+  {
+    "id": "AI4SCI-20270101-01",
+    "title": "强化学习为超导薄膜筛选缺陷布局",
+    "original_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "published_at": "2026-12-31",
+    "date_precision": "day",
+    "discipline": "材料、物理、能源工程",
+    "summary": [
+      "MIT 团队以模拟薄膜的临界电流密度为反馈，用强化学习搜索缺陷的密度与空间分布，并用替代模型加速试算。MIT News 报道，优选设计的模拟临界电流密度约为随机配置的 15 倍，较无缺陷薄膜高近 50%。",
+      "两组增益对应不同基线。研究提供了可制样检验的候选布局，真实磁场、加工和长期运行下的效果仍需实测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1016/j.newton.2026.100788"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-02",
+    "title": "农业视觉综述按整项研究留出检验分数可迁移性",
+    "original_title": "Agricultural AI Scores Fail to Predict Performance in Unseen Studies",
+    "url": "https://scienmag.com/agricultural-ai-scores-fail-to-predict-performance-in-unseen-studies/",
+    "published_at": "2026-12-31T06:52:06+00:00",
+    "date_precision": "second",
+    "discipline": "农业科学、科研方法",
+    "summary": [
+      "Kalimu 等汇总 173 项同行评审研究的 666 条性能观测。准确率和 F1 的中位数分别为 93.6% 与 89.3%，但按整项研究留出的分数预测中，几种规格的样本外 R² 均为负。",
+      "这项分析检验能否用已有论文预测另一篇论文的分数。它给农业视觉读者提供了核查数据划分的理由，具体模型能否适应另一家农场或另一个季节仍需现场验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.3389/frai.2026.1992634"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-03",
+    "title": "从组成估算钛酸钡陶瓷的介电常数",
+    "original_title": "Machine Learning Predicts Dielectric Performance in Barium Titanate Ceramics",
+    "url": "https://scienmag.com/machine-learning-predicts-dielectric-performance-in-barium-titanate-ceramics/",
+    "published_at": "2026-12-31T13:22:19+00:00",
+    "date_precision": "second",
+    "discipline": "材料、电子器件",
+    "summary": [
+      "研究人员汇集文献中的固相法块体陶瓷数据，根据晶格 A 位和 B 位编码元素组成。所选极端随机树在重复十折交叉验证中的平均 R² 为 0.840。",
+      "训练库之外的两类材料体系共提供 10 个测试点，其中两个低掺杂点的相对误差超过 20%。若用来筛选制样顺序，应核对掺杂范围、制备方法与测量温度。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s10853-026-14046-3"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-04",
+    "title": "电池寿命模型分别检查物理规则和预测误差",
+    "original_title": "Physics-Informed Battery Model Cut Rule Violations Without Clear Accuracy Gains",
+    "url": "https://scienmag.com/physics-informed-battery-model-cut-rule-violations-without-clear-accuracy-gains/",
+    "published_at": "2026-12-31T01:34:21+00:00",
+    "date_precision": "second",
+    "discipline": "能源工程、材料",
+    "summary": [
+      "在 14 只实验电芯的逐只留出测试中，加入软单调约束后，预测违反至少一项规则的比例由 0.84 降到 0.54。剩余寿命平均绝对误差由 17.60 变为 17.03 个循环，精度差异的证据有限。",
+      "严格约束把所选规则的违规率降至零，误差上升到 21.04 个循环。读数对应容量首次降至初始值 80% 的寿命定义，换电芯或工况需复查规则与误差。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s11581-026-07702-w"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-05",
+    "title": "多脑区拉曼光谱分类的独立测试涉及两只小鼠",
+    "original_title": "Multi-Region Raman Model Classified Brain Spectra From Unseen Mice",
+    "url": "https://scienmag.com/multi-region-raman-model-classified-brain-spectra-from-unseen-mice/",
+    "published_at": "2026-12-31T19:42:25+00:00",
+    "date_precision": "second",
+    "discipline": "神经科学、科研仪器",
+    "summary": [
+      "研究将皮层、海马和丘脑的拉曼光谱融合。跨动物和基底的评估中，作者报告五次运行的多脑区光谱分类平均准确率为 99.5%，三种单脑区结果平均为 79.0%。",
+      "严格测试涉及一只模型鼠和一只对照鼠，准确率按光谱计。特征归因提供可追查的谱段线索，仍需更多独立动物和实验核查。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0364907"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-06",
+    "title": "伊拉克安巴尔省干旱易感性研究用独立位置验证",
+    "original_title": "Optimized Models Improve Drought Susceptibility Estimates in Iraq Study",
+    "url": "https://scienmag.com/optimized-models-improve-drought-susceptibility-estimates-in-iraq-study/",
+    "published_at": "2026-12-31T17:23:52+00:00",
+    "date_precision": "second",
+    "discipline": "地球与气候、环境工程",
+    "summary": [
+      "研究用卫星、降水和地形等输入估计相对干旱易感性。500 个地点中留出 126 个作独立检验。空间分块交叉验证中，调参模型与基线的均方根误差分别为 0.1955 和 0.2065。",
+      "独立地点上的 AUC 点估计有差异，经多重比较校正后证据仍有限。输出描述当地空间差异，不能据此判定某日是否发生干旱。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.3389/fenvs.2026.2033058"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-07",
+    "title": "夜间道路观测如何用于预测下一条记录的结冰状态",
+    "original_title": "Transformer predicts highway icing from nighttime road weather observations",
+    "url": "https://scienmag.com/transformer-predicts-highway-icing-from-nighttime-road-weather-observations/",
+    "published_at": "2026-12-31T04:03:40+00:00",
+    "date_precision": "second",
+    "discipline": "环境工程、地球与气候",
+    "summary": [
+      "研究用德马高速走廊 2024 年 11 月 13—16 日的 32,345 条夜间观测建立时序预测，按时间分段后独立构造窗口。Transformer 连用 32 条记录预测第 33 条的结冰状态，五次运行平均 F1 为 0.9575，平均虚警率为 0.1200。",
+      "采样间隔有波动与中断。评测对应下一次记录，实际预警所需的固定提前量及其他冬季天气仍需单独验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s10489-026-07614-2"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-08",
+    "title": "射流曝气效率估计同时检查高效率端的区间覆盖",
+    "original_title": "Machine Learning Models Predict Oxygen Transfer in Solid Jet Aerators",
+    "url": "https://scienmag.com/machine-learning-models-predict-oxygen-transfer-in-solid-jet-aerators/",
+    "published_at": "2026-12-31T05:23:15+00:00",
+    "date_precision": "second",
+    "discipline": "环境工程、流体科学",
+    "summary": [
+      "研究用既有 320 组实验记录比较回归模型，沿用 240 组训练和 80 组测试。堆叠集成在测试集上 R² 为 0.9971，均方根误差约为每千瓦时 0.34 千克氧。",
+      "它与自然梯度提升之间的差异证据有限。集成预测区间低于标称 95% 的覆盖，在高效率端更明显，现场适用性仍需实测。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s00521-026-12724-6"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-09",
+    "title": "前瞻性诊断 AI 综述核查临床使用细节",
+    "original_title": "Fewer Than Half of Studies Report Diagnostic AI’s Clinical-Use Details",
+    "url": "https://scienmag.com/fewer-than-half-of-studies-report-diagnostic-ais-clinical-use-details/",
+    "published_at": "2026-12-31T07:15:55+00:00",
+    "date_precision": "second",
+    "discipline": "生命医药、科研方法",
+    "summary": [
+      "综述纳入 303 项前瞻性研究，其中 166 项有开放全文。72 项开放全文研究（43%）报告了七类临床使用细节中的至少一类。",
+      "该比例衡量公开论文中能看到的信息。阅读具体试验时，可核查阈值如何改变流程、人员如何复核，以及系统失效后由谁接手。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.3389/fpubh.2026.2021269"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270101-10",
+    "title": "专利系列回测与 TRPA1 活性测定提供两类证据",
+    "original_title": "Patent Trained Model Recreates Drug Designs and Finds TRPA1 Inhibitors",
+    "url": "https://scienmag.com/patent-trained-model-recreates-drug-designs-and-finds-trpa1-inhibitors/",
+    "published_at": "2026-12-31T07:51:22+00:00",
+    "date_precision": "second",
+    "discipline": "化学、生命医药",
+    "summary": [
+      "研究用 19 件训练截止后公开的专利测试分子系列找回。团队随后将一部分计算候选交由研究人员筛选，并报告在针对 TRPA1 的体外测定中观察到活性。",
+      "回测衡量模型能否找回已公开的系列成员，体外结果支持继续研究选定候选。临床效果及安全性仍未由这两项测试建立。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-01.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1002/advs.79551"
+      }
+    ]
   }
 ]
