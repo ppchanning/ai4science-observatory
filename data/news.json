@@ -15849,5 +15849,210 @@
         "url": "https://doi.org/10.1002/advs.79551"
       }
     ]
+  },
+  {
+    "id": "AI4SCI-20270102-01",
+    "title": "留出整种胺，重新检验海水淡化溶剂排名",
+    "original_title": "Machine Learning Ranks Amine Solvents for Thermal-Swing Desalination",
+    "url": "https://scienmag.com/machine-learning-ranks-amine-solvents-for-thermal-swing-desalination/",
+    "published_at": "2027-01-01T15:30:00+00:00",
+    "date_precision": "second",
+    "discipline": "化学工程、水处理",
+    "summary": [
+      "研究用 IUPAC–NIST 的互溶度观测分别建模水进入胺和胺残留在水中的量，再用两项预测给 38 种有配对数据的候选排序。报道中，水进入胺的模型按观测行拆分得到 R² 0.978，逐一整组留出 45 种胺时降至 0.630。",
+      "逐行拆分可能让同一种胺的不同温度观测同时进入训练与测试。留出整种胺更贴近筛选新分子的用途，候选仍需用实际盐水检验水回收、溶剂残留和循环表现。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读"
+  },
+  {
+    "id": "AI4SCI-20270102-02",
+    "title": "油田工程评论把模型检查接到现场判断",
+    "original_title": "Data Science, Analytics, and Artificial Intelligence",
+    "url": "https://jpt.spe.org/data-science-analytics-and-artificial-intelligence-2027",
+    "published_at": "2027-01-01",
+    "date_precision": "day",
+    "discipline": "能源工程、传感器",
+    "summary": [
+      "SPE 的 JPT 评论把钻井数据汇总、符号回归和井下传感器故障检测作为不同类型的证据。作者举例，重复运行能暴露多井汇总中的漏项。所引传感器案例用五支工具训练、在第六支上检验，报告平均 F1 为 0.93。",
+      "这是工程综述性评论，案例分属不同问题。阅读时可以沿着原文引用分别核查漏项、留出设备和作业审批，也可据此区分模型得分与干预后的生产变化。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读"
+  },
+  {
+    "id": "AI4SCI-20270102-03",
+    "title": "视觉皮层编码模型给同名工具区挑对照刺激",
+    "original_title": "Brain Models Reveal Different Tuning in Visual Cortex Regions",
+    "url": "https://scienmag.com/brain-models-reveal-different-tuning-in-visual-cortex-regions/",
+    "published_at": "2027-01-01T03:09:53+00:00",
+    "date_precision": "second",
+    "discipline": "视觉认知、神经科学",
+    "summary": [
+      "团队在三名参与者身上密集采集功能磁共振数据，用 ResNet-50 特征与岭回归预测不同视觉区的响应。两个工具区各自得分最高的 2,500 张图库图像中，可见工具占比分别为 95.3% 和 73.2%。",
+      "图库排序来自模型推断。对一块脑区而言，高分图像偏典型手持工具，另一块则更常涵盖车辆、路灯等物体。两组图可用于设计新的扫描刺激，跨人群推断仍受三人样本所限。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1371/journal.pcbi.1015045"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270102-04",
+    "title": "投资人访谈讨论如何衡量自动化实验成本",
+    "original_title": "投资人把脉2027：AI加速迈向物理世界，技术爆发与估值出清将同时发生 | 界面预言家",
+    "url": "https://www.jiemian.com/article/15510706.html",
+    "published_at": "2027-01-01T09:30:00+08:00",
+    "date_precision": "second",
+    "discipline": "产业、科研自动化",
+    "summary": [
+      "界面新闻采访早期投资、成长期投资及产业资本等领域的受访者。科研部分回顾模型生成方案、自动化设备执行和实测反馈的合作，也讨论资本如何评估可量化的科研结果。",
+      "这些为案例回顾和受访者判断。评估类似项目时，可分别记录推理、试剂、仪器占用、失败样本和复测成本，再明确报道中的数字覆盖哪一段流程。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读"
+  },
+  {
+    "id": "AI4SCI-20270102-05",
+    "title": "产业访谈区分科研助手和联合研发的交付",
+    "original_title": "2027年，这7个AI赛道“热火朝天”",
+    "url": "https://www.jiemian.com/article/15513344.html",
+    "published_at": "2027-01-01T17:07:00+08:00",
+    "date_precision": "second",
+    "discipline": "产业、科研软件",
+    "summary": [
+      "定焦 One 刊于界面 JMedia 的访谈用 BioMaster 接入 Kimi 的案例讨论文献辅助、分析代码和实验结果整理。研究服务与联合研发通常还涉及专业数据、实验验证和后续成果的分配。",
+      "报道提供产品合作和行业观点，未披露合作的对照评测、科研产出或营收。实验室可以按实际节省的工时评估助手，联合研发还需核查候选能否复测和协议承诺的交付。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读"
+  },
+  {
+    "id": "AI4SCI-20270102-06",
+    "title": "摩苏尔出土器物照片的分类试验",
+    "original_title": "Cloud AI Classifies Vessels Recovered From Mosul’s al-Nuri Mosque",
+    "url": "https://scienmag.com/cloud-ai-classifies-vessels-recovered-from-mosuls-al-nuri-mosque/",
+    "published_at": "2027-01-01T13:51:02+00:00",
+    "date_precision": "second",
+    "discipline": "考古、计算机视觉",
+    "summary": [
+      "研究用 840 张出土器物照片比较二类图像分类器。组合两种视觉编码器后，表现最好的分类器在同一批 168 张留出照片、五次不同初始化中平均准确率约 98%。",
+      "结果对应这批照片的标签。若一个器物有多张照片，后续可把同一实物的图像整组留出，再用不同遗址检验拍摄与材质变化。定年、产地仍需独立考古证据。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s00521-026-12695-8"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270102-07",
+    "title": "合成望远镜图像上分别检查碎片定位与分类",
+    "original_title": "Firefly-Optimized AI Classifies Space Debris in Synthetic Telescope Images",
+    "url": "https://scienmag.com/firefly-optimized-ai-classifies-space-debris-in-synthetic-telescope-images/",
+    "published_at": "2027-01-01T11:42:55+00:00",
+    "date_precision": "second",
+    "discipline": "空间光学、计算机视觉",
+    "summary": [
+      "研究用约 2.7 万张模拟望远镜图像评估流程。YOLOv8 提供候选区域，亮度、形状和纹理特征用于分类，验证集上的搜索选择特征与配置。论文报告分类准确率 98.9%、F1 为 97.5%。",
+      "框的定位质量另行衡量，报道还指出论文各节的划分口径存在差异。向实际观测转移时，应分别记录不同曝光和背景下的定位、漏检与误报。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s00521-026-12679-8"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270102-08",
+    "title": "图 Transformer 在五组迁移中有三组溶解度误差最低",
+    "original_title": "Graph Transformer Predicts Solubility Across Molecular Datasets",
+    "url": "https://scienmag.com/graph-transformer-predicts-solubility-across-molecular-datasets/",
+    "published_at": "2027-01-01T05:40:49+00:00",
+    "date_precision": "second",
+    "discipline": "化学信息学、分子性质",
+    "summary": [
+      "SolGTrans 用分子图编码原子和键，在九套数据上评估水溶解度预测。ESOL 内部测试报告 RMSE 约 0.373，在五项有方向的跨库测试中，该方法有三项误差最低。",
+      "内部成绩与跨库成绩各有适用条件。若用于安排复测，可同时检查目标库的结构分布、溶解度测量条件与标签尺度。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1007/s00521-026-12680-1"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270102-09",
+    "title": "同等调用预算下比较多模型审阅与重复审阅",
+    "original_title": "Three AI Reviewers Found No More Flaws Than Repeated Sampling",
+    "url": "https://scienmag.com/three-ai-reviewers-found-no-more-flaws-than-repeated-sampling/",
+    "published_at": "2027-01-01T03:30:16+00:00",
+    "date_precision": "second",
+    "discipline": "科研方法、评测",
+    "summary": [
+      "受控实验使用 18 份合成报告，其中 12 份合计植入 48 个缺陷。一次审阅发现约 81% 的预设缺陷，三次预算下，多模型安排约发现 91%，重复调用单一模型也接近九成。",
+      "六份无植入缺陷的报告用于观察额外提出的问题。比较不同审阅方案时可同时固定调用数、缺陷真值与判定规则，真实稿件上的效果还需人类审阅对照。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读",
+    "related_sources": [
+      {
+        "url": "https://doi.org/10.1371/journal.pone.0365137"
+      }
+    ]
+  },
+  {
+    "id": "AI4SCI-20270102-10",
+    "title": "心电发作预警研究按患者分组衡量灵敏度和误报",
+    "original_title": "ECG Model Predicts Seizures in Patient-Grouped Validation",
+    "url": "https://scienmag.com/ecg-model-predicts-seizures-in-patient-grouped-validation/",
+    "published_at": "2027-01-01T10:35:30+00:00",
+    "date_precision": "second",
+    "discipline": "生命医药、时间序列",
+    "summary": [
+      "模型结合心电波形与心率变异性，在两组各 14 名患者的数据上分别做患者分组的五折评估。作者报告两组事件灵敏度分别为 94.27% 与 92.52%，每小时误报分别为 0.059 与 0.074。",
+      "数字依赖研究规定的发作前时间窗与报警聚合规则。改用不重叠窗口时检出比例下降，两组小样本结果仍需更长的连续记录和独立临床验证。"
+    ],
+    "appearances": [
+      "digests/ai4science/2027/2027-01-02.md"
+    ],
+    "provenance": "ai-assisted-source-digest",
+    "source_verification": "编辑解读"
   }
 ]

@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2027-01-02** — Added [one science digest with 10 new items](digests/ai4science/2027/2027-01-02.md). See how desalination models fare on unseen solvents and how reviewers compare under the same call budget.
+
 - **2027-01-01** — Added [one science digest with 10 new items](digests/ai4science/2027/2027-01-01.md). See how a farm-vision review tests whether scores generalize across studies and how battery models balance physical consistency and prediction error.
 
 - **2026-12-31** — Added [one science digest with 10 new items](digests/ai4science/2026/2026-12-31.md). See how solar radio bursts are detected and how microscope images guide the next acquisition.

@@ -408,3 +408,12 @@
 - [射流曝气效率估计同时检查高效率端的区间覆盖](https://scienmag.com/machine-learning-models-predict-oxygen-transfer-in-solid-jet-aerators/) · [科学日报](../digests/ai4science/2027/2027-01-01.md)
 - [前瞻性诊断 AI 综述核查临床使用细节](https://scienmag.com/fewer-than-half-of-studies-report-diagnostic-ais-clinical-use-details/) · [科学日报](../digests/ai4science/2027/2027-01-01.md)
 - [专利系列回测与 TRPA1 活性测定提供两类证据](https://scienmag.com/patent-trained-model-recreates-drug-designs-and-finds-trpa1-inhibitors/) · [科学日报](../digests/ai4science/2027/2027-01-01.md)
+
+- [留出整种胺，重新检验海水淡化溶剂排名](https://scienmag.com/machine-learning-ranks-amine-solvents-for-thermal-swing-desalination/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [油田工程评论把模型检查接到现场判断](https://jpt.spe.org/data-science-analytics-and-artificial-intelligence-2027) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [视觉皮层编码模型给同名工具区挑对照刺激](https://scienmag.com/brain-models-reveal-different-tuning-in-visual-cortex-regions/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [摩苏尔出土器物照片的分类试验](https://scienmag.com/cloud-ai-classifies-vessels-recovered-from-mosuls-al-nuri-mosque/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [合成望远镜图像上分别检查碎片定位与分类](https://scienmag.com/firefly-optimized-ai-classifies-space-debris-in-synthetic-telescope-images/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [图 Transformer 在五组迁移中有三组溶解度误差最低](https://scienmag.com/graph-transformer-predicts-solubility-across-molecular-datasets/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [同等调用预算下比较多模型审阅与重复审阅](https://scienmag.com/three-ai-reviewers-found-no-more-flaws-than-repeated-sampling/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
+- [心电发作预警研究按患者分组衡量灵敏度和误报](https://scienmag.com/ecg-model-predicts-seizures-in-patient-grouped-validation/) · [科学日报](../digests/ai4science/2027/2027-01-02.md)
